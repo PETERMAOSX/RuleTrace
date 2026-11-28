@@ -1,0 +1,81 @@
+{
+ "dataset": "RG",
+ "source": "FIG RG CoP 2017-2020, Execution, technical faults",
+ "phases": {
+  "routine": "全套",
+  "split": "劈腿形",
+  "balance": "平衡"
+ },
+ "rules": [
+  {
+   "rule_id": "R1",
+   "phase": "routine",
+   "temporal": "F",
+   "part": "body",
+   "text": "全套中至少一次两大腿夹角 ≥ 170°（幅度）",
+   "predicates": [
+    {
+     "signal": "leg_split",
+     "op": "ge",
+     "value": 170
+    }
+   ]
+  },
+  {
+   "rule_id": "R2",
+   "phase": "split",
+   "temporal": "G",
+   "part": "body",
+   "text": "劈腿形全程两膝伸直",
+   "predicates": [
+    {
+     "signal": "knee_min",
+     "op": "ge",
+     "value": 160
+    }
+   ]
+  },
+  {
+   "rule_id": "R3",
+   "phase": "split",
+   "temporal": "G",
+   "part": "body",
+   "text": "劈腿形全程脚尖绷直",
+   "predicates": [
+    {
+     "signal": "toe_point",
+     "op": "ge",
+     "value": 140
+    }
+   ]
+  },
+  {
+   "rule_id": "R4",
+   "phase": "balance",
+   "temporal": "F",
+   "part": "body",
+   "text": "平衡形态连续保持 ≥ 1 秒",
+   "predicates": [
+    {
+     "signal": "balance_hold_s",
+     "op": "ge",
+     "value": 1.0
+    }
+   ]
+  },
+  {
+   "rule_id": "R5",
+   "phase": "balance",
+   "temporal": "G",
+   "part": "body",
+   "text": "平衡时支撑腿伸直",
+   "predicates": [
+    {
+     "signal": "knee_max",
+     "op": "ge",
+     "value": 165
+    }
+   ]
+  }
+ ]
+}

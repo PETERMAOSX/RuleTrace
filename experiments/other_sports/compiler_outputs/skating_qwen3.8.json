@@ -1,0 +1,145 @@
+{
+ "summary": {
+  "model": "qwen3.8:latest",
+  "n_audited": 3,
+  "n_output": 4,
+  "exact": 3,
+  "structure": 3,
+  "temporal": 3,
+  "missing": [],
+  "seconds": 19
+ },
+ "grade": {
+  "FS2": {
+   "exact": true,
+   "structure": true,
+   "temporal_ok": true,
+   "got": [
+    [
+     [
+      "hip_height",
+      "le",
+      1.2
+     ],
+     [
+      "knee_min",
+      "le",
+      100.0
+     ]
+    ]
+   ]
+  },
+  "FS3": {
+   "exact": true,
+   "structure": true,
+   "temporal_ok": true,
+   "got": [
+    [
+     [
+      "knee_max",
+      "ge",
+      150.0
+     ],
+     [
+      "thigh_elev_max",
+      "ge",
+      -15.0
+     ],
+     [
+      "trunk_lean",
+      "ge",
+      70.0
+     ]
+    ]
+   ]
+  },
+  "FS4": {
+   "exact": true,
+   "structure": true,
+   "temporal_ok": true,
+   "got": [
+    [
+     [
+      "thigh_elev_max",
+      "ge",
+      10.0
+     ]
+    ]
+   ]
+  }
+ },
+ "items": [
+  {
+   "rule_id": "FS2",
+   "phase": "全套",
+   "temporal": "F",
+   "predicates": [
+    {
+     "signal": "knee_min",
+     "op": "le",
+     "value": 100
+    },
+    {
+     "signal": "hip_height",
+     "op": "le",
+     "value": 1.2
+    }
+   ],
+   "visual": ""
+  },
+  {
+   "rule_id": "FS3",
+   "phase": "全套",
+   "temporal": "F",
+   "predicates": [
+    {
+     "signal": "trunk_lean",
+     "op": "ge",
+     "value": 70
+    },
+    {
+     "signal": "thigh_elev_max",
+     "op": "ge",
+     "value": -15
+    },
+    {
+     "signal": "knee_max",
+     "op": "ge",
+     "value": 150
+    }
+   ],
+   "visual": ""
+  },
+  {
+   "rule_id": "FS4",
+   "phase": "全套",
+   "temporal": "F",
+   "predicates": [
+    {
+     "signal": "thigh_elev_max",
+     "op": "ge",
+     "value": 10
+    }
+   ],
+   "visual": ""
+  },
+  {
+   "rule_id": "FS5",
+   "phase": "全套",
+   "temporal": "G",
+   "predicates": [
+    {
+     "signal": "hip_height",
+     "op": "ge",
+     "value": 0.5
+    },
+    {
+     "signal": "trunk_lean",
+     "op": "le",
+     "value": 50
+    }
+   ],
+   "visual": "原文要求不出现连续4帧的摔倒状态，此处转化为全程满足非摔倒姿态（即髋部高度足够高或躯干足够直立）。注意：严格版阈值（0.3/60°）未在基础规则中作为唯一判定标准，故采用基础阈值。"
+  }
+ ]
+}

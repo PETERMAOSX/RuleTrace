@@ -1,0 +1,9 @@
+numpy>=1.23
+scipy>=1.9
+librosa>=0.10
+opencv-python-headless>=4.8
+pillow>=9.5
+requests>=2.28
+rtmlib>=0.0.13
+onnxruntime>=1.16        # use onnxruntime-gpu on a CUDA machine
+torch>=2.1               # only for the learned calibration (DRS)

@@ -1,0 +1,151 @@
+{
+ "summary": {
+  "model": "qwen3.8:latest",
+  "n_audited": 5,
+  "n_output": 5,
+  "exact": 5,
+  "structure": 5,
+  "temporal": 5,
+  "missing": [],
+  "seconds": 15
+ },
+ "grade": {
+  "R1": {
+   "exact": true,
+   "structure": true,
+   "temporal_ok": true,
+   "got": [
+    [
+     [
+      "leg_split",
+      "ge",
+      170.0
+     ]
+    ]
+   ]
+  },
+  "R2": {
+   "exact": true,
+   "structure": true,
+   "temporal_ok": true,
+   "got": [
+    [
+     [
+      "knee_min",
+      "ge",
+      160.0
+     ]
+    ]
+   ]
+  },
+  "R3": {
+   "exact": true,
+   "structure": true,
+   "temporal_ok": true,
+   "got": [
+    [
+     [
+      "toe_point",
+      "ge",
+      140.0
+     ]
+    ]
+   ]
+  },
+  "R4": {
+   "exact": true,
+   "structure": true,
+   "temporal_ok": true,
+   "got": [
+    [
+     [
+      "balance_hold_s",
+      "ge",
+      1.0
+     ]
+    ]
+   ]
+  },
+  "R5": {
+   "exact": true,
+   "structure": true,
+   "temporal_ok": true,
+   "got": [
+    [
+     [
+      "knee_max",
+      "ge",
+      165.0
+     ]
+    ]
+   ]
+  }
+ },
+ "items": [
+  {
+   "rule_id": "R1",
+   "phase": "routine",
+   "temporal": "F",
+   "predicates": [
+    {
+     "signal": "leg_split",
+     "op": "ge",
+     "value": 170
+    }
+   ],
+   "visual": ""
+  },
+  {
+   "rule_id": "R2",
+   "phase": "split",
+   "temporal": "G",
+   "predicates": [
+    {
+     "signal": "knee_min",
+     "op": "ge",
+     "value": 160
+    }
+   ],
+   "visual": ""
+  },
+  {
+   "rule_id": "R3",
+   "phase": "split",
+   "temporal": "G",
+   "predicates": [
+    {
+     "signal": "toe_point",
+     "op": "ge",
+     "value": 140
+    }
+   ],
+   "visual": ""
+  },
+  {
+   "rule_id": "R4",
+   "phase": "balance",
+   "temporal": "F",
+   "predicates": [
+    {
+     "signal": "balance_hold_s",
+     "op": "ge",
+     "value": 1
+    }
+   ],
+   "visual": ""
+  },
+  {
+   "rule_id": "R5",
+   "phase": "balance",
+   "temporal": "G",
+   "predicates": [
+    {
+     "signal": "knee_max",
+     "op": "ge",
+     "value": 165
+    }
+   ],
+   "visual": ""
+  }
+ ]
+}

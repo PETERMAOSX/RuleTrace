@@ -1,0 +1,9 @@
+**/*.mp4
+**/*.wav
+data
+jobs
+outputs
+experiments
+tests
+paper
+**/__pycache__

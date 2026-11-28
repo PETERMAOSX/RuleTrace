@@ -1,0 +1,1160 @@
+{
+ "Kneeling pushing-ups": {
+  "guidance": "cross your feet, kneel on the mat, keep your back straight, keep your body in a straight line from the side, and put your hands on both sides of the chest, slightly wider than shoulder-width apart. bend your arms and bend down until your elbows are slightly above your torso, then stretch your arms and get up to restore. ",
+  "keypoints": [
+   "Cross your feet.",
+   "Keep your back straight.",
+   "Ensure your body forms a straight line when viewed from the side.",
+   "Place your hands on the mat on both sides of your chest.",
+   "Keep your hands slightly wider than shoulder-width apart.",
+   "Bend your arms to lower your body.",
+   "Descend until your elbows are slightly above your torso.",
+   "Stretch your arms to lift your body back up.",
+   "Return to the initial kneeling position."
+  ],
+  "items": [
+   {
+    "keypoint": "Cross your feet.",
+    "temporal": "G",
+    "predicates": [
+     {
+      "signal": "feet_sep",
+      "op": "le",
+      "value": 0.6
+     }
+    ],
+    "visual": "",
+    "audit_changed": true
+   },
+   {
+    "keypoint": "Keep your back straight.",
+    "temporal": "G",
+    "predicates": [
+     {
+      "signal": "hip_min",
+      "op": "ge",
+      "value": 150
+     }
+    ],
+    "visual": "",
+    "audit_changed": true
+   },
+   {
+    "keypoint": "Ensure your body forms a straight line when viewed from the side.",
+    "temporal": "G",
+    "predicates": [
+     {
+      "signal": "hip_min",
+      "op": "ge",
+      "value": 150
+     }
+    ],
+    "visual": "",
+    "audit_changed": true
+   },
+   {
+    "keypoint": "Place your hands on the mat on both sides of your chest.",
+    "temporal": "F",
+    "predicates": [],
+    "visual": "audit: not measurable from 2D pose / sequencing / start-end cue"
+   },
+   {
+    "keypoint": "Keep your hands slightly wider than shoulder-width apart.",
+    "temporal": "G",
+    "predicates": [
+     {
+      "signal": "hands_sep",
+      "op": "ge",
+      "value": 1.0
+     }
+    ],
+    "visual": "",
+    "audit_changed": true
+   },
+   {
+    "keypoint": "Bend your arms to lower your body.",
+    "temporal": "F",
+    "predicates": [
+     {
+      "signal": "elbow_min",
+      "op": "le",
+      "value": 110
+     }
+    ],
+    "visual": "",
+    "audit_changed": true
+   },
+   {
+    "keypoint": "Descend until your elbows are slightly above your torso.",
+    "temporal": "F",
+    "predicates": [
+     {
+      "signal": "elbow_min",
+      "op": "le",
+      "value": 100
+     }
+    ],
+    "visual": "",
+    "audit_changed": true
+   },
+   {
+    "keypoint": "Stretch your arms to lift your body back up.",
+    "temporal": "F",
+    "predicates": [
+     {
+      "signal": "elbow_min",
+      "op": "ge",
+      "value": 155
+     }
+    ],
+    "visual": "",
+    "audit_changed": true
+   },
+   {
+    "keypoint": "Return to the initial kneeling position.",
+    "temporal": "F",
+    "predicates": [],
+    "visual": "audit: not measurable from 2D pose / sequencing / start-end cue"
+   }
+  ]
+ },
+ "High Knee": {
+  "guidance": "straighten your back, look ahead, and lift your legs alternately and quickly with your front feet on the ground. keep your body stable and swing your arms with the rhythm of the leg lifts. maintain the fastest speed. ",
+  "keypoints": [
+   "Keep your back straight.",
+   "Look straight ahead.",
+   "Lift your legs alternately and quickly.",
+   "Keep the balls of your feet (front feet) in contact with the ground during the lifts.",
+   "Maintain a stable upper body throughout the exercise.",
+   "Swing your arms in rhythm with the leg lifts.",
+   "Aim to maintain the fastest speed possible while performing the leg lifts."
+  ],
+  "items": [
+   {
+    "keypoint": "Keep your back straight.",
+    "temporal": "G",
+    "predicates": [
+     {
+      "signal": "trunk_lean",
+      "op": "le",
+      "value": 20
+     }
+    ],
+    "visual": "",
+    "audit_changed": true
+   },
+   {
+    "keypoint": "Look straight ahead.",
+    "temporal": "F",
+    "predicates": [],
+    "visual": "audit: not measurable from 2D pose / sequencing / start-end cue"
+   },
+   {
+    "keypoint": "Lift your legs alternately and quickly.",
+    "temporal": "F",
+    "predicates": [
+     {
+      "signal": "thigh_elev_max",
+      "op": "ge",
+      "value": -10
+     }
+    ],
+    "visual": "",
+    "audit_changed": true
+   },
+   {
+    "keypoint": "Keep the balls of your feet (front feet) in contact with the ground during the lifts.",
+    "temporal": "F",
+    "predicates": [],
+    "visual": "audit: not measurable from 2D pose / sequencing / start-end cue"
+   },
+   {
+    "keypoint": "Maintain a stable upper body throughout the exercise.",
+    "temporal": "G",
+    "predicates": [
+     {
+      "signal": "trunk_lean",
+      "op": "le",
+      "value": 25
+     }
+    ],
+    "visual": "",
+    "audit_changed": true
+   },
+   {
+    "keypoint": "Swing your arms in rhythm with the leg lifts.",
+    "temporal": "F",
+    "predicates": [],
+    "visual": "audit: not measurable from 2D pose / sequencing / start-end cue"
+   },
+   {
+    "keypoint": "Aim to maintain the fastest speed possible while performing the leg lifts.",
+    "temporal": "F",
+    "predicates": [],
+    "visual": "audit: not measurable from 2D pose / sequencing / start-end cue"
+   }
+  ]
+ },
+ "Leg Lunge With Knee Lift": {
+  "guidance": "in the lunge position, the upper body is in a straight line with the back leg, and put your hands on your hips. get up, raise your knees simultaneously, and move as steadily and smoothly as possible. do not tilt your pelvis to the side during the lunge, and keep your pelvis and upper body always forward. ",
+  "keypoints": [
+   "Begin in a lunge position.",
+   "Ensure your upper body is in a straight line with your back leg.",
+   "Place your hands on your hips.",
+   "From the lunge position, rise to a standing position.",
+   "As you get up, simultaneously raise the knee of your back leg.",
+   "Focus on moving steadily and smoothly as you transition from the lunge to the knee raise.",
+   "Avoid tilting your pelvis to the side during the lunge.",
+   "Keep your pelvis and upper body facing forward at all times."
+  ],
+  "items": [
+   {
+    "keypoint": "Begin in a lunge position.",
+    "temporal": "F",
+    "predicates": [
+     {
+      "signal": "knee_min",
+      "op": "le",
+      "value": 110
+     }
+    ],
+    "visual": "",
+    "audit_changed": true
+   },
+   {
+    "keypoint": "Ensure your upper body is in a straight line with your back leg.",
+    "temporal": "F",
+    "predicates": [
+     {
+      "signal": "hip_max",
+      "op": "ge",
+      "value": 155
+     }
+    ],
+    "visual": "",
+    "audit_changed": true
+   },
+   {
+    "keypoint": "Place your hands on your hips.",
+    "temporal": "G",
+    "predicates": [
+     {
+      "signal": "wrist_to_hip",
+      "op": "le",
+      "value": 0.6
+     }
+    ],
+    "visual": "",
+    "audit_changed": true
+   },
+   {
+    "keypoint": "From the lunge position, rise to a standing position.",
+    "temporal": "F",
+    "predicates": [
+     {
+      "signal": "knee_min",
+      "op": "ge",
+      "value": 155
+     }
+    ],
+    "visual": "",
+    "audit_changed": true
+   },
+   {
+    "keypoint": "As you get up, simultaneously raise the knee of your back leg.",
+    "temporal": "F",
+    "predicates": [
+     {
+      "signal": "thigh_elev_max",
+      "op": "ge",
+      "value": -10
+     }
+    ],
+    "visual": "",
+    "audit_changed": true
+   },
+   {
+    "keypoint": "Focus on moving steadily and smoothly as you transition from the lunge to the knee raise.",
+    "temporal": "F",
+    "predicates": [],
+    "visual": "audit: not measurable from 2D pose / sequencing / start-end cue"
+   },
+   {
+    "keypoint": "Avoid tilting your pelvis to the side during the lunge.",
+    "temporal": "F",
+    "predicates": [],
+    "visual": "audit: not measurable from 2D pose / sequencing / start-end cue"
+   },
+   {
+    "keypoint": "Keep your pelvis and upper body facing forward at all times.",
+    "temporal": "F",
+    "predicates": [],
+    "visual": "audit: not measurable from 2D pose / sequencing / start-end cue"
+   }
+  ]
+ },
+ "Sit-ups": {
+  "guidance": "lie on the mat, put your arms straight on either side of your head, put your feet together, open your legs, and use your abdominal muscles to get up. keep your head, shoulders, upper back, and lower back off the ground in turn, and touch your feet with your hands. make sure your lower back, upper back, shoulder, and head touch the ground in turn when lowering. control your speed throughout the action, with the frequency of about once every 2 seconds. ",
+  "keypoints": [
+   "Lie on the mat with your back flat.",
+   "Extend your arms straight above your head.",
+   "Put your feet together.",
+   "Open your legs slightly.",
+   "Engage your abdominal muscles to initiate rising up.",
+   "Lift your head, shoulders, upper back, and then lower back off the ground in turn.",
+   "Reach forward to touch your feet with your hands.",
+   "Ensure your lower back, upper back, shoulders, and head touch the ground sequentially as you lower back down.",
+   "Maintain control over your movement throughout the exercise. Aim for a frequency of about one repetition every 2 seconds."
+  ],
+  "items": [
+   {
+    "keypoint": "Lie on the mat with your back flat.",
+    "temporal": "F",
+    "predicates": [
+     {
+      "signal": "trunk_lean",
+      "op": "ge",
+      "value": 70
+     }
+    ],
+    "visual": "",
+    "audit_changed": true
+   },
+   {
+    "keypoint": "Extend your arms straight above your head.",
+    "temporal": "F",
+    "predicates": [
+     {
+      "signal": "elbow_min",
+      "op": "ge",
+      "value": 150
+     }
+    ],
+    "visual": "",
+    "audit_changed": true
+   },
+   {
+    "keypoint": "Put your feet together.",
+    "temporal": "F",
+    "predicates": [
+     {
+      "signal": "feet_sep",
+      "op": "le",
+      "value": 0.8
+     }
+    ],
+    "visual": "",
+    "audit_changed": true
+   },
+   {
+    "keypoint": "Open your legs slightly.",
+    "temporal": "F",
+    "predicates": [],
+    "visual": "audit: not measurable from 2D pose / sequencing / start-end cue"
+   },
+   {
+    "keypoint": "Engage your abdominal muscles to initiate rising up.",
+    "temporal": "F",
+    "predicates": [],
+    "visual": "audit: not measurable from 2D pose / sequencing / start-end cue"
+   },
+   {
+    "keypoint": "Lift your head, shoulders, upper back, and then lower back off the ground in turn.",
+    "temporal": "F",
+    "predicates": [
+     {
+      "signal": "trunk_lean",
+      "op": "le",
+      "value": 50
+     }
+    ],
+    "visual": "",
+    "audit_changed": true
+   },
+   {
+    "keypoint": "Reach forward to touch your feet with your hands.",
+    "temporal": "F",
+    "predicates": [
+     {
+      "signal": "trunk_lean",
+      "op": "le",
+      "value": 30
+     }
+    ],
+    "visual": "",
+    "audit_changed": true
+   },
+   {
+    "keypoint": "Ensure your lower back, upper back, shoulders, and head touch the ground sequentially as you lower back down.",
+    "temporal": "F",
+    "predicates": [],
+    "visual": "audit: not measurable from 2D pose / sequencing / start-end cue"
+   },
+   {
+    "keypoint": "Maintain control over your movement throughout the exercise. Aim for a frequency of about one repetition every 2 seconds.",
+    "temporal": "F",
+    "predicates": [],
+    "visual": "audit: not measurable from 2D pose / sequencing / start-end cue"
+   }
+  ]
+ },
+ "Kneeling Side Torso Twist": {
+  "guidance": "lie prone on a yoga mat with your knees on the ground and slightly apart; put your left hand on the ground and bend your right elbow to hold your ear. contract your abdominal muscles and use your right elbow to get closer to the ground; pause briefly and return to the starting position. ",
+  "keypoints": [
+   "Lie prone (face down) on a yoga mat.",
+   "Keep your knees on the ground and slightly apart.",
+   "Place your left hand on the ground.",
+   "Bend your right elbow and position your hand near your ear.",
+   "Contract your abdominal muscles for stability.",
+   "Lower your body towards the ground by bending at the right elbow. Aim to get your right elbow closer to the ground.",
+   "Pause briefly when you are closest to the ground.",
+   "Return to the starting position."
+  ],
+  "items": [
+   {
+    "keypoint": "Lie prone (face down) on a yoga mat.",
+    "temporal": "G",
+    "predicates": [
+     {
+      "signal": "trunk_lean",
+      "op": "ge",
+      "value": 60
+     }
+    ],
+    "visual": "",
+    "audit_changed": true
+   },
+   {
+    "keypoint": "Keep your knees on the ground and slightly apart.",
+    "temporal": "F",
+    "predicates": [],
+    "visual": "audit: not measurable from 2D pose / sequencing / start-end cue"
+   },
+   {
+    "keypoint": "Place your left hand on the ground.",
+    "temporal": "F",
+    "predicates": [],
+    "visual": "audit: not measurable from 2D pose / sequencing / start-end cue"
+   },
+   {
+    "keypoint": "Bend your right elbow and position your hand near your ear.",
+    "temporal": "F",
+    "predicates": [
+     {
+      "signal": "elbow_min",
+      "op": "le",
+      "value": 100
+     }
+    ],
+    "visual": "",
+    "audit_changed": true
+   },
+   {
+    "keypoint": "Contract your abdominal muscles for stability.",
+    "temporal": "F",
+    "predicates": [],
+    "visual": "audit: not measurable from 2D pose / sequencing / start-end cue"
+   },
+   {
+    "keypoint": "Lower your body towards the ground by bending at the right elbow. Aim to get your right elbow closer to the ground.",
+    "temporal": "F",
+    "predicates": [
+     {
+      "signal": "elbow_min",
+      "op": "le",
+      "value": 70
+     }
+    ],
+    "visual": "",
+    "audit_changed": true
+   },
+   {
+    "keypoint": "Pause briefly when you are closest to the ground.",
+    "temporal": "F",
+    "predicates": [],
+    "visual": "audit: not measurable from 2D pose / sequencing / start-end cue"
+   },
+   {
+    "keypoint": "Return to the starting position.",
+    "temporal": "F",
+    "predicates": [],
+    "visual": "audit: not measurable from 2D pose / sequencing / start-end cue"
+   }
+  ]
+ },
+ "Jumping Jacks": {
+  "guidance": "tighten your waist and abdomen, and tense your arms. lift your arms with shoulder strength, press your arms down with back strength, and use your arms to drive your body to jump. jump with your feet open and close, relax your calves as much as possible, and do not lower or raise your head. ",
+  "keypoints": [
+   "Tighten your waist and abdominal muscles for stability.",
+   "Keep your arms tense and ready for movement.",
+   "Lift your arms using shoulder strength.",
+   "Press your arms down using the strength of your back.",
+   "Use the movement of your arms to help drive your body to jump.",
+   "Perform the jump by opening and closing your feet.",
+   "Relax your calves as much as possible during the jump.",
+   "Maintain a steady head position, avoiding lowering or raising your head."
+  ],
+  "items": [
+   {
+    "keypoint": "Tighten your waist and abdominal muscles for stability.",
+    "temporal": "F",
+    "predicates": [],
+    "visual": "audit: not measurable from 2D pose / sequencing / start-end cue"
+   },
+   {
+    "keypoint": "Keep your arms tense and ready for movement.",
+    "temporal": "F",
+    "predicates": [],
+    "visual": "audit: not measurable from 2D pose / sequencing / start-end cue"
+   },
+   {
+    "keypoint": "Lift your arms using shoulder strength.",
+    "temporal": "F",
+    "predicates": [
+     {
+      "signal": "wrist_over_head",
+      "op": "ge",
+      "value": 0.1
+     }
+    ],
+    "visual": "",
+    "audit_changed": true
+   },
+   {
+    "keypoint": "Press your arms down using the strength of your back.",
+    "temporal": "F",
+    "predicates": [
+     {
+      "signal": "wrist_over_head",
+      "op": "le",
+      "value": -0.8
+     }
+    ],
+    "visual": "",
+    "audit_changed": true
+   },
+   {
+    "keypoint": "Use the movement of your arms to help drive your body to jump.",
+    "temporal": "F",
+    "predicates": [],
+    "visual": "audit: not measurable from 2D pose / sequencing / start-end cue"
+   },
+   {
+    "keypoint": "Perform the jump by opening and closing your feet.",
+    "temporal": "F",
+    "predicates": [
+     {
+      "signal": "feet_sep",
+      "op": "ge",
+      "value": 1.5
+     }
+    ],
+    "visual": "",
+    "audit_changed": false
+   },
+   {
+    "keypoint": "Relax your calves as much as possible during the jump.",
+    "temporal": "F",
+    "predicates": [],
+    "visual": "audit: not measurable from 2D pose / sequencing / start-end cue"
+   },
+   {
+    "keypoint": "Maintain a steady head position, avoiding lowering or raising your head.",
+    "temporal": "F",
+    "predicates": [],
+    "visual": "audit: not measurable from 2D pose / sequencing / start-end cue"
+   }
+  ]
+ },
+ "Side Knee Raise And Abdominal Muscles Contract": {
+  "guidance": "keep your weight on your right foot and put your right hand on your hip; put your left tiptoes on the ground, lift your left shoulder and stretch your left arm above your head, feeling the stretch in your left abdominal muscle. lift the left knee while pressing the left shoulder down and touching the left knee with the left elbow; then restore to the initial state after a pause. ",
+  "keypoints": [
+   "Shift your weight onto your right foot.",
+   "Place your right hand on your hip.",
+   "Touch the ground with your left tiptoes.",
+   "Lift your left shoulder and stretch your left arm above your head. Feel the stretch in your left abdominal muscle.",
+   "Lift your left knee upward.",
+   "Simultaneously press your left shoulder downward.",
+   "Aim to touch your left knee with your left elbow.",
+   "Pause briefly in this contracted position.",
+   "Then return to the initial position with your left tiptoes on the ground and arm stretched overhead."
+  ],
+  "items": [
+   {
+    "keypoint": "Shift your weight onto your right foot.",
+    "temporal": "F",
+    "predicates": [],
+    "visual": "audit: not measurable from 2D pose / sequencing / start-end cue"
+   },
+   {
+    "keypoint": "Place your right hand on your hip.",
+    "temporal": "F",
+    "predicates": [],
+    "visual": "audit: not measurable from 2D pose / sequencing / start-end cue"
+   },
+   {
+    "keypoint": "Touch the ground with your left tiptoes.",
+    "temporal": "F",
+    "predicates": [],
+    "visual": "audit: not measurable from 2D pose / sequencing / start-end cue"
+   },
+   {
+    "keypoint": "Lift your left shoulder and stretch your left arm above your head. Feel the stretch in your left abdominal muscle.",
+    "temporal": "F",
+    "predicates": [
+     {
+      "signal": "wrist_over_head_max",
+      "op": "ge",
+      "value": 0.1
+     }
+    ],
+    "visual": "",
+    "audit_changed": true
+   },
+   {
+    "keypoint": "Lift your left knee upward.",
+    "temporal": "F",
+    "predicates": [
+     {
+      "signal": "thigh_elev_max",
+      "op": "ge",
+      "value": -20
+     }
+    ],
+    "visual": "",
+    "audit_changed": true
+   },
+   {
+    "keypoint": "Simultaneously press your left shoulder downward.",
+    "temporal": "F",
+    "predicates": [],
+    "visual": "audit: not measurable from 2D pose / sequencing / start-end cue"
+   },
+   {
+    "keypoint": "Aim to touch your left knee with your left elbow.",
+    "temporal": "F",
+    "predicates": [
+     {
+      "signal": "elbow_knee_dist",
+      "op": "le",
+      "value": 0.5
+     }
+    ],
+    "visual": "",
+    "audit_changed": true
+   },
+   {
+    "keypoint": "Pause briefly in this contracted position.",
+    "temporal": "F",
+    "predicates": [],
+    "visual": "audit: not measurable from 2D pose / sequencing / start-end cue"
+   },
+   {
+    "keypoint": "Then return to the initial position with your left tiptoes on the ground and arm stretched overhead.",
+    "temporal": "F",
+    "predicates": [],
+    "visual": "audit: not measurable from 2D pose / sequencing / start-end cue"
+   }
+  ]
+ },
+ "Sumo Squat": {
+  "guidance": "stand about twice shoulder-width apart, with your toes facing diagonally forward. when squatting to the thighs parallel to the ground, keep your knees in the same direction as your toes. keep your upper body as straight as possible, and sit back slightly when squatting. cross your arms over your chest.",
+  "keypoints": [
+   "Stand with your feet about twice shoulder-width apart.",
+   "Position your toes so they are pointing diagonally forward.",
+   "Squat down until your thighs are parallel to the ground.",
+   "Ensure your knees are aligned in the same direction as your toes.",
+   "Keep your upper body as straight as possible throughout the movement.",
+   "Slightly sit back as you squat down, like sitting into a chair.",
+   "Cross your arms over your chest."
+  ],
+  "items": [
+   {
+    "keypoint": "Stand with your feet about twice shoulder-width apart.",
+    "temporal": "G",
+    "predicates": [
+     {
+      "signal": "feet_sep",
+      "op": "ge",
+      "value": 2.0
+     }
+    ],
+    "visual": "",
+    "audit_changed": true
+   },
+   {
+    "keypoint": "Position your toes so they are pointing diagonally forward.",
+    "temporal": "F",
+    "predicates": [],
+    "visual": "audit: not measurable from 2D pose / sequencing / start-end cue"
+   },
+   {
+    "keypoint": "Squat down until your thighs are parallel to the ground.",
+    "temporal": "F",
+    "predicates": [
+     {
+      "signal": "thigh_elev_max",
+      "op": "ge",
+      "value": -20
+     }
+    ],
+    "visual": "",
+    "audit_changed": true
+   },
+   {
+    "keypoint": "Ensure your knees are aligned in the same direction as your toes.",
+    "temporal": "F",
+    "predicates": [],
+    "visual": "audit: not measurable from 2D pose / sequencing / start-end cue"
+   },
+   {
+    "keypoint": "Keep your upper body as straight as possible throughout the movement.",
+    "temporal": "G",
+    "predicates": [
+     {
+      "signal": "trunk_lean",
+      "op": "le",
+      "value": 35
+     }
+    ],
+    "visual": "",
+    "audit_changed": true
+   },
+   {
+    "keypoint": "Slightly sit back as you squat down, like sitting into a chair.",
+    "temporal": "F",
+    "predicates": [],
+    "visual": "audit: not measurable from 2D pose / sequencing / start-end cue"
+   },
+   {
+    "keypoint": "Cross your arms over your chest.",
+    "temporal": "F",
+    "predicates": [],
+    "visual": "audit: not measurable from 2D pose / sequencing / start-end cue"
+   }
+  ]
+ },
+ "Clap Jacks": {
+  "guidance": "lift your head and chest, and tense your abdomen. tense the arms, and use the strength of your pectoral muscles to clap your hands while jumping back and forth with alternating feet.",
+  "keypoints": [
+   "Lift your head and chest upward.",
+   "Tense your abdominal muscles for stability.",
+   "Keep your arms tense.",
+   "Use the strength of your pectoral (chest) muscles.",
+   "Clap your hands while performing the exercise.",
+   "Perform jumping movements back and forth.",
+   "Alternate your feet while jumping."
+  ],
+  "items": [
+   {
+    "keypoint": "Lift your head and chest upward.",
+    "temporal": "G",
+    "predicates": [
+     {
+      "signal": "trunk_lean",
+      "op": "le",
+      "value": 20
+     }
+    ],
+    "visual": "",
+    "audit_changed": true
+   },
+   {
+    "keypoint": "Tense your abdominal muscles for stability.",
+    "temporal": "F",
+    "predicates": [],
+    "visual": "audit: not measurable from 2D pose / sequencing / start-end cue"
+   },
+   {
+    "keypoint": "Keep your arms tense.",
+    "temporal": "F",
+    "predicates": [],
+    "visual": "audit: not measurable from 2D pose / sequencing / start-end cue"
+   },
+   {
+    "keypoint": "Use the strength of your pectoral (chest) muscles.",
+    "temporal": "F",
+    "predicates": [],
+    "visual": "audit: not measurable from 2D pose / sequencing / start-end cue"
+   },
+   {
+    "keypoint": "Clap your hands while performing the exercise.",
+    "temporal": "F",
+    "predicates": [
+     {
+      "signal": "hands_sep",
+      "op": "le",
+      "value": 0.3
+     }
+    ],
+    "visual": "",
+    "audit_changed": true
+   },
+   {
+    "keypoint": "Perform jumping movements back and forth.",
+    "temporal": "F",
+    "predicates": [],
+    "visual": "audit: not measurable from 2D pose / sequencing / start-end cue"
+   },
+   {
+    "keypoint": "Alternate your feet while jumping.",
+    "temporal": "F",
+    "predicates": [],
+    "visual": "audit: not measurable from 2D pose / sequencing / start-end cue"
+   }
+  ]
+ },
+ "Leg Reverse Lunge": {
+  "guidance": "keep your chest up and your abdominal muscles tight, and look ahead with both hands on your hips. step back with your right leg, squat down so that the knee joint and ankle joint are in the same vertical line, and keep the load evenly distributed on both legs; sink your hip, bend the knees and squat down until your right leg knee joint is close to the ground, and then return.",
+  "keypoints": [
+   "Keep your chest lifted and abdominal muscles engaged.",
+   "Look straight ahead.",
+   "Place both hands on your hips.",
+   "Step back with your right leg.",
+   "Squat down, ensuring that the knee joint of the front leg and the ankle joint are aligned vertically.",
+   "Distribute your weight evenly across both legs.",
+   "Sink your hips downwards.",
+   "Bend both knees, lowering your body until the knee of your right leg is close to the ground.",
+   "Push back up to return to the initial standing position."
+  ],
+  "items": [
+   {
+    "keypoint": "Keep your chest lifted and abdominal muscles engaged.",
+    "temporal": "G",
+    "predicates": [
+     {
+      "signal": "trunk_lean",
+      "op": "le",
+      "value": 30
+     }
+    ],
+    "visual": "",
+    "audit_changed": false
+   },
+   {
+    "keypoint": "Look straight ahead.",
+    "temporal": "F",
+    "predicates": [],
+    "visual": "audit: not measurable from 2D pose / sequencing / start-end cue"
+   },
+   {
+    "keypoint": "Place both hands on your hips.",
+    "temporal": "G",
+    "predicates": [
+     {
+      "signal": "wrist_to_hip",
+      "op": "le",
+      "value": 0.6
+     }
+    ],
+    "visual": "",
+    "audit_changed": true
+   },
+   {
+    "keypoint": "Step back with your right leg.",
+    "temporal": "F",
+    "predicates": [],
+    "visual": "audit: not measurable from 2D pose / sequencing / start-end cue"
+   },
+   {
+    "keypoint": "Squat down, ensuring that the knee joint of the front leg and the ankle joint are aligned vertically.",
+    "temporal": "F",
+    "predicates": [],
+    "visual": "audit: not measurable from 2D pose / sequencing / start-end cue"
+   },
+   {
+    "keypoint": "Distribute your weight evenly across both legs.",
+    "temporal": "F",
+    "predicates": [],
+    "visual": "audit: not measurable from 2D pose / sequencing / start-end cue"
+   },
+   {
+    "keypoint": "Sink your hips downwards.",
+    "temporal": "F",
+    "predicates": [
+     {
+      "signal": "knee_min",
+      "op": "le",
+      "value": 120
+     }
+    ],
+    "visual": "",
+    "audit_changed": false
+   },
+   {
+    "keypoint": "Bend both knees, lowering your body until the knee of your right leg is close to the ground.",
+    "temporal": "F",
+    "predicates": [
+     {
+      "signal": "knee_min",
+      "op": "le",
+      "value": 100
+     }
+    ],
+    "visual": "",
+    "audit_changed": true
+   },
+   {
+    "keypoint": "Push back up to return to the initial standing position.",
+    "temporal": "F",
+    "predicates": [
+     {
+      "signal": "knee_min",
+      "op": "ge",
+      "value": 160
+     }
+    ],
+    "visual": "",
+    "audit_changed": true
+   }
+  ]
+ },
+ "Push-ups": {
+  "guidance": "push up on the mat, keep your waist and back straight, keep your body in a straight line from the side, and hold the hands on both sides of the chest, slightly wider than shoulder-width apart. bend your arms and bend down your body until your elbows are slightly higher than your torso, then stretch your arms to get up and restore.",
+  "keypoints": [
+   "Begin in a push-up position on the mat.",
+   "Keep your waist and back straight.",
+   "Ensure your body forms a straight line when viewed from the side.",
+   "Place your hands on the mat on both sides of your chest.",
+   "Keep your hands slightly wider than shoulder-width apart.",
+   "Bend your arms to lower your body towards the mat.",
+   "Descend until your elbows are slightly higher than your torso.",
+   "Stretch your arms to push your body back up.",
+   "Return to the initial push-up position."
+  ],
+  "items": [
+   {
+    "keypoint": "Begin in a push-up position on the mat.",
+    "temporal": "F",
+    "predicates": [],
+    "visual": "audit: not measurable from 2D pose / sequencing / start-end cue"
+   },
+   {
+    "keypoint": "Keep your waist and back straight.",
+    "temporal": "G",
+    "predicates": [
+     {
+      "signal": "body_line",
+      "op": "ge",
+      "value": 155
+     }
+    ],
+    "visual": "",
+    "audit_changed": true
+   },
+   {
+    "keypoint": "Ensure your body forms a straight line when viewed from the side.",
+    "temporal": "G",
+    "predicates": [
+     {
+      "signal": "body_line",
+      "op": "ge",
+      "value": 155
+     }
+    ],
+    "visual": "",
+    "audit_changed": true
+   },
+   {
+    "keypoint": "Place your hands on the mat on both sides of your chest.",
+    "temporal": "F",
+    "predicates": [],
+    "visual": "audit: not measurable from 2D pose / sequencing / start-end cue"
+   },
+   {
+    "keypoint": "Keep your hands slightly wider than shoulder-width apart.",
+    "temporal": "G",
+    "predicates": [
+     {
+      "signal": "hands_sep",
+      "op": "ge",
+      "value": 1.0
+     }
+    ],
+    "visual": "",
+    "audit_changed": true
+   },
+   {
+    "keypoint": "Bend your arms to lower your body towards the mat.",
+    "temporal": "F",
+    "predicates": [
+     {
+      "signal": "elbow_min",
+      "op": "le",
+      "value": 100
+     }
+    ],
+    "visual": "",
+    "audit_changed": true
+   },
+   {
+    "keypoint": "Descend until your elbows are slightly higher than your torso.",
+    "temporal": "F",
+    "predicates": [
+     {
+      "signal": "elbow_min",
+      "op": "le",
+      "value": 90
+     }
+    ],
+    "visual": "",
+    "audit_changed": true
+   },
+   {
+    "keypoint": "Stretch your arms to push your body back up.",
+    "temporal": "F",
+    "predicates": [
+     {
+      "signal": "elbow_min",
+      "op": "ge",
+      "value": 155
+     }
+    ],
+    "visual": "",
+    "audit_changed": true
+   },
+   {
+    "keypoint": "Return to the initial push-up position.",
+    "temporal": "F",
+    "predicates": [],
+    "visual": "audit: not measurable from 2D pose / sequencing / start-end cue"
+   }
+  ]
+ },
+ "Shoulder Bridge": {
+  "guidance": "lie on your back with your legs naturally bent about 90 degrees, keep your legs hip_x0002_width apart, and relax your feet. place your hands naturally on both sides of your body with palms down, and keep your spine in a standard neutral position. when inhaling, keep your body stable, and when exhaling, contract the abdominal muscles, pull your navel toward the spine, tilt the pelvis backward and lift your pubis. continue to exhale, raise your spine from the tailbone section by section to roll off the mat until your knees and hips are raised in a straight line with the shoulders. inhale again, and keep your torso still. exhale, relax your chest and ribs, and turn the spine to the starting position, section by section.",
+  "keypoints": [
+   "Lie on your back with legs bent at about a 90-degree angle.",
+   "Keep legs hip-width apart and feet relaxed.",
+   "Place hands naturally by your sides with palms facing down.",
+   "Maintain a neutral spine position.",
+   "Inhale and keep your body stable.",
+   "As you exhale, contract your abdominal muscles.",
+   "Pull your navel toward your spine, tilt your pelvis backward, and lift your pubis.",
+   "Continue exhaling and lift your spine off the mat, starting from the tailbone.",
+   "Progressively raise your body until your knees, hips, and shoulders align in a straight line.",
+   "Inhale again while keeping your torso lifted and still.",
+   "Exhale, relax your chest and ribs.",
+   "Gently lower your spine back to the mat, segment by segment, returning to the starting position."
+  ],
+  "items": [
+   {
+    "keypoint": "Lie on your back with legs bent at about a 90-degree angle.",
+    "temporal": "F",
+    "predicates": [
+     {
+      "signal": "knee_min",
+      "op": "ge",
+      "value": 70
+     },
+     {
+      "signal": "knee_max",
+      "op": "le",
+      "value": 110
+     }
+    ],
+    "visual": "",
+    "audit_changed": false
+   },
+   {
+    "keypoint": "Keep legs hip-width apart and feet relaxed.",
+    "temporal": "F",
+    "predicates": [
+     {
+      "signal": "feet_sep",
+      "op": "ge",
+      "value": 0.5
+     },
+     {
+      "signal": "feet_sep",
+      "op": "le",
+      "value": 1.6
+     }
+    ],
+    "visual": "",
+    "audit_changed": true
+   },
+   {
+    "keypoint": "Place hands naturally by your sides with palms facing down.",
+    "temporal": "F",
+    "predicates": [
+     {
+      "signal": "wrist_to_hip",
+      "op": "le",
+      "value": 0.8
+     }
+    ],
+    "visual": "",
+    "audit_changed": true
+   },
+   {
+    "keypoint": "Maintain a neutral spine position.",
+    "temporal": "F",
+    "predicates": [],
+    "visual": "audit: not measurable from 2D pose / sequencing / start-end cue"
+   },
+   {
+    "keypoint": "Inhale and keep your body stable.",
+    "temporal": "F",
+    "predicates": [],
+    "visual": "audit: not measurable from 2D pose / sequencing / start-end cue"
+   },
+   {
+    "keypoint": "As you exhale, contract your abdominal muscles.",
+    "temporal": "F",
+    "predicates": [],
+    "visual": "audit: not measurable from 2D pose / sequencing / start-end cue"
+   },
+   {
+    "keypoint": "Pull your navel toward your spine, tilt your pelvis backward, and lift your pubis.",
+    "temporal": "F",
+    "predicates": [],
+    "visual": "audit: not measurable from 2D pose / sequencing / start-end cue"
+   },
+   {
+    "keypoint": "Continue exhaling and lift your spine off the mat, starting from the tailbone.",
+    "temporal": "F",
+    "predicates": [
+     {
+      "signal": "hip_max",
+      "op": "ge",
+      "value": 140
+     }
+    ],
+    "visual": "",
+    "audit_changed": true
+   },
+   {
+    "keypoint": "Progressively raise your body until your knees, hips, and shoulders align in a straight line.",
+    "temporal": "F",
+    "predicates": [
+     {
+      "signal": "hip_max",
+      "op": "ge",
+      "value": 160
+     }
+    ],
+    "visual": "",
+    "audit_changed": true
+   },
+   {
+    "keypoint": "Inhale again while keeping your torso lifted and still.",
+    "temporal": "F",
+    "predicates": [],
+    "visual": "audit: not measurable from 2D pose / sequencing / start-end cue"
+   },
+   {
+    "keypoint": "Exhale, relax your chest and ribs.",
+    "temporal": "F",
+    "predicates": [],
+    "visual": "audit: not measurable from 2D pose / sequencing / start-end cue"
+   },
+   {
+    "keypoint": "Gently lower your spine back to the mat, segment by segment, returning to the starting position.",
+    "temporal": "F",
+    "predicates": [],
+    "visual": "audit: not measurable from 2D pose / sequencing / start-end cue"
+   }
+  ]
+ }
+}

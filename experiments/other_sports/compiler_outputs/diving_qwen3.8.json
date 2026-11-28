@@ -1,0 +1,380 @@
+{
+ "summary": {
+  "model": "qwen3.8:latest",
+  "n_audited": 12,
+  "n_output": 12,
+  "exact": 10,
+  "structure": 10,
+  "temporal": 12,
+  "missing": [],
+  "seconds": 21
+ },
+ "grade": {
+  "D1": {
+   "exact": true,
+   "structure": true,
+   "temporal_ok": true,
+   "got": [
+    [
+     [
+      "body_line",
+      "ge",
+      160.0
+     ],
+     [
+      "knee_min",
+      "ge",
+      160.0
+     ]
+    ]
+   ]
+  },
+  "D2": {
+   "exact": true,
+   "structure": true,
+   "temporal_ok": true,
+   "got": [
+    [
+     [
+      "knee_min",
+      "ge",
+      150.0
+     ]
+    ]
+   ]
+  },
+  "D3": {
+   "exact": false,
+   "structure": false,
+   "temporal_ok": true,
+   "got": [
+    [
+     [
+      "hip_min",
+      "le",
+      90.0
+     ]
+    ]
+   ]
+  },
+  "D4": {
+   "exact": false,
+   "structure": false,
+   "temporal_ok": true,
+   "got": [
+    [
+     [
+      "hip_min",
+      "le",
+      75.0
+     ],
+     [
+      "knee_min",
+      "le",
+      75.0
+     ]
+    ]
+   ]
+  },
+  "D5": {
+   "exact": true,
+   "structure": true,
+   "temporal_ok": true,
+   "got": [
+    [
+     [
+      "hip_min",
+      "ge",
+      145.0
+     ],
+     [
+      "knee_min",
+      "ge",
+      150.0
+     ]
+    ]
+   ]
+  },
+  "D6": {
+   "exact": true,
+   "structure": true,
+   "temporal_ok": true,
+   "got": [
+    [
+     [
+      "feet_dist",
+      "le",
+      0.45
+     ]
+    ]
+   ]
+  },
+  "D7": {
+   "exact": true,
+   "structure": true,
+   "temporal_ok": true,
+   "got": [
+    [
+     [
+      "toe_point",
+      "ge",
+      130.0
+     ]
+    ]
+   ]
+  },
+  "D8": {
+   "exact": true,
+   "structure": true,
+   "temporal_ok": true,
+   "got": [
+    [
+     [
+      "tilt",
+      "le",
+      15.0
+     ]
+    ]
+   ]
+  },
+  "D9": {
+   "exact": true,
+   "structure": true,
+   "temporal_ok": true,
+   "got": [
+    [
+     [
+      "body_line",
+      "ge",
+      160.0
+     ],
+     [
+      "knee_min",
+      "ge",
+      160.0
+     ]
+    ]
+   ]
+  },
+  "D10": {
+   "exact": true,
+   "structure": true,
+   "temporal_ok": true,
+   "got": [
+    [
+     [
+      "arms_over_head",
+      "ge",
+      0.6
+     ]
+    ]
+   ]
+  },
+  "D11": {
+   "exact": true,
+   "structure": true,
+   "temporal_ok": true,
+   "got": [
+    [
+     [
+      "arms_over_head",
+      "le",
+      -0.6
+     ]
+    ]
+   ]
+  },
+  "D12": {
+   "exact": true,
+   "structure": true,
+   "temporal_ok": true,
+   "got": [
+    [
+     [
+      "splash",
+      "le",
+      0.04
+     ]
+    ]
+   ]
+  }
+ },
+ "items": [
+  {
+   "rule_id": "D1",
+   "phase": "起跳",
+   "temporal": "F",
+   "predicates": [
+    {
+     "signal": "body_line",
+     "op": "ge",
+     "value": 160
+    },
+    {
+     "signal": "knee_min",
+     "op": "ge",
+     "value": 160
+    }
+   ],
+   "visual": ""
+  },
+  {
+   "rule_id": "D2",
+   "phase": "空中（屈体）",
+   "temporal": "G",
+   "predicates": [
+    {
+     "signal": "knee_min",
+     "op": "ge",
+     "value": 150
+    }
+   ],
+   "visual": ""
+  },
+  {
+   "rule_id": "D3",
+   "phase": "空中（屈体）",
+   "temporal": "F",
+   "predicates": [
+    {
+     "signal": "hip_min",
+     "op": "le",
+     "value": 90
+    }
+   ],
+   "visual": ""
+  },
+  {
+   "rule_id": "D4",
+   "phase": "空中（抱膝）",
+   "temporal": "F",
+   "predicates": [
+    {
+     "signal": "hip_min",
+     "op": "le",
+     "value": 75
+    },
+    {
+     "signal": "knee_min",
+     "op": "le",
+     "value": 75
+    }
+   ],
+   "visual": ""
+  },
+  {
+   "rule_id": "D5",
+   "phase": "空中（直体）",
+   "temporal": "G",
+   "predicates": [
+    {
+     "signal": "knee_min",
+     "op": "ge",
+     "value": 150
+    },
+    {
+     "signal": "hip_min",
+     "op": "ge",
+     "value": 145
+    }
+   ],
+   "visual": ""
+  },
+  {
+   "rule_id": "D6",
+   "phase": "空中",
+   "temporal": "G",
+   "predicates": [
+    {
+     "signal": "feet_dist",
+     "op": "le",
+     "value": 0.45
+    }
+   ],
+   "visual": ""
+  },
+  {
+   "rule_id": "D7",
+   "phase": "空中",
+   "temporal": "G",
+   "predicates": [
+    {
+     "signal": "toe_point",
+     "op": "ge",
+     "value": 130
+    }
+   ],
+   "visual": ""
+  },
+  {
+   "rule_id": "D8",
+   "phase": "入水前",
+   "temporal": "F",
+   "predicates": [
+    {
+     "signal": "tilt",
+     "op": "le",
+     "value": 15
+    }
+   ],
+   "visual": ""
+  },
+  {
+   "rule_id": "D9",
+   "phase": "入水前",
+   "temporal": "F",
+   "predicates": [
+    {
+     "signal": "body_line",
+     "op": "ge",
+     "value": 160
+    },
+    {
+     "signal": "knee_min",
+     "op": "ge",
+     "value": 160
+    }
+   ],
+   "visual": ""
+  },
+  {
+   "rule_id": "D10",
+   "phase": "入水前",
+   "temporal": "F",
+   "predicates": [
+    {
+     "signal": "arms_over_head",
+     "op": "ge",
+     "value": 0.6
+    }
+   ],
+   "visual": "仅适用于头先入水动作（翻腾周数为x.5）"
+  },
+  {
+   "rule_id": "D11",
+   "phase": "入水前",
+   "temporal": "F",
+   "predicates": [
+    {
+     "signal": "arms_over_head",
+     "op": "le",
+     "value": -0.6
+    }
+   ],
+   "visual": "仅适用于脚先入水动作（翻腾周数为整数）"
+  },
+  {
+   "rule_id": "D12",
+   "phase": "入水",
+   "temporal": "G",
+   "predicates": [
+    {
+     "signal": "splash",
+     "op": "le",
+     "value": 0.04
+    }
+   ],
+   "visual": ""
+  }
+ ]
+}

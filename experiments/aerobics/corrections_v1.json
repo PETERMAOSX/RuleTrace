@@ -1,0 +1,319 @@
+{
+ "_note": "Claude 对 qwen3.8 编译结果的审校（2026-10-30）。key 为 compiled_front.json 中的序号。status: fixed=已改正；confirm=需要作者/老师确认；ok_note=未改，仅加注释。依据见 reason。",
+ "8": {
+  "status": "fixed",
+  "error": "logic",
+  "reason": "两条大腿不可能同时水平；示范图 im07 为单腿吸腿 → 任一侧",
+  "predicates": [
+   {
+    "any_of": [
+     [
+      {
+       "signal": "elev",
+       "args": [
+        "L_thigh"
+       ],
+       "op": "approx",
+       "value": 0,
+       "tol": null
+      }
+     ],
+     [
+      {
+       "signal": "elev",
+       "args": [
+        "R_thigh"
+       ],
+       "op": "approx",
+       "value": 0,
+       "tol": null
+      }
+     ]
+    ]
+   }
+  ]
+ },
+ "11": {
+  "status": "fixed",
+  "error": "semantics",
+  "reason": "示范图 im11：一臂竖直上举、另一臂竖直下垂（'与地面垂直'含上下两种）；左右按示范为右上左下，另一拍可能互换 → 用析取；作者确认",
+  "predicates": [
+   {
+    "any_of": [
+     [
+      {
+       "signal": "elev",
+       "args": [
+        "R_arm"
+       ],
+       "op": "approx",
+       "value": 90,
+       "tol": null
+      },
+      {
+       "signal": "elev",
+       "args": [
+        "L_arm"
+       ],
+       "op": "approx",
+       "value": -90,
+       "tol": null
+      }
+     ],
+     [
+      {
+       "signal": "elev",
+       "args": [
+        "L_arm"
+       ],
+       "op": "approx",
+       "value": 90,
+       "tol": null
+      },
+      {
+       "signal": "elev",
+       "args": [
+        "R_arm"
+       ],
+       "op": "approx",
+       "value": -90,
+       "tol": null
+      }
+     ]
+    ]
+   }
+  ]
+ },
+ "12": {
+  "status": "fixed",
+  "error": "semantics",
+  "reason": "作者确认（2026-10-30）：'上屈且与地面成90°'= 肘关节约 90°、小臂朝上；满分选手实测大臂约 −45°、肘角约 70°，与原编译（大臂竖直）矛盾",
+  "predicates": [
+   {
+    "signal": "joint",
+    "args": [
+     "R_elbow"
+    ],
+    "op": "approx",
+    "value": 90,
+    "tol": null
+   },
+   {
+    "signal": "elev",
+    "args": [
+     "R_forearm"
+    ],
+    "op": "ge",
+    "value": 30,
+    "tol": null
+   }
+  ]
+ },
+ "14": {
+  "status": "fixed",
+  "error": "semantics",
+  "reason": "随 #12 修正后镜像；左臂伸直斜下举部分由 #13 镜像",
+  "predicates": [
+   {
+    "signal": "joint",
+    "args": [
+     "L_elbow"
+    ],
+    "op": "approx",
+    "value": 90,
+    "tol": null
+   },
+   {
+    "signal": "elev",
+    "args": [
+     "L_forearm"
+    ],
+    "op": "ge",
+    "value": 30,
+    "tol": null
+   },
+   {
+    "signal": "elev",
+    "args": [
+     "R_arm"
+    ],
+    "op": "approx",
+    "value": -45,
+    "tol": null
+   },
+   {
+    "signal": "joint",
+    "args": [
+     "R_elbow"
+    ],
+    "op": "ge",
+    "value": 165,
+    "tol": null
+   }
+  ]
+ },
+ "16": {
+  "status": "ok_note",
+  "reason": "'触头后方'中的接触关系由距离近似，另交视觉模型复核",
+  "visual": "左手触碰头后方"
+ },
+ "24": {
+  "status": "ok_note",
+  "reason": "同上",
+  "visual": "双手触碰头后方"
+ },
+ "27": {
+  "status": "fixed",
+  "error": "invalid_signal",
+  "reason": "dist 只接受点；'大腿紧贴'改为两膝距离",
+  "replace_pred": {
+   "from": {
+    "signal": "dist",
+    "args": [
+     "R_thigh",
+     "L_thigh"
+    ]
+   },
+   "to": {
+    "signal": "dist",
+    "args": [
+     "L_knee",
+     "R_knee"
+    ],
+    "op": "le",
+    "value": 0.35,
+    "tol": null
+   }
+  }
+ },
+ "29": {
+  "status": "fixed",
+  "error": "threshold",
+  "reason": "前踢高度原文未规定，'大腿水平'过严；改为大腿不低于 -30° 且膝基本伸直（研究者设定）；作者确认前踢可在半拍完成 → 判定窗口延长到击拍后 1 拍",
+  "predicates": [
+   {
+    "signal": "joint",
+    "args": [
+     "L_knee"
+    ],
+    "op": "ge",
+    "value": 165,
+    "tol": null
+   },
+   {
+    "signal": "elev",
+    "args": [
+     "R_thigh"
+    ],
+    "op": "ge",
+    "value": -30,
+    "tol": null,
+    "tol_source": "researcher"
+   },
+   {
+    "signal": "joint",
+    "args": [
+     "R_knee"
+    ],
+    "op": "ge",
+    "value": 150,
+    "tol": null,
+    "tol_source": "researcher"
+   }
+  ],
+  "window_beats": [
+   -0.5,
+   1.0
+  ]
+ },
+ "31": {
+  "status": "fixed",
+  "error": "invalid_signal",
+  "reason": "同 #27",
+  "replace_pred": {
+   "from": {
+    "signal": "dist",
+    "args": [
+     "L_thigh",
+     "R_thigh"
+    ]
+   },
+   "to": {
+    "signal": "dist",
+    "args": [
+     "L_knee",
+     "R_knee"
+    ],
+    "op": "le",
+    "value": 0.35,
+    "tol": null
+   }
+  }
+ },
+ "35": {
+  "status": "ok_note",
+  "reason": "接触关系另交视觉模型复核",
+  "visual": "左手轻触腹部、右手轻触头后方"
+ },
+ "52": {
+  "status": "fixed",
+  "error": "semantics",
+  "reason": "示范图 im33：竖直的是前臂，屈肘",
+  "predicates": [
+   {
+    "signal": "elev",
+    "args": [
+     "R_forearm"
+    ],
+    "op": "approx",
+    "value": 90,
+    "tol": null
+   },
+   {
+    "signal": "joint",
+    "args": [
+     "R_elbow"
+    ],
+    "op": "le",
+    "value": 140,
+    "tol": null
+   }
+  ]
+ },
+ "53": {
+  "status": "fixed",
+  "error": "threshold",
+  "reason": "'两腿触碰'阈值 0.1 与其它条目（并拢 ≤0.6）不一致",
+  "replace_pred": {
+   "from": {
+    "signal": "dist",
+    "args": [
+     "L_ankle",
+     "R_ankle"
+    ]
+   },
+   "to": {
+    "signal": "feet_sep",
+    "args": [],
+    "op": "le",
+    "value": 0.6,
+    "tol": null
+   }
+  }
+ },
+ "4": {
+  "status": "ok_note",
+  "reason": "原文'右肩提→左肩提→右肩提（5-6拍）'为半拍节奏，击拍点（5、6拍）为右肩、反拍为左肩；模型取击拍点姿态，合理"
+ },
+ "0": {
+  "status": "ok_note",
+  "reason": "原文未说明单侧/双侧，按双侧处理（示范图双臂屈肘）"
+ },
+ "32": {
+  "status": "fixed",
+  "error": "semantics",
+  "reason": "v1.1 更正：示范视频 R05 在 15-4 拍清楚显示'一臂上举、一臂侧平举'，即第 2 拍的镜像（模型原始编译正确）。之前依据满分视频的测量数据改成'第 3 拍镜像'是错误的——测量本身在举臂姿态下不可靠。教训：不要用有噪声的测量去消解规则歧义。",
+  "mirror_of_item": 28,
+  "mirror_of_item_legs": 29
+ }
+}

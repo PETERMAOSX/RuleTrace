@@ -1,0 +1,437 @@
+{
+ "summary": {
+  "model": "qwen3.8:latest",
+  "n_audited": 13,
+  "n_output": 13,
+  "exact": 11,
+  "structure": 11,
+  "temporal": 13,
+  "missing": [],
+  "seconds": 15
+ },
+ "grade": {
+  "V1": {
+   "exact": true,
+   "structure": true,
+   "temporal_ok": true,
+   "got": [
+    [
+     [
+      "knee_min",
+      "ge",
+      150.0
+     ]
+    ]
+   ]
+  },
+  "V2": {
+   "exact": true,
+   "structure": true,
+   "temporal_ok": true,
+   "got": [
+    [
+     [
+      "feet_dist",
+      "le",
+      0.45
+     ]
+    ]
+   ]
+  },
+  "V3": {
+   "exact": true,
+   "structure": true,
+   "temporal_ok": true,
+   "got": [
+    [
+     [
+      "elbow_min",
+      "ge",
+      150.0
+     ]
+    ]
+   ]
+  },
+  "V4": {
+   "exact": true,
+   "structure": true,
+   "temporal_ok": true,
+   "got": [
+    [
+     [
+      "feet_dist",
+      "le",
+      0.45
+     ]
+    ]
+   ]
+  },
+  "V5": {
+   "exact": false,
+   "structure": false,
+   "temporal_ok": true,
+   "got": [
+    [
+     [
+      "body_line",
+      "ge",
+      160.0
+     ],
+     [
+      "knee_min",
+      "ge",
+      160.0
+     ]
+    ],
+    [
+     [
+      "hip_min",
+      "le",
+      90.0
+     ]
+    ]
+   ]
+  },
+  "V6": {
+   "exact": true,
+   "structure": true,
+   "temporal_ok": true,
+   "got": [
+    [
+     [
+      "toe_point",
+      "ge",
+      130.0
+     ]
+    ]
+   ]
+  },
+  "V7": {
+   "exact": true,
+   "structure": true,
+   "temporal_ok": true,
+   "got": [
+    [
+     [
+      "feet_dist",
+      "le",
+      0.6
+     ]
+    ]
+   ]
+  },
+  "V8": {
+   "exact": true,
+   "structure": true,
+   "temporal_ok": true,
+   "got": [
+    [
+     [
+      "knee_min",
+      "ge",
+      130.0
+     ],
+     [
+      "tilt",
+      "le",
+      20.0
+     ]
+    ]
+   ]
+  },
+  "T1": {
+   "exact": true,
+   "structure": true,
+   "temporal_ok": true,
+   "got": [
+    [
+     [
+      "feet_dist",
+      "le",
+      0.45
+     ]
+    ]
+   ]
+  },
+  "T2": {
+   "exact": true,
+   "structure": true,
+   "temporal_ok": true,
+   "got": [
+    [
+     [
+      "toe_point",
+      "ge",
+      130.0
+     ]
+    ]
+   ]
+  },
+  "T3": {
+   "exact": false,
+   "structure": false,
+   "temporal_ok": true,
+   "got": [
+    [
+     [
+      "hip_min",
+      "le",
+      135.0
+     ]
+    ],
+    [
+     [
+      "body_line",
+      "ge",
+      160.0
+     ],
+     [
+      "knee_min",
+      "ge",
+      160.0
+     ]
+    ]
+   ]
+  },
+  "T4": {
+   "exact": true,
+   "structure": true,
+   "temporal_ok": true,
+   "got": [
+    [
+     [
+      "body_line",
+      "ge",
+      150.0
+     ]
+    ]
+   ]
+  },
+  "T5": {
+   "exact": true,
+   "structure": true,
+   "temporal_ok": true,
+   "got": [
+    [
+     [
+      "arm_spread",
+      "le",
+      0.9
+     ]
+    ]
+   ]
+  }
+ },
+ "items": [
+  {
+   "rule_id": "V1",
+   "phase": "第一腾空",
+   "temporal": "G",
+   "predicates": [
+    {
+     "signal": "knee_min",
+     "op": "ge",
+     "value": 150
+    }
+   ],
+   "visual": ""
+  },
+  {
+   "rule_id": "V2",
+   "phase": "第一腾空",
+   "temporal": "G",
+   "predicates": [
+    {
+     "signal": "feet_dist",
+     "op": "le",
+     "value": 0.45
+    }
+   ],
+   "visual": ""
+  },
+  {
+   "rule_id": "V3",
+   "phase": "推手",
+   "temporal": "F",
+   "predicates": [
+    {
+     "signal": "elbow_min",
+     "op": "ge",
+     "value": 150
+    }
+   ],
+   "visual": ""
+  },
+  {
+   "rule_id": "V4",
+   "phase": "第二腾空",
+   "temporal": "G",
+   "predicates": [
+    {
+     "signal": "feet_dist",
+     "op": "le",
+     "value": 0.45
+    }
+   ],
+   "visual": ""
+  },
+  {
+   "rule_id": "V5",
+   "phase": "第二腾空",
+   "temporal": "F",
+   "predicates": [
+    {
+     "any_of": [
+      [
+       {
+        "signal": "body_line",
+        "op": "ge",
+        "value": 160
+       },
+       {
+        "signal": "knee_min",
+        "op": "ge",
+        "value": 160
+       }
+      ],
+      [
+       {
+        "signal": "hip_min",
+        "op": "le",
+        "value": 90
+       }
+      ]
+     ]
+    }
+   ],
+   "visual": ""
+  },
+  {
+   "rule_id": "V6",
+   "phase": "第二腾空",
+   "temporal": "G",
+   "predicates": [
+    {
+     "signal": "toe_point",
+     "op": "ge",
+     "value": 130
+    }
+   ],
+   "visual": ""
+  },
+  {
+   "rule_id": "V7",
+   "phase": "落地",
+   "temporal": "G",
+   "predicates": [
+    {
+     "signal": "feet_dist",
+     "op": "le",
+     "value": 0.6
+    }
+   ],
+   "visual": "无大步（steps）"
+  },
+  {
+   "rule_id": "V8",
+   "phase": "落地",
+   "temporal": "F",
+   "predicates": [
+    {
+     "signal": "knee_min",
+     "op": "ge",
+     "value": 130
+    },
+    {
+     "signal": "tilt",
+     "op": "le",
+     "value": 20
+    }
+   ],
+   "visual": ""
+  },
+  {
+   "rule_id": "T1",
+   "phase": "腾空中段",
+   "temporal": "G",
+   "predicates": [
+    {
+     "signal": "feet_dist",
+     "op": "le",
+     "value": 0.45
+    }
+   ],
+   "visual": ""
+  },
+  {
+   "rule_id": "T2",
+   "phase": "腾空中段",
+   "temporal": "G",
+   "predicates": [
+    {
+     "signal": "toe_point",
+     "op": "ge",
+     "value": 130
+    }
+   ],
+   "visual": ""
+  },
+  {
+   "rule_id": "T3",
+   "phase": "腾空中段",
+   "temporal": "F",
+   "predicates": [
+    {
+     "any_of": [
+      [
+       {
+        "signal": "hip_min",
+        "op": "le",
+        "value": 135
+       }
+      ],
+      [
+       {
+        "signal": "body_line",
+        "op": "ge",
+        "value": 160
+       },
+       {
+        "signal": "knee_min",
+        "op": "ge",
+        "value": 160
+       }
+      ]
+     ]
+    }
+   ],
+   "visual": ""
+  },
+  {
+   "rule_id": "T4",
+   "phase": "落网前",
+   "temporal": "F",
+   "predicates": [
+    {
+     "signal": "body_line",
+     "op": "ge",
+     "value": 150
+    }
+   ],
+   "visual": "限定在落网前25%时段内"
+  },
+  {
+   "rule_id": "T5",
+   "phase": "腾空中段",
+   "temporal": "G",
+   "predicates": [
+    {
+     "signal": "arm_spread",
+     "op": "le",
+     "value": 0.9
+    }
+   ],
+   "visual": ""
+  }
+ ]
+}

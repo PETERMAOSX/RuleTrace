@@ -1,0 +1,48 @@
+{
+ "dataset": "QEVD-FIT-COACH benchmark (74 sessions, 640x360, coach feedback events)",
+ "source": "Standard exercise cues (ACE Exercise Library / NSCA technique guides), written as checkable requirements; one requirement set per exercise",
+ "unit": "repetition windows from the periodicity of the exercise's driving joint (beat-grid analogue); static stretches: whole bout",
+ "exercises": {
+  "jumping jacks": {"driver": "wrist_height", "rules": [
+     {"rule_id": "JJ1", "temporal": "F", "text": "每次开合双手举过头顶", "predicates": [{"signal": "wrist_over_head", "op": "ge", "value": 0.2}]},
+     {"rule_id": "JJ2", "temporal": "F", "text": "每次开合双脚分开超过髋宽", "predicates": [{"signal": "feet_sep", "op": "ge", "value": 1.5}]}]},
+  "high knees": {"driver": "knee_height", "rules": [
+     {"rule_id": "HK1", "temporal": "F", "text": "每次抬腿大腿至少抬到水平", "predicates": [{"signal": "thigh_elev_max", "op": "ge", "value": -15}]}]},
+  "butt kickers": {"driver": "ankle_height", "rules": [
+     {"rule_id": "BK1", "temporal": "F", "text": "每次后踢脚跟接近臀部（膝屈曲）", "predicates": [{"signal": "knee_min", "op": "le", "value": 70}]}]},
+  "squats": {"driver": "hip_height", "rules": [
+     {"rule_id": "SQ1", "temporal": "F", "text": "每次下蹲大腿接近水平（膝角 ≤ 100°）", "predicates": [{"signal": "knee_min", "op": "le", "value": 100}]},
+     {"rule_id": "SQ2", "temporal": "G", "text": "下蹲时背部挺直，躯干前倾不超过 45°", "predicates": [{"signal": "trunk_lean", "op": "le", "value": 45}]}]},
+  "squat jumps": {"driver": "hip_height", "rules": [
+     {"rule_id": "SJ1", "temporal": "F", "text": "每次起跳前下蹲到膝角 ≤ 110°", "predicates": [{"signal": "knee_min", "op": "le", "value": 110}]}]},
+  "squat kicks": {"driver": "hip_height", "rules": [
+     {"rule_id": "SK1", "temporal": "F", "text": "每次下蹲到膝角 ≤ 110°", "predicates": [{"signal": "knee_min", "op": "le", "value": 110}]},
+     {"rule_id": "SK2", "temporal": "F", "text": "踢腿时大腿抬到水平附近", "predicates": [{"signal": "thigh_elev_max", "op": "ge", "value": -20}]}]},
+  "boxing squat punches": {"driver": "hip_height", "rules": [
+     {"rule_id": "BS1", "temporal": "F", "text": "每次下蹲到膝角 ≤ 110°", "predicates": [{"signal": "knee_min", "op": "le", "value": 110}]}]},
+  "walking lunges": {"driver": "hip_height", "rules": [
+     {"rule_id": "LU1", "temporal": "F", "text": "弓步时前腿膝角约 90°（≤ 110°）", "predicates": [{"signal": "knee_min", "op": "le", "value": 110}]}]},
+  "lunge jumps": {"driver": "hip_height", "rules": [
+     {"rule_id": "LJ1", "temporal": "F", "text": "弓步落地膝角 ≤ 110°", "predicates": [{"signal": "knee_min", "op": "le", "value": 110}]}]},
+  "pushups": {"driver": "shoulder_height", "rules": [
+     {"rule_id": "PU1", "temporal": "G", "text": "身体保持一条直线（不塌腰、不撅臀）", "predicates": [{"signal": "body_line", "op": "ge", "value": 155}]},
+     {"rule_id": "PU2", "temporal": "F", "text": "每次下降肘角 ≤ 110°", "predicates": [{"signal": "elbow_min", "op": "le", "value": 110}]}]},
+  "mountain climbers": {"driver": "knee_height", "rules": [
+     {"rule_id": "MC1", "temporal": "F", "text": "每次提膝髋角 ≤ 100°（膝靠近胸部）", "predicates": [{"signal": "hip_min", "op": "le", "value": 100}]}]},
+  "good morning beginner": {"driver": "shoulder_height", "rules": [
+     {"rule_id": "GM1", "temporal": "F", "text": "以髋为轴前屈，躯干前倾 ≥ 60°", "predicates": [{"signal": "trunk_lean", "op": "ge", "value": 60}]},
+     {"rule_id": "GM2", "temporal": "G", "text": "前屈时膝关节基本伸直（≥ 140°）", "predicates": [{"signal": "knee_min", "op": "ge", "value": 140}]}]},
+  "toe touchers": {"driver": "wrist_height", "rules": [
+     {"rule_id": "TT1", "temporal": "F", "text": "每次手触及膝盖以下", "predicates": [{"signal": "wrist_below_knee", "op": "ge", "value": 0.0}]}]},
+  "floor touches": {"driver": "wrist_height", "rules": [
+     {"rule_id": "FT1", "temporal": "F", "text": "每次手触及膝盖以下", "predicates": [{"signal": "wrist_below_knee", "op": "ge", "value": 0.0}]}]},
+  "quad stretch left": {"driver": null, "rules": [
+     {"rule_id": "QL1", "temporal": "F", "text": "拉伸左腿：左膝充分屈曲（≤ 60°），右腿站直", "predicates": [{"signal": "knee_L", "op": "le", "value": 60}, {"signal": "knee_R", "op": "ge", "value": 150}]}]},
+  "quad stretch right": {"driver": null, "rules": [
+     {"rule_id": "QR1", "temporal": "F", "text": "拉伸右腿：右膝充分屈曲（≤ 60°），左腿站直", "predicates": [{"signal": "knee_R", "op": "le", "value": 60}, {"signal": "knee_L", "op": "ge", "value": 150}]}]},
+  "armcrosschest left": {"driver": null, "rules": [
+     {"rule_id": "AL1", "temporal": "F", "text": "左臂横过胸前（左腕越过身体中线）", "predicates": [{"signal": "cross_L", "op": "ge", "value": 0.1}]}]},
+  "armcrosschest right": {"driver": null, "rules": [
+     {"rule_id": "AR1", "temporal": "F", "text": "右臂横过胸前（右腕越过身体中线）", "predicates": [{"signal": "cross_R", "op": "ge", "value": 0.1}]}]}
+ }
+}

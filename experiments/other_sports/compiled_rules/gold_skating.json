@@ -1,0 +1,53 @@
+{
+ "dataset": "skating gold",
+ "rules": [
+  {
+   "rule_id": "FS2",
+   "temporal": "F",
+   "predicates": [
+    {
+     "signal": "knee_min",
+     "op": "le",
+     "value": 100
+    },
+    {
+     "signal": "hip_height",
+     "op": "le",
+     "value": 1.2
+    }
+   ]
+  },
+  {
+   "rule_id": "FS3",
+   "temporal": "F",
+   "predicates": [
+    {
+     "signal": "trunk_lean",
+     "op": "ge",
+     "value": 70
+    },
+    {
+     "signal": "thigh_elev_max",
+     "op": "ge",
+     "value": -15
+    },
+    {
+     "signal": "knee_max",
+     "op": "ge",
+     "value": 150
+    }
+   ]
+  },
+  {
+   "rule_id": "FS4",
+   "temporal": "F",
+   "predicates": [
+    {
+     "signal": "thigh_elev_max",
+     "op": "ge",
+     "value": 10
+    }
+   ]
+  }
+ ]
+}

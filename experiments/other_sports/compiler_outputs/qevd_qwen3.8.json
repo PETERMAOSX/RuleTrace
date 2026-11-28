@@ -1,0 +1,657 @@
+{
+ "summary": {
+  "model": "qwen3.8:latest",
+  "n_audited": 23,
+  "n_output": 23,
+  "exact": 23,
+  "structure": 23,
+  "temporal": 23,
+  "missing": [],
+  "seconds": 369
+ },
+ "grade": {
+  "JJ1": {
+   "exact": true,
+   "structure": true,
+   "temporal_ok": true,
+   "got": [
+    [
+     [
+      "wrist_over_head",
+      "ge",
+      0.2
+     ]
+    ]
+   ]
+  },
+  "JJ2": {
+   "exact": true,
+   "structure": true,
+   "temporal_ok": true,
+   "got": [
+    [
+     [
+      "feet_sep",
+      "ge",
+      1.5
+     ]
+    ]
+   ]
+  },
+  "HK1": {
+   "exact": true,
+   "structure": true,
+   "temporal_ok": true,
+   "got": [
+    [
+     [
+      "thigh_elev_max",
+      "ge",
+      -15.0
+     ]
+    ]
+   ]
+  },
+  "BK1": {
+   "exact": true,
+   "structure": true,
+   "temporal_ok": true,
+   "got": [
+    [
+     [
+      "knee_min",
+      "le",
+      70.0
+     ]
+    ]
+   ]
+  },
+  "SQ1": {
+   "exact": true,
+   "structure": true,
+   "temporal_ok": true,
+   "got": [
+    [
+     [
+      "knee_min",
+      "le",
+      100.0
+     ]
+    ]
+   ]
+  },
+  "SQ2": {
+   "exact": true,
+   "structure": true,
+   "temporal_ok": true,
+   "got": [
+    [
+     [
+      "trunk_lean",
+      "le",
+      45.0
+     ]
+    ]
+   ]
+  },
+  "SJ1": {
+   "exact": true,
+   "structure": true,
+   "temporal_ok": true,
+   "got": [
+    [
+     [
+      "knee_min",
+      "le",
+      110.0
+     ]
+    ]
+   ]
+  },
+  "SK1": {
+   "exact": true,
+   "structure": true,
+   "temporal_ok": true,
+   "got": [
+    [
+     [
+      "knee_min",
+      "le",
+      110.0
+     ]
+    ]
+   ]
+  },
+  "SK2": {
+   "exact": true,
+   "structure": true,
+   "temporal_ok": true,
+   "got": [
+    [
+     [
+      "thigh_elev_max",
+      "ge",
+      -20.0
+     ]
+    ]
+   ]
+  },
+  "BS1": {
+   "exact": true,
+   "structure": true,
+   "temporal_ok": true,
+   "got": [
+    [
+     [
+      "knee_min",
+      "le",
+      110.0
+     ]
+    ]
+   ]
+  },
+  "LU1": {
+   "exact": true,
+   "structure": true,
+   "temporal_ok": true,
+   "got": [
+    [
+     [
+      "knee_min",
+      "le",
+      110.0
+     ]
+    ]
+   ]
+  },
+  "LJ1": {
+   "exact": true,
+   "structure": true,
+   "temporal_ok": true,
+   "got": [
+    [
+     [
+      "knee_min",
+      "le",
+      110.0
+     ]
+    ]
+   ]
+  },
+  "PU1": {
+   "exact": true,
+   "structure": true,
+   "temporal_ok": true,
+   "got": [
+    [
+     [
+      "body_line",
+      "ge",
+      155.0
+     ]
+    ]
+   ]
+  },
+  "PU2": {
+   "exact": true,
+   "structure": true,
+   "temporal_ok": true,
+   "got": [
+    [
+     [
+      "elbow_min",
+      "le",
+      110.0
+     ]
+    ]
+   ]
+  },
+  "MC1": {
+   "exact": true,
+   "structure": true,
+   "temporal_ok": true,
+   "got": [
+    [
+     [
+      "hip_min",
+      "le",
+      100.0
+     ]
+    ]
+   ]
+  },
+  "GM1": {
+   "exact": true,
+   "structure": true,
+   "temporal_ok": true,
+   "got": [
+    [
+     [
+      "trunk_lean",
+      "ge",
+      60.0
+     ]
+    ]
+   ]
+  },
+  "GM2": {
+   "exact": true,
+   "structure": true,
+   "temporal_ok": true,
+   "got": [
+    [
+     [
+      "knee_min",
+      "ge",
+      140.0
+     ]
+    ]
+   ]
+  },
+  "TT1": {
+   "exact": true,
+   "structure": true,
+   "temporal_ok": true,
+   "got": [
+    [
+     [
+      "wrist_below_knee",
+      "ge",
+      0.0
+     ]
+    ]
+   ]
+  },
+  "FT1": {
+   "exact": true,
+   "structure": true,
+   "temporal_ok": true,
+   "got": [
+    [
+     [
+      "wrist_below_knee",
+      "ge",
+      0.0
+     ]
+    ]
+   ]
+  },
+  "QL1": {
+   "exact": true,
+   "structure": true,
+   "temporal_ok": true,
+   "got": [
+    [
+     [
+      "knee_L",
+      "le",
+      60.0
+     ],
+     [
+      "knee_R",
+      "ge",
+      150.0
+     ]
+    ]
+   ]
+  },
+  "QR1": {
+   "exact": true,
+   "structure": true,
+   "temporal_ok": true,
+   "got": [
+    [
+     [
+      "knee_L",
+      "ge",
+      150.0
+     ],
+     [
+      "knee_R",
+      "le",
+      60.0
+     ]
+    ]
+   ]
+  },
+  "AL1": {
+   "exact": true,
+   "structure": true,
+   "temporal_ok": true,
+   "got": [
+    [
+     [
+      "cross_L",
+      "ge",
+      0.1
+     ]
+    ]
+   ]
+  },
+  "AR1": {
+   "exact": true,
+   "structure": true,
+   "temporal_ok": true,
+   "got": [
+    [
+     [
+      "cross_R",
+      "ge",
+      0.1
+     ]
+    ]
+   ]
+  }
+ },
+ "items": [
+  {
+   "rule_id": "JJ1",
+   "phase": "开合跳",
+   "temporal": "F",
+   "predicates": [
+    {
+     "signal": "wrist_over_head",
+     "op": "ge",
+     "value": 0.2
+    }
+   ],
+   "visual": ""
+  },
+  {
+   "rule_id": "JJ2",
+   "phase": "开合跳",
+   "temporal": "F",
+   "predicates": [
+    {
+     "signal": "feet_sep",
+     "op": "ge",
+     "value": 1.5
+    }
+   ],
+   "visual": ""
+  },
+  {
+   "rule_id": "HK1",
+   "phase": "高抬腿",
+   "temporal": "F",
+   "predicates": [
+    {
+     "signal": "thigh_elev_max",
+     "op": "ge",
+     "value": -15
+    }
+   ],
+   "visual": ""
+  },
+  {
+   "rule_id": "BK1",
+   "phase": "后踢腿跑",
+   "temporal": "F",
+   "predicates": [
+    {
+     "signal": "knee_min",
+     "op": "le",
+     "value": 70
+    }
+   ],
+   "visual": ""
+  },
+  {
+   "rule_id": "SQ1",
+   "phase": "深蹲",
+   "temporal": "F",
+   "predicates": [
+    {
+     "signal": "knee_min",
+     "op": "le",
+     "value": 100
+    }
+   ],
+   "visual": ""
+  },
+  {
+   "rule_id": "SQ2",
+   "phase": "深蹲",
+   "temporal": "G",
+   "predicates": [
+    {
+     "signal": "trunk_lean",
+     "op": "le",
+     "value": 45
+    }
+   ],
+   "visual": ""
+  },
+  {
+   "rule_id": "SJ1",
+   "phase": "深蹲跳",
+   "temporal": "F",
+   "predicates": [
+    {
+     "signal": "knee_min",
+     "op": "le",
+     "value": 110
+    }
+   ],
+   "visual": ""
+  },
+  {
+   "rule_id": "SK1",
+   "phase": "深蹲踢腿",
+   "temporal": "F",
+   "predicates": [
+    {
+     "signal": "knee_min",
+     "op": "le",
+     "value": 110
+    }
+   ],
+   "visual": ""
+  },
+  {
+   "rule_id": "SK2",
+   "phase": "深蹲踢腿",
+   "temporal": "F",
+   "predicates": [
+    {
+     "signal": "thigh_elev_max",
+     "op": "ge",
+     "value": -20
+    }
+   ],
+   "visual": ""
+  },
+  {
+   "rule_id": "BS1",
+   "phase": "深蹲出拳",
+   "temporal": "F",
+   "predicates": [
+    {
+     "signal": "knee_min",
+     "op": "le",
+     "value": 110
+    }
+   ],
+   "visual": ""
+  },
+  {
+   "rule_id": "LU1",
+   "phase": "行进弓步",
+   "temporal": "F",
+   "predicates": [
+    {
+     "signal": "knee_min",
+     "op": "le",
+     "value": 110
+    }
+   ],
+   "visual": ""
+  },
+  {
+   "rule_id": "LJ1",
+   "phase": "弓步跳",
+   "temporal": "F",
+   "predicates": [
+    {
+     "signal": "knee_min",
+     "op": "le",
+     "value": 110
+    }
+   ],
+   "visual": ""
+  },
+  {
+   "rule_id": "PU1",
+   "phase": "俯卧撑",
+   "temporal": "G",
+   "predicates": [
+    {
+     "signal": "body_line",
+     "op": "ge",
+     "value": 155
+    }
+   ],
+   "visual": ""
+  },
+  {
+   "rule_id": "PU2",
+   "phase": "俯卧撑",
+   "temporal": "F",
+   "predicates": [
+    {
+     "signal": "elbow_min",
+     "op": "le",
+     "value": 110
+    }
+   ],
+   "visual": ""
+  },
+  {
+   "rule_id": "MC1",
+   "phase": "登山跑",
+   "temporal": "F",
+   "predicates": [
+    {
+     "signal": "hip_min",
+     "op": "le",
+     "value": 100
+    }
+   ],
+   "visual": ""
+  },
+  {
+   "rule_id": "GM1",
+   "phase": "早安式体前屈",
+   "temporal": "F",
+   "predicates": [
+    {
+     "signal": "trunk_lean",
+     "op": "ge",
+     "value": 60
+    }
+   ],
+   "visual": ""
+  },
+  {
+   "rule_id": "GM2",
+   "phase": "早安式体前屈",
+   "temporal": "G",
+   "predicates": [
+    {
+     "signal": "knee_min",
+     "op": "ge",
+     "value": 140
+    }
+   ],
+   "visual": ""
+  },
+  {
+   "rule_id": "TT1",
+   "phase": "摸脚尖",
+   "temporal": "F",
+   "predicates": [
+    {
+     "signal": "wrist_below_knee",
+     "op": "ge",
+     "value": 0.0
+    }
+   ],
+   "visual": ""
+  },
+  {
+   "rule_id": "FT1",
+   "phase": "摸地",
+   "temporal": "F",
+   "predicates": [
+    {
+     "signal": "wrist_below_knee",
+     "op": "ge",
+     "value": 0.0
+    }
+   ],
+   "visual": ""
+  },
+  {
+   "rule_id": "QL1",
+   "phase": "左腿股四头肌拉伸",
+   "temporal": "F",
+   "predicates": [
+    {
+     "signal": "knee_L",
+     "op": "le",
+     "value": 60
+    },
+    {
+     "signal": "knee_R",
+     "op": "ge",
+     "value": 150
+    }
+   ],
+   "visual": ""
+  },
+  {
+   "rule_id": "QR1",
+   "phase": "右腿股四头肌拉伸",
+   "temporal": "F",
+   "predicates": [
+    {
+     "signal": "knee_R",
+     "op": "le",
+     "value": 60
+    },
+    {
+     "signal": "knee_L",
+     "op": "ge",
+     "value": 150
+    }
+   ],
+   "visual": ""
+  },
+  {
+   "rule_id": "AL1",
+   "phase": "左臂胸前交叉拉伸",
+   "temporal": "F",
+   "predicates": [
+    {
+     "signal": "cross_L",
+     "op": "ge",
+     "value": 0.1
+    }
+   ],
+   "visual": ""
+  },
+  {
+   "rule_id": "AR1",
+   "phase": "右臂胸前交叉拉伸",
+   "temporal": "F",
+   "predicates": [
+    {
+     "signal": "cross_R",
+     "op": "ge",
+     "value": 0.1
+    }
+   ],
+   "visual": ""
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "dataset": "AQA-7 (gym_vault, trampoline, diving)",
+ "note": "AQA-7 has no phase labels; phases come from a temporal template (diving: phase proportions transferred from FineDiving annotations; vault: fixed proportions; trampoline: bounce segmentation from the hip-height periodicity).",
+ "sports": {
+  "diving": {"source": "World Aquatics Diving Technical Rules D 8 (same as FineDiving document)", "rules_from": "rules_diving_v1.json", "position": "inferred from pose (FIG/FINA angle definitions)"},
+  "gym_vault": {"source": "FIG Code of Points 2025-2028, Vault execution deductions (first flight, support, second flight, landing)",
+   "phases": {"first_flight": [0.25, 0.42], "support": [0.40, 0.50], "second_flight": [0.50, 0.85], "landing": [0.85, 1.0]},
+   "rules": [
+    {"rule_id": "V1", "phase": "first_flight", "temporal": "G", "text": "第一腾空膝伸直", "clause": "Vault E: bent knees (first flight)", "predicates": [{"signal": "knee_min", "op": "ge", "value": 150}]},
+    {"rule_id": "V2", "phase": "first_flight", "temporal": "G", "text": "第一腾空双腿并拢", "clause": "Vault E: leg/knee separation", "predicates": [{"signal": "feet_dist", "op": "le", "value": 0.45}]},
+    {"rule_id": "V3", "phase": "support", "temporal": "F", "text": "推手时手臂伸直", "clause": "Vault E: bent arms in support", "predicates": [{"signal": "elbow_min", "op": "ge", "value": 150}]},
+    {"rule_id": "V4", "phase": "second_flight", "temporal": "G", "text": "第二腾空双腿并拢", "clause": "Vault E: leg/knee separation (second flight)", "predicates": [{"signal": "feet_dist", "op": "le", "value": 0.45}]},
+    {"rule_id": "V5", "phase": "second_flight", "temporal": "F", "text": "第二腾空空翻姿势明确（直体伸直或团身/屈体紧凑）", "clause": "Vault E: exactness of body position", "predicates_any": [[{"signal": "body_line", "op": "ge", "value": 160}, {"signal": "knee_min", "op": "ge", "value": 160}], [{"signal": "hip_max", "op": "le", "value": 90}]]},
+    {"rule_id": "V6", "phase": "second_flight", "temporal": "G", "text": "第二腾空脚尖绷直", "clause": "Vault E: toes/feet (form)", "predicates": [{"signal": "toe_point", "op": "ge", "value": 130}]},
+    {"rule_id": "V7", "phase": "landing", "temporal": "G", "text": "落地双脚并拢、站稳", "clause": "Vault landing: feet apart / steps", "predicates": [{"signal": "feet_dist", "op": "le", "value": 0.6}]},
+    {"rule_id": "V8", "phase": "landing", "temporal": "F", "text": "落地后身体直立（无深蹲）", "clause": "Vault landing: deep squat / body posture", "predicates": [{"signal": "knee_min", "op": "ge", "value": 130}, {"signal": "tilt", "op": "le", "value": 20}]}
+   ]},
+  "trampoline": {"source": "FIG Trampoline Code of Points 2025-2028, §13.2 positions, §20.2 execution deductions",
+   "phases": "per element: between consecutive bed contacts (local maxima of hip y in image coordinates)",
+   "rules": [
+    {"rule_id": "T1", "phase": "element_mid", "temporal": "G", "text": "腾空时双腿并拢", "clause": "§20.2.1.2 feet/knees not together", "predicates": [{"signal": "feet_dist", "op": "le", "value": 0.45}]},
+    {"rule_id": "T2", "phase": "element_mid", "temporal": "G", "text": "腾空时脚尖绷直", "clause": "§20.2.1.2 toes not pointed", "predicates": [{"signal": "toe_point", "op": "ge", "value": 130}]},
+    {"rule_id": "T3", "phase": "element_mid", "temporal": "F", "text": "姿势明确：团身/屈体髋角 ≤ 135°，或直体髋角 > 135° 且膝伸直", "clause": "§13.2 positions; §20.2.1.2 bent knees", "predicates_any": [[{"signal": "hip_max", "op": "le", "value": 110}], [{"signal": "body_line", "op": "ge", "value": 160}, {"signal": "knee_min", "op": "ge", "value": 160}]]},
+    {"rule_id": "T4", "phase": "element_end", "temporal": "F", "text": "落网前及时打开成直体", "clause": "§20.2.1.3 opening late", "predicates": [{"signal": "body_line", "op": "ge", "value": 150}]},
+    {"rule_id": "T5", "phase": "element_mid", "temporal": "G", "text": "手臂不过分外展（肘贴近躯干）", "clause": "§20.2.1.1 arms", "predicates": [{"signal": "arm_spread", "op": "le", "value": 0.9}]}
+   ]}
+ }
+}

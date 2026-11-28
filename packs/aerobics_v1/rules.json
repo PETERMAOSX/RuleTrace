@@ -1,0 +1,7436 @@
+{
+ "version": "v1.1-cal",
+ "note": "v1 with the mirrored side of waist_L/R and shoulder_lift fixed (6 instances: R04m@6-5,6-6; R05m@6-7,6-8; R06m@7-5; R07m@7-7)",
+ "frozen": "2026-10-30",
+ "n_items": 54,
+ "n_instances": 132,
+ "calibration": {
+  "cap": {
+   "elev": 20.0,
+   "joint": 20.0,
+   "between": 20.0,
+   "dist": 0.3,
+   "feet_sep": 0.5,
+   "shoulder_lift": 0.05
+  },
+  "n_adjusted_atoms": 70,
+  "log": [
+   {
+    "rule": "R00@1-2",
+    "signal": "joint",
+    "args": [
+     "L_elbow"
+    ],
+    "op": "approx",
+    "old": 90,
+    "new": 107.45,
+    "exemplar": 107.45
+   },
+   {
+    "rule": "R00m@5-1",
+    "signal": "joint",
+    "args": [
+     "L_elbow"
+    ],
+    "op": "approx",
+    "old": 90,
+    "new": 110.0,
+    "exemplar": 111.58
+   },
+   {
+    "rule": "R00m@5-3",
+    "signal": "joint",
+    "args": [
+     "L_elbow"
+    ],
+    "op": "approx",
+    "old": 90,
+    "new": 108.45,
+    "exemplar": 108.45
+   },
+   {
+    "rule": "R02@2-4",
+    "signal": "elev",
+    "args": [
+     "R_upperarm"
+    ],
+    "op": "approx",
+    "old": 0,
+    "new": -20.0,
+    "exemplar": -37.51
+   },
+   {
+    "rule": "R02m@6-4",
+    "signal": "elev",
+    "args": [
+     "R_upperarm"
+    ],
+    "op": "approx",
+    "old": 0,
+    "new": -20.0,
+    "exemplar": -26.0
+   },
+   {
+    "rule": "R02m@6-4",
+    "signal": "elev",
+    "args": [
+     "L_upperarm"
+    ],
+    "op": "approx",
+    "old": 0,
+    "new": -15.39,
+    "exemplar": -15.39
+   },
+   {
+    "rule": "R03@2-4",
+    "signal": "feet_sep",
+    "args": [],
+    "op": "le",
+    "old": 0.6,
+    "new": 0.7,
+    "exemplar": 0.65
+   },
+   {
+    "rule": "R03m@6-4",
+    "signal": "feet_sep",
+    "args": [],
+    "op": "le",
+    "old": 0.6,
+    "new": 0.974,
+    "exemplar": 0.92
+   },
+   {
+    "rule": "R04@2-5",
+    "signal": "shoulder_lift",
+    "args": [
+     "R"
+    ],
+    "op": "ge",
+    "old": 0.05,
+    "new": 0.024,
+    "exemplar": 0.03
+   },
+   {
+    "rule": "R08@3-6",
+    "signal": "elev",
+    "args": [
+     "R_thigh"
+    ],
+    "op": "approx",
+    "old": 0,
+    "new": -20.0,
+    "exemplar": -43.24
+   },
+   {
+    "rule": "R08@3-8",
+    "signal": "elev",
+    "args": [
+     "L_thigh"
+    ],
+    "op": "approx",
+    "old": 0,
+    "new": -20.0,
+    "exemplar": -32.38
+   },
+   {
+    "rule": "R08m@7-6",
+    "signal": "elev",
+    "args": [
+     "L_thigh"
+    ],
+    "op": "approx",
+    "old": 0,
+    "new": -20.0,
+    "exemplar": -61.34
+   },
+   {
+    "rule": "R08m@7-8",
+    "signal": "elev",
+    "args": [
+     "R_thigh"
+    ],
+    "op": "approx",
+    "old": 0,
+    "new": -20.0,
+    "exemplar": -47.09
+   },
+   {
+    "rule": "R11@4-7",
+    "signal": "elev",
+    "args": [
+     "R_arm"
+    ],
+    "op": "approx",
+    "old": 90,
+    "new": 74.73,
+    "exemplar": 74.73
+   },
+   {
+    "rule": "R11@4-7",
+    "signal": "elev",
+    "args": [
+     "L_arm"
+    ],
+    "op": "approx",
+    "old": -90,
+    "new": -70.0,
+    "exemplar": -2.93
+   },
+   {
+    "rule": "R11@4-8",
+    "signal": "elev",
+    "args": [
+     "R_arm"
+    ],
+    "op": "approx",
+    "old": -90,
+    "new": -70.0,
+    "exemplar": -33.4
+   },
+   {
+    "rule": "R11m@8-7",
+    "signal": "elev",
+    "args": [
+     "L_arm"
+    ],
+    "op": "approx",
+    "old": -90,
+    "new": -70.0,
+    "exemplar": -38.69
+   },
+   {
+    "rule": "R11m@8-8",
+    "signal": "elev",
+    "args": [
+     "L_arm"
+    ],
+    "op": "approx",
+    "old": -90,
+    "new": -70.68,
+    "exemplar": -70.68
+   },
+   {
+    "rule": "R12@9-1",
+    "signal": "joint",
+    "args": [
+     "R_elbow"
+    ],
+    "op": "approx",
+    "old": 90,
+    "new": 70.0,
+    "exemplar": 41.57
+   },
+   {
+    "rule": "R12m@13-1",
+    "signal": "joint",
+    "args": [
+     "L_elbow"
+    ],
+    "op": "approx",
+    "old": 90,
+    "new": 70.0,
+    "exemplar": 59.85
+   },
+   {
+    "rule": "R13@9-1",
+    "signal": "joint",
+    "args": [
+     "L_elbow"
+    ],
+    "op": "ge",
+    "old": 165,
+    "new": 156.776,
+    "exemplar": 159.78
+   },
+   {
+    "rule": "R13m@13-1",
+    "signal": "joint",
+    "args": [
+     "R_elbow"
+    ],
+    "op": "ge",
+    "old": 165,
+    "new": 152.083,
+    "exemplar": 155.08
+   },
+   {
+    "rule": "R13m@13-2",
+    "signal": "joint",
+    "args": [
+     "R_elbow"
+    ],
+    "op": "ge",
+    "old": 165,
+    "new": 161.468,
+    "exemplar": 164.47
+   },
+   {
+    "rule": "R14@9-3",
+    "signal": "joint",
+    "args": [
+     "L_elbow"
+    ],
+    "op": "approx",
+    "old": 90,
+    "new": 70.0,
+    "exemplar": 54.78
+   },
+   {
+    "rule": "R14@9-3",
+    "signal": "joint",
+    "args": [
+     "R_elbow"
+    ],
+    "op": "ge",
+    "old": 165,
+    "new": 156.226,
+    "exemplar": 159.23
+   },
+   {
+    "rule": "R14@9-4",
+    "signal": "joint",
+    "args": [
+     "L_elbow"
+    ],
+    "op": "approx",
+    "old": 90,
+    "new": 109.46,
+    "exemplar": 109.46
+   },
+   {
+    "rule": "R14m@13-3",
+    "signal": "joint",
+    "args": [
+     "L_elbow"
+    ],
+    "op": "ge",
+    "old": 165,
+    "new": 161.353,
+    "exemplar": 164.35
+   },
+   {
+    "rule": "R14m@13-4",
+    "signal": "joint",
+    "args": [
+     "R_elbow"
+    ],
+    "op": "approx",
+    "old": 90,
+    "new": 105.65,
+    "exemplar": 105.65
+   },
+   {
+    "rule": "R15@9-8",
+    "signal": "elev",
+    "args": [
+     "R_arm"
+    ],
+    "op": "approx",
+    "old": 45,
+    "new": 26.94,
+    "exemplar": 26.94
+   },
+   {
+    "rule": "R16@9-8",
+    "signal": "dist",
+    "args": [
+     "L_wrist",
+     "head_back"
+    ],
+    "op": "le",
+    "old": 0.35,
+    "new": 0.65,
+    "exemplar": 0.63
+   },
+   {
+    "rule": "R16m@13-8",
+    "signal": "dist",
+    "args": [
+     "R_wrist",
+     "head_back"
+    ],
+    "op": "le",
+    "old": 0.35,
+    "new": 0.65,
+    "exemplar": 0.8
+   },
+   {
+    "rule": "R17@9-8",
+    "signal": "joint",
+    "args": [
+     "L_knee"
+    ],
+    "op": "ge",
+    "old": 165,
+    "new": 159.338,
+    "exemplar": 162.34
+   },
+   {
+    "rule": "R17@9-8",
+    "signal": "joint",
+    "args": [
+     "R_knee"
+    ],
+    "op": "ge",
+    "old": 140,
+    "new": 131.401,
+    "exemplar": 134.4
+   },
+   {
+    "rule": "R17m@13-8",
+    "signal": "joint",
+    "args": [
+     "R_knee"
+    ],
+    "op": "ge",
+    "old": 165,
+    "new": 150.834,
+    "exemplar": 153.83
+   },
+   {
+    "rule": "R17m@13-8",
+    "signal": "joint",
+    "args": [
+     "L_knee"
+    ],
+    "op": "ge",
+    "old": 140,
+    "new": 126.202,
+    "exemplar": 129.2
+   },
+   {
+    "rule": "R18@10-2",
+    "signal": "joint",
+    "args": [
+     "R_elbow"
+    ],
+    "op": "ge",
+    "old": 165,
+    "new": 160.667,
+    "exemplar": 163.67
+   },
+   {
+    "rule": "R18m@14-2",
+    "signal": "joint",
+    "args": [
+     "L_elbow"
+    ],
+    "op": "ge",
+    "old": 165,
+    "new": 145.0,
+    "exemplar": 135.19
+   },
+   {
+    "rule": "R20@10-2",
+    "signal": "feet_sep",
+    "args": [],
+    "op": "le",
+    "old": 0.6,
+    "new": 0.902,
+    "exemplar": 0.85
+   },
+   {
+    "rule": "R20m@14-2",
+    "signal": "joint",
+    "args": [
+     "R_knee"
+    ],
+    "op": "ge",
+    "old": 140,
+    "new": 124.508,
+    "exemplar": 127.51
+   },
+   {
+    "rule": "R20m@14-2",
+    "signal": "joint",
+    "args": [
+     "L_knee"
+    ],
+    "op": "ge",
+    "old": 165,
+    "new": 160.416,
+    "exemplar": 163.42
+   },
+   {
+    "rule": "R20m@14-2",
+    "signal": "feet_sep",
+    "args": [],
+    "op": "le",
+    "old": 0.6,
+    "new": 1.064,
+    "exemplar": 1.01
+   },
+   {
+    "rule": "R21m@14-4",
+    "signal": "joint",
+    "args": [
+     "R_elbow"
+    ],
+    "op": "ge",
+    "old": 165,
+    "new": 161.544,
+    "exemplar": 164.54
+   },
+   {
+    "rule": "R24m@14-7",
+    "signal": "dist",
+    "args": [
+     "R_wrist",
+     "head_back"
+    ],
+    "op": "le",
+    "old": 0.35,
+    "new": 0.386,
+    "exemplar": 0.36
+   },
+   {
+    "rule": "R24m@14-7",
+    "signal": "dist",
+    "args": [
+     "L_wrist",
+     "head_back"
+    ],
+    "op": "le",
+    "old": 0.35,
+    "new": 0.395,
+    "exemplar": 0.37
+   },
+   {
+    "rule": "R28m@15-2",
+    "signal": "elev",
+    "args": [
+     "R_arm"
+    ],
+    "op": "approx",
+    "old": 90,
+    "new": 70.0,
+    "exemplar": 58.66
+   },
+   {
+    "rule": "R28m@15-2",
+    "signal": "joint",
+    "args": [
+     "R_elbow"
+    ],
+    "op": "ge",
+    "old": 165,
+    "new": 160.257,
+    "exemplar": 163.26
+   },
+   {
+    "rule": "R29@11-2",
+    "signal": "elev",
+    "args": [
+     "R_thigh"
+    ],
+    "op": "ge",
+    "old": -30,
+    "new": -50.0,
+    "exemplar": -70.59
+   },
+   {
+    "rule": "R29m@15-2",
+    "signal": "elev",
+    "args": [
+     "L_thigh"
+    ],
+    "op": "ge",
+    "old": -30,
+    "new": -50.0,
+    "exemplar": -71.57
+   },
+   {
+    "rule": "R30@11-3",
+    "signal": "elev",
+    "args": [
+     "R_arm"
+    ],
+    "op": "approx",
+    "old": 0,
+    "new": 20.0,
+    "exemplar": 20.15
+   },
+   {
+    "rule": "R32@11-4",
+    "signal": "elev",
+    "args": [
+     "R_arm"
+    ],
+    "op": "approx",
+    "old": 90,
+    "new": 70.0,
+    "exemplar": 63.81
+   },
+   {
+    "rule": "R32@11-4",
+    "signal": "joint",
+    "args": [
+     "R_elbow"
+    ],
+    "op": "ge",
+    "old": 165,
+    "new": 159.565,
+    "exemplar": 162.56
+   },
+   {
+    "rule": "R32@11-4",
+    "signal": "joint",
+    "args": [
+     "R_knee"
+    ],
+    "op": "ge",
+    "old": 165,
+    "new": 160.434,
+    "exemplar": 163.43
+   },
+   {
+    "rule": "R32@11-4",
+    "signal": "elev",
+    "args": [
+     "L_thigh"
+    ],
+    "op": "ge",
+    "old": -30,
+    "new": -50.0,
+    "exemplar": -83.38
+   },
+   {
+    "rule": "R32m@15-4",
+    "signal": "joint",
+    "args": [
+     "L_knee"
+    ],
+    "op": "ge",
+    "old": 165,
+    "new": 161.811,
+    "exemplar": 164.81
+   },
+   {
+    "rule": "R32m@15-4",
+    "signal": "elev",
+    "args": [
+     "R_thigh"
+    ],
+    "op": "ge",
+    "old": -30,
+    "new": -50.0,
+    "exemplar": -78.2
+   },
+   {
+    "rule": "R33m@16-1",
+    "signal": "joint",
+    "args": [
+     "R_elbow"
+    ],
+    "op": "ge",
+    "old": 165,
+    "new": 152.973,
+    "exemplar": 155.97
+   },
+   {
+    "rule": "R35@12-5",
+    "signal": "dist",
+    "args": [
+     "R_wrist",
+     "head_back"
+    ],
+    "op": "le",
+    "old": 0.35,
+    "new": 0.393,
+    "exemplar": 0.36
+   },
+   {
+    "rule": "R35m@16-5",
+    "signal": "dist",
+    "args": [
+     "L_wrist",
+     "head_back"
+    ],
+    "op": "le",
+    "old": 0.35,
+    "new": 0.65,
+    "exemplar": 0.78
+   },
+   {
+    "rule": "R37@12-7",
+    "signal": "joint",
+    "args": [
+     "R_elbow"
+    ],
+    "op": "ge",
+    "old": 165,
+    "new": 160.688,
+    "exemplar": 163.69
+   },
+   {
+    "rule": "R37m@16-7",
+    "signal": "joint",
+    "args": [
+     "R_elbow"
+    ],
+    "op": "ge",
+    "old": 165,
+    "new": 154.995,
+    "exemplar": 157.99
+   },
+   {
+    "rule": "R40@17-6",
+    "signal": "feet_sep",
+    "args": [],
+    "op": "le",
+    "old": 0.6,
+    "new": 0.677,
+    "exemplar": 0.63
+   },
+   {
+    "rule": "R43@18-7",
+    "signal": "joint",
+    "args": [
+     "R_elbow"
+    ],
+    "op": "ge",
+    "old": 160,
+    "new": 150.702,
+    "exemplar": 153.7
+   },
+   {
+    "rule": "R47m@25-6",
+    "signal": "joint",
+    "args": [
+     "L_knee"
+    ],
+    "op": "ge",
+    "old": 165,
+    "new": 161.434,
+    "exemplar": 164.43
+   },
+   {
+    "rule": "R48@23-4",
+    "signal": "elev",
+    "args": [
+     "L_arm"
+    ],
+    "op": "approx",
+    "old": 45,
+    "new": 25.0,
+    "exemplar": 9.55
+   },
+   {
+    "rule": "R48m@27-4",
+    "signal": "elev",
+    "args": [
+     "R_arm"
+    ],
+    "op": "approx",
+    "old": 45,
+    "new": 25.0,
+    "exemplar": 3.48
+   },
+   {
+    "rule": "R51@24-7",
+    "signal": "elev",
+    "args": [
+     "R_arm"
+    ],
+    "op": "approx",
+    "old": 90,
+    "new": 70.25,
+    "exemplar": 70.25
+   },
+   {
+    "rule": "R51@24-7",
+    "signal": "joint",
+    "args": [
+     "R_elbow"
+    ],
+    "op": "ge",
+    "old": 165,
+    "new": 160.154,
+    "exemplar": 163.15
+   },
+   {
+    "rule": "R51m@28-7",
+    "signal": "joint",
+    "args": [
+     "L_elbow"
+    ],
+    "op": "ge",
+    "old": 165,
+    "new": 150.887,
+    "exemplar": 153.89
+   },
+   {
+    "rule": "R52@24-8",
+    "signal": "elev",
+    "args": [
+     "R_forearm"
+    ],
+    "op": "approx",
+    "old": 90,
+    "new": 70.0,
+    "exemplar": 68.07
+   },
+   {
+    "rule": "R53m@28-8",
+    "signal": "feet_sep",
+    "args": [],
+    "op": "le",
+    "old": 0.6,
+    "new": 0.715,
+    "exemplar": 0.67
+   }
+  ]
+ },
+ "instances": [
+  {
+   "rule_id": "R00",
+   "src_item": 0,
+   "section": "1",
+   "side": "front",
+   "eight": 1,
+   "beat": 1,
+   "count": "1-1",
+   "part": "arm",
+   "temporal": "F",
+   "text": "第 1-3 拍 手臂动作：大臂小臂 90°夹角。",
+   "predicates": [
+    {
+     "signal": "joint",
+     "args": [
+      "L_elbow"
+     ],
+     "op": "approx",
+     "value": 90,
+     "tol": 15.0,
+     "tol_source": "default"
+    },
+    {
+     "signal": "joint",
+     "args": [
+      "R_elbow"
+     ],
+     "op": "approx",
+     "value": 90,
+     "tol": 15.0,
+     "tol_source": "default"
+    }
+   ],
+   "visual": "",
+   "source": {
+    "document": "完整动作标准.pdf",
+    "pages": "1-7",
+    "text": "第 1-3 拍 手臂动作：大臂小臂 90°夹角。",
+    "derived": "original"
+   },
+   "audit": "ok_note",
+   "window_beats": [
+    -0.5,
+    0.5
+   ]
+  },
+  {
+   "rule_id": "R00",
+   "src_item": 0,
+   "section": "1",
+   "side": "front",
+   "eight": 1,
+   "beat": 2,
+   "count": "1-2",
+   "part": "arm",
+   "temporal": "F",
+   "text": "第 1-3 拍 手臂动作：大臂小臂 90°夹角。",
+   "predicates": [
+    {
+     "signal": "joint",
+     "args": [
+      "L_elbow"
+     ],
+     "op": "approx",
+     "value": 107.45,
+     "tol": 15.0,
+     "tol_source": "default",
+     "calibrated_from": 90
+    },
+    {
+     "signal": "joint",
+     "args": [
+      "R_elbow"
+     ],
+     "op": "approx",
+     "value": 90,
+     "tol": 15.0,
+     "tol_source": "default"
+    }
+   ],
+   "visual": "",
+   "source": {
+    "document": "完整动作标准.pdf",
+    "pages": "1-7",
+    "text": "第 1-3 拍 手臂动作：大臂小臂 90°夹角。",
+    "derived": "original"
+   },
+   "audit": "ok_note",
+   "window_beats": [
+    -0.5,
+    0.5
+   ]
+  },
+  {
+   "rule_id": "R00",
+   "src_item": 0,
+   "section": "1",
+   "side": "front",
+   "eight": 1,
+   "beat": 3,
+   "count": "1-3",
+   "part": "arm",
+   "temporal": "F",
+   "text": "第 1-3 拍 手臂动作：大臂小臂 90°夹角。",
+   "predicates": [
+    {
+     "signal": "joint",
+     "args": [
+      "L_elbow"
+     ],
+     "op": "approx",
+     "value": 90,
+     "tol": 15.0,
+     "tol_source": "default"
+    },
+    {
+     "signal": "joint",
+     "args": [
+      "R_elbow"
+     ],
+     "op": "approx",
+     "value": 90,
+     "tol": 15.0,
+     "tol_source": "default"
+    }
+   ],
+   "visual": "",
+   "source": {
+    "document": "完整动作标准.pdf",
+    "pages": "1-7",
+    "text": "第 1-3 拍 手臂动作：大臂小臂 90°夹角。",
+    "derived": "original"
+   },
+   "audit": "ok_note",
+   "window_beats": [
+    -0.5,
+    0.5
+   ]
+  },
+  {
+   "rule_id": "R00m",
+   "src_item": 0,
+   "section": "1",
+   "side": "back",
+   "eight": 5,
+   "beat": 1,
+   "count": "5-1",
+   "part": "arm",
+   "temporal": "F",
+   "text": "第 1-3 拍 手臂动作：大臂小臂 90°夹角。",
+   "predicates": [
+    {
+     "signal": "joint",
+     "args": [
+      "R_elbow"
+     ],
+     "op": "approx",
+     "value": 90,
+     "tol": 15.0,
+     "tol_source": "default"
+    },
+    {
+     "signal": "joint",
+     "args": [
+      "L_elbow"
+     ],
+     "op": "approx",
+     "value": 110.0,
+     "tol": 15.0,
+     "tol_source": "default",
+     "calibrated_from": 90
+    }
+   ],
+   "visual": "",
+   "source": {
+    "document": "完整动作标准.pdf",
+    "pages": "1-7",
+    "text": "第 1-3 拍 手臂动作：大臂小臂 90°夹角。",
+    "derived": "mirror of front side"
+   },
+   "audit": "ok_note",
+   "window_beats": [
+    -0.5,
+    0.5
+   ]
+  },
+  {
+   "rule_id": "R00m",
+   "src_item": 0,
+   "section": "1",
+   "side": "back",
+   "eight": 5,
+   "beat": 2,
+   "count": "5-2",
+   "part": "arm",
+   "temporal": "F",
+   "text": "第 1-3 拍 手臂动作：大臂小臂 90°夹角。",
+   "predicates": [
+    {
+     "signal": "joint",
+     "args": [
+      "R_elbow"
+     ],
+     "op": "approx",
+     "value": 90,
+     "tol": 15.0,
+     "tol_source": "default"
+    },
+    {
+     "signal": "joint",
+     "args": [
+      "L_elbow"
+     ],
+     "op": "approx",
+     "value": 90,
+     "tol": 15.0,
+     "tol_source": "default"
+    }
+   ],
+   "visual": "",
+   "source": {
+    "document": "完整动作标准.pdf",
+    "pages": "1-7",
+    "text": "第 1-3 拍 手臂动作：大臂小臂 90°夹角。",
+    "derived": "mirror of front side"
+   },
+   "audit": "ok_note",
+   "window_beats": [
+    -0.5,
+    0.5
+   ]
+  },
+  {
+   "rule_id": "R00m",
+   "src_item": 0,
+   "section": "1",
+   "side": "back",
+   "eight": 5,
+   "beat": 3,
+   "count": "5-3",
+   "part": "arm",
+   "temporal": "F",
+   "text": "第 1-3 拍 手臂动作：大臂小臂 90°夹角。",
+   "predicates": [
+    {
+     "signal": "joint",
+     "args": [
+      "R_elbow"
+     ],
+     "op": "approx",
+     "value": 90,
+     "tol": 15.0,
+     "tol_source": "default"
+    },
+    {
+     "signal": "joint",
+     "args": [
+      "L_elbow"
+     ],
+     "op": "approx",
+     "value": 108.45,
+     "tol": 15.0,
+     "tol_source": "default",
+     "calibrated_from": 90
+    }
+   ],
+   "visual": "",
+   "source": {
+    "document": "完整动作标准.pdf",
+    "pages": "1-7",
+    "text": "第 1-3 拍 手臂动作：大臂小臂 90°夹角。",
+    "derived": "mirror of front side"
+   },
+   "audit": "ok_note",
+   "window_beats": [
+    -0.5,
+    0.5
+   ]
+  },
+  {
+   "rule_id": "R01",
+   "src_item": 1,
+   "section": "1",
+   "side": "front",
+   "eight": 1,
+   "beat": 2,
+   "count": "1-2",
+   "part": "leg",
+   "temporal": "F",
+   "text": "第 2 拍、第 6 拍 脚下步伐：向后交叉步。",
+   "predicates": [],
+   "visual": "向后交叉步",
+   "source": {
+    "document": "完整动作标准.pdf",
+    "pages": "1-7",
+    "text": "第 2 拍、第 6 拍 脚下步伐：向后交叉步。",
+    "derived": "original"
+   },
+   "audit": "unchanged",
+   "window_beats": [
+    -0.5,
+    0.5
+   ]
+  },
+  {
+   "rule_id": "R01",
+   "src_item": 1,
+   "section": "1",
+   "side": "front",
+   "eight": 1,
+   "beat": 6,
+   "count": "1-6",
+   "part": "leg",
+   "temporal": "F",
+   "text": "第 2 拍、第 6 拍 脚下步伐：向后交叉步。",
+   "predicates": [],
+   "visual": "向后交叉步",
+   "source": {
+    "document": "完整动作标准.pdf",
+    "pages": "1-7",
+    "text": "第 2 拍、第 6 拍 脚下步伐：向后交叉步。",
+    "derived": "original"
+   },
+   "audit": "unchanged",
+   "window_beats": [
+    -0.5,
+    0.5
+   ]
+  },
+  {
+   "rule_id": "R01m",
+   "src_item": 1,
+   "section": "1",
+   "side": "back",
+   "eight": 5,
+   "beat": 2,
+   "count": "5-2",
+   "part": "leg",
+   "temporal": "F",
+   "text": "第 2 拍、第 6 拍 脚下步伐：向后交叉步。",
+   "predicates": [],
+   "visual": "向后交叉步",
+   "source": {
+    "document": "完整动作标准.pdf",
+    "pages": "1-7",
+    "text": "第 2 拍、第 6 拍 脚下步伐：向后交叉步。",
+    "derived": "mirror of front side"
+   },
+   "audit": "unchanged",
+   "window_beats": [
+    -0.5,
+    0.5
+   ]
+  },
+  {
+   "rule_id": "R01m",
+   "src_item": 1,
+   "section": "1",
+   "side": "back",
+   "eight": 5,
+   "beat": 6,
+   "count": "5-6",
+   "part": "leg",
+   "temporal": "F",
+   "text": "第 2 拍、第 6 拍 脚下步伐：向后交叉步。",
+   "predicates": [],
+   "visual": "向后交叉步",
+   "source": {
+    "document": "完整动作标准.pdf",
+    "pages": "1-7",
+    "text": "第 2 拍、第 6 拍 脚下步伐：向后交叉步。",
+    "derived": "mirror of front side"
+   },
+   "audit": "unchanged",
+   "window_beats": [
+    -0.5,
+    0.5
+   ]
+  },
+  {
+   "rule_id": "R02",
+   "src_item": 2,
+   "section": "1",
+   "side": "front",
+   "eight": 2,
+   "beat": 3,
+   "count": "2-3",
+   "part": "arm",
+   "temporal": "F",
+   "text": "第 3-4 拍 手臂动作：前推动作肘关节与地面平行。",
+   "predicates": [
+    {
+     "signal": "elev",
+     "args": [
+      "L_upperarm"
+     ],
+     "op": "approx",
+     "value": 0,
+     "tol": 15.0,
+     "tol_source": "default"
+    },
+    {
+     "signal": "elev",
+     "args": [
+      "R_upperarm"
+     ],
+     "op": "approx",
+     "value": 0,
+     "tol": 15.0,
+     "tol_source": "default"
+    }
+   ],
+   "visual": "前推动作",
+   "source": {
+    "document": "完整动作标准.pdf",
+    "pages": "1-7",
+    "text": "第 3-4 拍 手臂动作：前推动作肘关节与地面平行。",
+    "derived": "original"
+   },
+   "audit": "unchanged",
+   "window_beats": [
+    -0.5,
+    0.5
+   ]
+  },
+  {
+   "rule_id": "R02",
+   "src_item": 2,
+   "section": "1",
+   "side": "front",
+   "eight": 2,
+   "beat": 4,
+   "count": "2-4",
+   "part": "arm",
+   "temporal": "F",
+   "text": "第 3-4 拍 手臂动作：前推动作肘关节与地面平行。",
+   "predicates": [
+    {
+     "signal": "elev",
+     "args": [
+      "L_upperarm"
+     ],
+     "op": "approx",
+     "value": 0,
+     "tol": 15.0,
+     "tol_source": "default"
+    },
+    {
+     "signal": "elev",
+     "args": [
+      "R_upperarm"
+     ],
+     "op": "approx",
+     "value": -20.0,
+     "tol": 15.0,
+     "tol_source": "default",
+     "calibrated_from": 0
+    }
+   ],
+   "visual": "前推动作",
+   "source": {
+    "document": "完整动作标准.pdf",
+    "pages": "1-7",
+    "text": "第 3-4 拍 手臂动作：前推动作肘关节与地面平行。",
+    "derived": "original"
+   },
+   "audit": "unchanged",
+   "window_beats": [
+    -0.5,
+    0.5
+   ]
+  },
+  {
+   "rule_id": "R02m",
+   "src_item": 2,
+   "section": "1",
+   "side": "back",
+   "eight": 6,
+   "beat": 3,
+   "count": "6-3",
+   "part": "arm",
+   "temporal": "F",
+   "text": "第 3-4 拍 手臂动作：前推动作肘关节与地面平行。",
+   "predicates": [
+    {
+     "signal": "elev",
+     "args": [
+      "R_upperarm"
+     ],
+     "op": "approx",
+     "value": 0,
+     "tol": 15.0,
+     "tol_source": "default"
+    },
+    {
+     "signal": "elev",
+     "args": [
+      "L_upperarm"
+     ],
+     "op": "approx",
+     "value": 0,
+     "tol": 15.0,
+     "tol_source": "default"
+    }
+   ],
+   "visual": "前推动作",
+   "source": {
+    "document": "完整动作标准.pdf",
+    "pages": "1-7",
+    "text": "第 3-4 拍 手臂动作：前推动作肘关节与地面平行。",
+    "derived": "mirror of front side"
+   },
+   "audit": "unchanged",
+   "window_beats": [
+    -0.5,
+    0.5
+   ]
+  },
+  {
+   "rule_id": "R02m",
+   "src_item": 2,
+   "section": "1",
+   "side": "back",
+   "eight": 6,
+   "beat": 4,
+   "count": "6-4",
+   "part": "arm",
+   "temporal": "F",
+   "text": "第 3-4 拍 手臂动作：前推动作肘关节与地面平行。",
+   "predicates": [
+    {
+     "signal": "elev",
+     "args": [
+      "R_upperarm"
+     ],
+     "op": "approx",
+     "value": -20.0,
+     "tol": 15.0,
+     "tol_source": "default",
+     "calibrated_from": 0
+    },
+    {
+     "signal": "elev",
+     "args": [
+      "L_upperarm"
+     ],
+     "op": "approx",
+     "value": -15.39,
+     "tol": 15.0,
+     "tol_source": "default",
+     "calibrated_from": 0
+    }
+   ],
+   "visual": "前推动作",
+   "source": {
+    "document": "完整动作标准.pdf",
+    "pages": "1-7",
+    "text": "第 3-4 拍 手臂动作：前推动作肘关节与地面平行。",
+    "derived": "mirror of front side"
+   },
+   "audit": "unchanged",
+   "window_beats": [
+    -0.5,
+    0.5
+   ]
+  },
+  {
+   "rule_id": "R03",
+   "src_item": 3,
+   "section": "1",
+   "side": "front",
+   "eight": 2,
+   "beat": 4,
+   "count": "2-4",
+   "part": "leg",
+   "temporal": "F",
+   "text": "第 4 拍 脚下步伐：并步（双脚并拢）。",
+   "predicates": [
+    {
+     "signal": "feet_sep",
+     "args": [],
+     "op": "le",
+     "value": 0.7,
+     "tol": null,
+     "calibrated_from": 0.6
+    }
+   ],
+   "visual": "",
+   "source": {
+    "document": "完整动作标准.pdf",
+    "pages": "1-7",
+    "text": "第 4 拍 脚下步伐：并步（双脚并拢）。",
+    "derived": "original"
+   },
+   "audit": "unchanged",
+   "window_beats": [
+    -0.5,
+    0.5
+   ]
+  },
+  {
+   "rule_id": "R03m",
+   "src_item": 3,
+   "section": "1",
+   "side": "back",
+   "eight": 6,
+   "beat": 4,
+   "count": "6-4",
+   "part": "leg",
+   "temporal": "F",
+   "text": "第 4 拍 脚下步伐：并步（双脚并拢）。",
+   "predicates": [
+    {
+     "signal": "feet_sep",
+     "args": [],
+     "op": "le",
+     "value": 0.974,
+     "tol": null,
+     "calibrated_from": 0.6
+    }
+   ],
+   "visual": "",
+   "source": {
+    "document": "完整动作标准.pdf",
+    "pages": "1-7",
+    "text": "第 4 拍 脚下步伐：并步（双脚并拢）。",
+    "derived": "mirror of front side"
+   },
+   "audit": "unchanged",
+   "window_beats": [
+    -0.5,
+    0.5
+   ]
+  },
+  {
+   "rule_id": "R04",
+   "src_item": 4,
+   "section": "1",
+   "side": "front",
+   "eight": 2,
+   "beat": 5,
+   "count": "2-5",
+   "part": "shoulder",
+   "temporal": "F",
+   "text": "第 5-8 拍 肩部动作：右肩提→左肩提→右肩提（5-6 拍）",
+   "predicates": [
+    {
+     "signal": "shoulder_lift",
+     "args": [
+      "R"
+     ],
+     "op": "ge",
+     "value": 0.024,
+     "tol": null,
+     "calibrated_from": 0.05
+    }
+   ],
+   "visual": "",
+   "source": {
+    "document": "完整动作标准.pdf",
+    "pages": "1-7",
+    "text": "第 5-8 拍 肩部动作：右肩提→左肩提→右肩提（5-6 拍）",
+    "derived": "original"
+   },
+   "audit": "ok_note",
+   "window_beats": [
+    -0.5,
+    0.5
+   ]
+  },
+  {
+   "rule_id": "R04",
+   "src_item": 4,
+   "section": "1",
+   "side": "front",
+   "eight": 2,
+   "beat": 6,
+   "count": "2-6",
+   "part": "shoulder",
+   "temporal": "F",
+   "text": "第 5-8 拍 肩部动作：右肩提→左肩提→右肩提（5-6 拍）",
+   "predicates": [
+    {
+     "signal": "shoulder_lift",
+     "args": [
+      "R"
+     ],
+     "op": "ge",
+     "value": 0.05,
+     "tol": null
+    }
+   ],
+   "visual": "",
+   "source": {
+    "document": "完整动作标准.pdf",
+    "pages": "1-7",
+    "text": "第 5-8 拍 肩部动作：右肩提→左肩提→右肩提（5-6 拍）",
+    "derived": "original"
+   },
+   "audit": "ok_note",
+   "window_beats": [
+    -0.5,
+    0.5
+   ]
+  },
+  {
+   "rule_id": "R04m",
+   "src_item": 4,
+   "section": "1",
+   "side": "back",
+   "eight": 6,
+   "beat": 5,
+   "count": "6-5",
+   "part": "shoulder",
+   "temporal": "F",
+   "text": "第 5-8 拍 肩部动作：左肩提→右肩提→左肩提（5-6 拍）",
+   "predicates": [
+    {
+     "signal": "shoulder_lift",
+     "args": [
+      "L"
+     ],
+     "op": "ge",
+     "value": 0.05,
+     "tol": null
+    }
+   ],
+   "visual": "",
+   "source": {
+    "document": "完整动作标准.pdf",
+    "pages": "1-7",
+    "text": "第 5-8 拍 肩部动作：右肩提→左肩提→右肩提（5-6 拍）",
+    "derived": "mirror of front side"
+   },
+   "audit": "ok_note",
+   "window_beats": [
+    -0.5,
+    0.5
+   ]
+  },
+  {
+   "rule_id": "R04m",
+   "src_item": 4,
+   "section": "1",
+   "side": "back",
+   "eight": 6,
+   "beat": 6,
+   "count": "6-6",
+   "part": "shoulder",
+   "temporal": "F",
+   "text": "第 5-8 拍 肩部动作：左肩提→右肩提→左肩提（5-6 拍）",
+   "predicates": [
+    {
+     "signal": "shoulder_lift",
+     "args": [
+      "L"
+     ],
+     "op": "ge",
+     "value": 0.05,
+     "tol": null
+    }
+   ],
+   "visual": "",
+   "source": {
+    "document": "完整动作标准.pdf",
+    "pages": "1-7",
+    "text": "第 5-8 拍 肩部动作：右肩提→左肩提→右肩提（5-6 拍）",
+    "derived": "mirror of front side"
+   },
+   "audit": "ok_note",
+   "window_beats": [
+    -0.5,
+    0.5
+   ]
+  },
+  {
+   "rule_id": "R05",
+   "src_item": 5,
+   "section": "1",
+   "side": "front",
+   "eight": 2,
+   "beat": 7,
+   "count": "2-7",
+   "part": "shoulder",
+   "temporal": "F",
+   "text": "第 5-8 拍 肩部动作：右肩提→左肩提→右肩提（5-6 拍）\n            左肩提→右肩提→左肩提（7-8 拍）",
+   "predicates": [
+    {
+     "signal": "shoulder_lift",
+     "args": [
+      "L"
+     ],
+     "op": "ge",
+     "value": 0.05,
+     "tol": null
+    }
+   ],
+   "visual": "",
+   "source": {
+    "document": "完整动作标准.pdf",
+    "pages": "1-7",
+    "text": "第 5-8 拍 肩部动作：右肩提→左肩提→右肩提（5-6 拍）\n            左肩提→右肩提→左肩提（7-8 拍）",
+    "derived": "original"
+   },
+   "audit": "unchanged",
+   "window_beats": [
+    -0.5,
+    0.5
+   ]
+  },
+  {
+   "rule_id": "R05",
+   "src_item": 5,
+   "section": "1",
+   "side": "front",
+   "eight": 2,
+   "beat": 8,
+   "count": "2-8",
+   "part": "shoulder",
+   "temporal": "F",
+   "text": "第 5-8 拍 肩部动作：右肩提→左肩提→右肩提（5-6 拍）\n            左肩提→右肩提→左肩提（7-8 拍）",
+   "predicates": [
+    {
+     "signal": "shoulder_lift",
+     "args": [
+      "L"
+     ],
+     "op": "ge",
+     "value": 0.05,
+     "tol": null
+    }
+   ],
+   "visual": "",
+   "source": {
+    "document": "完整动作标准.pdf",
+    "pages": "1-7",
+    "text": "第 5-8 拍 肩部动作：右肩提→左肩提→右肩提（5-6 拍）\n            左肩提→右肩提→左肩提（7-8 拍）",
+    "derived": "original"
+   },
+   "audit": "unchanged",
+   "window_beats": [
+    -0.5,
+    0.5
+   ]
+  },
+  {
+   "rule_id": "R05m",
+   "src_item": 5,
+   "section": "1",
+   "side": "back",
+   "eight": 6,
+   "beat": 7,
+   "count": "6-7",
+   "part": "shoulder",
+   "temporal": "F",
+   "text": "第 5-8 拍 肩部动作：左肩提→右肩提→左肩提（5-6 拍）\n            右肩提→左肩提→右肩提（7-8 拍）",
+   "predicates": [
+    {
+     "signal": "shoulder_lift",
+     "args": [
+      "R"
+     ],
+     "op": "ge",
+     "value": 0.05,
+     "tol": null
+    }
+   ],
+   "visual": "",
+   "source": {
+    "document": "完整动作标准.pdf",
+    "pages": "1-7",
+    "text": "第 5-8 拍 肩部动作：右肩提→左肩提→右肩提（5-6 拍）\n            左肩提→右肩提→左肩提（7-8 拍）",
+    "derived": "mirror of front side"
+   },
+   "audit": "unchanged",
+   "window_beats": [
+    -0.5,
+    0.5
+   ]
+  },
+  {
+   "rule_id": "R05m",
+   "src_item": 5,
+   "section": "1",
+   "side": "back",
+   "eight": 6,
+   "beat": 8,
+   "count": "6-8",
+   "part": "shoulder",
+   "temporal": "F",
+   "text": "第 5-8 拍 肩部动作：左肩提→右肩提→左肩提（5-6 拍）\n            右肩提→左肩提→右肩提（7-8 拍）",
+   "predicates": [
+    {
+     "signal": "shoulder_lift",
+     "args": [
+      "R"
+     ],
+     "op": "ge",
+     "value": 0.05,
+     "tol": null
+    }
+   ],
+   "visual": "",
+   "source": {
+    "document": "完整动作标准.pdf",
+    "pages": "1-7",
+    "text": "第 5-8 拍 肩部动作：右肩提→左肩提→右肩提（5-6 拍）\n            左肩提→右肩提→左肩提（7-8 拍）",
+    "derived": "mirror of front side"
+   },
+   "audit": "unchanged",
+   "window_beats": [
+    -0.5,
+    0.5
+   ]
+  },
+  {
+   "rule_id": "R06",
+   "src_item": 6,
+   "section": "1",
+   "side": "front",
+   "eight": 3,
+   "beat": 5,
+   "count": "3-5",
+   "part": "arm",
+   "temporal": "F",
+   "text": "第 5 拍 手臂动作左手斜上 45°、右手叉腰；",
+   "predicates": [
+    {
+     "signal": "elev",
+     "args": [
+      "L_arm"
+     ],
+     "op": "approx",
+     "value": 45,
+     "tol": 15.0,
+     "tol_source": "default"
+    },
+    {
+     "signal": "dist",
+     "args": [
+      "R_wrist",
+      "waist_R"
+     ],
+     "op": "le",
+     "value": 0.35,
+     "tol": null
+    }
+   ],
+   "visual": "",
+   "source": {
+    "document": "完整动作标准.pdf",
+    "pages": "1-7",
+    "text": "第 5 拍 手臂动作左手斜上 45°、右手叉腰；",
+    "derived": "original"
+   },
+   "audit": "unchanged",
+   "window_beats": [
+    -0.5,
+    0.5
+   ]
+  },
+  {
+   "rule_id": "R06m",
+   "src_item": 6,
+   "section": "1",
+   "side": "back",
+   "eight": 7,
+   "beat": 5,
+   "count": "7-5",
+   "part": "arm",
+   "temporal": "F",
+   "text": "第 5 拍 手臂动作右手斜上 45°、左手叉腰；",
+   "predicates": [
+    {
+     "signal": "elev",
+     "args": [
+      "R_arm"
+     ],
+     "op": "approx",
+     "value": 45,
+     "tol": 15.0,
+     "tol_source": "default"
+    },
+    {
+     "signal": "dist",
+     "args": [
+      "L_wrist",
+      "waist_L"
+     ],
+     "op": "le",
+     "value": 0.35,
+     "tol": null
+    }
+   ],
+   "visual": "",
+   "source": {
+    "document": "完整动作标准.pdf",
+    "pages": "1-7",
+    "text": "第 5 拍 手臂动作左手斜上 45°、右手叉腰；",
+    "derived": "mirror of front side"
+   },
+   "audit": "unchanged",
+   "window_beats": [
+    -0.5,
+    0.5
+   ]
+  },
+  {
+   "rule_id": "R07",
+   "src_item": 7,
+   "section": "1",
+   "side": "front",
+   "eight": 3,
+   "beat": 7,
+   "count": "3-7",
+   "part": "arm",
+   "temporal": "F",
+   "text": "第 7 拍 手臂动作右手斜上 45°、左手叉腰。",
+   "predicates": [
+    {
+     "signal": "elev",
+     "args": [
+      "R_arm"
+     ],
+     "op": "approx",
+     "value": 45,
+     "tol": 15.0,
+     "tol_source": "default"
+    },
+    {
+     "signal": "dist",
+     "args": [
+      "L_wrist",
+      "waist_L"
+     ],
+     "op": "le",
+     "value": 0.35,
+     "tol": null
+    }
+   ],
+   "visual": "",
+   "source": {
+    "document": "完整动作标准.pdf",
+    "pages": "1-7",
+    "text": "第 7 拍 手臂动作右手斜上 45°、左手叉腰。",
+    "derived": "original"
+   },
+   "audit": "unchanged",
+   "window_beats": [
+    -0.5,
+    0.5
+   ]
+  },
+  {
+   "rule_id": "R07m",
+   "src_item": 7,
+   "section": "1",
+   "side": "back",
+   "eight": 7,
+   "beat": 7,
+   "count": "7-7",
+   "part": "arm",
+   "temporal": "F",
+   "text": "第 7 拍 手臂动作左手斜上 45°、右手叉腰。",
+   "predicates": [
+    {
+     "signal": "elev",
+     "args": [
+      "L_arm"
+     ],
+     "op": "approx",
+     "value": 45,
+     "tol": 15.0,
+     "tol_source": "default"
+    },
+    {
+     "signal": "dist",
+     "args": [
+      "R_wrist",
+      "waist_R"
+     ],
+     "op": "le",
+     "value": 0.35,
+     "tol": null
+    }
+   ],
+   "visual": "",
+   "source": {
+    "document": "完整动作标准.pdf",
+    "pages": "1-7",
+    "text": "第 7 拍 手臂动作右手斜上 45°、左手叉腰。",
+    "derived": "mirror of front side"
+   },
+   "audit": "unchanged",
+   "window_beats": [
+    -0.5,
+    0.5
+   ]
+  },
+  {
+   "rule_id": "R08",
+   "src_item": 8,
+   "section": "1",
+   "side": "front",
+   "eight": 3,
+   "beat": 6,
+   "count": "3-6",
+   "part": "leg",
+   "temporal": "F",
+   "text": "第 6 拍、第 8 拍 腿部动作 吸腿时大腿与地面平行。",
+   "predicates": [
+    {
+     "any_of": [
+      [
+       {
+        "signal": "elev",
+        "args": [
+         "L_thigh"
+        ],
+        "op": "approx",
+        "value": 0,
+        "tol": 15.0,
+        "tol_source": "default"
+       }
+      ],
+      [
+       {
+        "signal": "elev",
+        "args": [
+         "R_thigh"
+        ],
+        "op": "approx",
+        "value": -20.0,
+        "tol": 15.0,
+        "tol_source": "default",
+        "calibrated_from": 0
+       }
+      ]
+     ]
+    }
+   ],
+   "visual": "",
+   "source": {
+    "document": "完整动作标准.pdf",
+    "pages": "1-7",
+    "text": "第 6 拍、第 8 拍 腿部动作 吸腿时大腿与地面平行。",
+    "derived": "original"
+   },
+   "audit": "fixed",
+   "window_beats": [
+    -0.5,
+    0.5
+   ]
+  },
+  {
+   "rule_id": "R08",
+   "src_item": 8,
+   "section": "1",
+   "side": "front",
+   "eight": 3,
+   "beat": 8,
+   "count": "3-8",
+   "part": "leg",
+   "temporal": "F",
+   "text": "第 6 拍、第 8 拍 腿部动作 吸腿时大腿与地面平行。",
+   "predicates": [
+    {
+     "any_of": [
+      [
+       {
+        "signal": "elev",
+        "args": [
+         "L_thigh"
+        ],
+        "op": "approx",
+        "value": -20.0,
+        "tol": 15.0,
+        "tol_source": "default",
+        "calibrated_from": 0
+       }
+      ],
+      [
+       {
+        "signal": "elev",
+        "args": [
+         "R_thigh"
+        ],
+        "op": "approx",
+        "value": 0,
+        "tol": 15.0,
+        "tol_source": "default"
+       }
+      ]
+     ]
+    }
+   ],
+   "visual": "",
+   "source": {
+    "document": "完整动作标准.pdf",
+    "pages": "1-7",
+    "text": "第 6 拍、第 8 拍 腿部动作 吸腿时大腿与地面平行。",
+    "derived": "original"
+   },
+   "audit": "fixed",
+   "window_beats": [
+    -0.5,
+    0.5
+   ]
+  },
+  {
+   "rule_id": "R08m",
+   "src_item": 8,
+   "section": "1",
+   "side": "back",
+   "eight": 7,
+   "beat": 6,
+   "count": "7-6",
+   "part": "leg",
+   "temporal": "F",
+   "text": "第 6 拍、第 8 拍 腿部动作 吸腿时大腿与地面平行。",
+   "predicates": [
+    {
+     "any_of": [
+      [
+       {
+        "signal": "elev",
+        "args": [
+         "R_thigh"
+        ],
+        "op": "approx",
+        "value": 0,
+        "tol": 15.0,
+        "tol_source": "default"
+       }
+      ],
+      [
+       {
+        "signal": "elev",
+        "args": [
+         "L_thigh"
+        ],
+        "op": "approx",
+        "value": -20.0,
+        "tol": 15.0,
+        "tol_source": "default",
+        "calibrated_from": 0
+       }
+      ]
+     ]
+    }
+   ],
+   "visual": "",
+   "source": {
+    "document": "完整动作标准.pdf",
+    "pages": "1-7",
+    "text": "第 6 拍、第 8 拍 腿部动作 吸腿时大腿与地面平行。",
+    "derived": "mirror of front side"
+   },
+   "audit": "fixed",
+   "window_beats": [
+    -0.5,
+    0.5
+   ]
+  },
+  {
+   "rule_id": "R08m",
+   "src_item": 8,
+   "section": "1",
+   "side": "back",
+   "eight": 7,
+   "beat": 8,
+   "count": "7-8",
+   "part": "leg",
+   "temporal": "F",
+   "text": "第 6 拍、第 8 拍 腿部动作 吸腿时大腿与地面平行。",
+   "predicates": [
+    {
+     "any_of": [
+      [
+       {
+        "signal": "elev",
+        "args": [
+         "R_thigh"
+        ],
+        "op": "approx",
+        "value": -20.0,
+        "tol": 15.0,
+        "tol_source": "default",
+        "calibrated_from": 0
+       }
+      ],
+      [
+       {
+        "signal": "elev",
+        "args": [
+         "L_thigh"
+        ],
+        "op": "approx",
+        "value": 0,
+        "tol": 15.0,
+        "tol_source": "default"
+       }
+      ]
+     ]
+    }
+   ],
+   "visual": "",
+   "source": {
+    "document": "完整动作标准.pdf",
+    "pages": "1-7",
+    "text": "第 6 拍、第 8 拍 腿部动作 吸腿时大腿与地面平行。",
+    "derived": "mirror of front side"
+   },
+   "audit": "fixed",
+   "window_beats": [
+    -0.5,
+    0.5
+   ]
+  },
+  {
+   "rule_id": "R09",
+   "src_item": 9,
+   "section": "1",
+   "side": "front",
+   "eight": 4,
+   "beat": 3,
+   "count": "4-3",
+   "part": "arm",
+   "temporal": "F",
+   "text": "第 3 拍 手臂动作：肘关节与地面平行。",
+   "predicates": [
+    {
+     "signal": "elev",
+     "args": [
+      "L_upperarm"
+     ],
+     "op": "approx",
+     "value": 0,
+     "tol": 15.0,
+     "tol_source": "default"
+    },
+    {
+     "signal": "elev",
+     "args": [
+      "R_upperarm"
+     ],
+     "op": "approx",
+     "value": 0,
+     "tol": 15.0,
+     "tol_source": "default"
+    }
+   ],
+   "visual": "",
+   "source": {
+    "document": "完整动作标准.pdf",
+    "pages": "1-7",
+    "text": "第 3 拍 手臂动作：肘关节与地面平行。",
+    "derived": "original"
+   },
+   "audit": "unchanged",
+   "window_beats": [
+    -0.5,
+    0.5
+   ]
+  },
+  {
+   "rule_id": "R09m",
+   "src_item": 9,
+   "section": "1",
+   "side": "back",
+   "eight": 8,
+   "beat": 3,
+   "count": "8-3",
+   "part": "arm",
+   "temporal": "F",
+   "text": "第 3 拍 手臂动作：肘关节与地面平行。",
+   "predicates": [
+    {
+     "signal": "elev",
+     "args": [
+      "R_upperarm"
+     ],
+     "op": "approx",
+     "value": 0,
+     "tol": 15.0,
+     "tol_source": "default"
+    },
+    {
+     "signal": "elev",
+     "args": [
+      "L_upperarm"
+     ],
+     "op": "approx",
+     "value": 0,
+     "tol": 15.0,
+     "tol_source": "default"
+    }
+   ],
+   "visual": "",
+   "source": {
+    "document": "完整动作标准.pdf",
+    "pages": "1-7",
+    "text": "第 3 拍 手臂动作：肘关节与地面平行。",
+    "derived": "mirror of front side"
+   },
+   "audit": "unchanged",
+   "window_beats": [
+    -0.5,
+    0.5
+   ]
+  },
+  {
+   "rule_id": "R10",
+   "src_item": 10,
+   "section": "1",
+   "side": "front",
+   "eight": 4,
+   "beat": 5,
+   "count": "4-5",
+   "part": "arm",
+   "temporal": "F",
+   "text": "第 5-6 拍 手臂动作 大臂小臂与地面平行。",
+   "predicates": [
+    {
+     "signal": "elev",
+     "args": [
+      "L_upperarm"
+     ],
+     "op": "approx",
+     "value": 0,
+     "tol": 15.0,
+     "tol_source": "default"
+    },
+    {
+     "signal": "elev",
+     "args": [
+      "L_forearm"
+     ],
+     "op": "approx",
+     "value": 0,
+     "tol": 15.0,
+     "tol_source": "default"
+    },
+    {
+     "signal": "elev",
+     "args": [
+      "R_upperarm"
+     ],
+     "op": "approx",
+     "value": 0,
+     "tol": 15.0,
+     "tol_source": "default"
+    },
+    {
+     "signal": "elev",
+     "args": [
+      "R_forearm"
+     ],
+     "op": "approx",
+     "value": 0,
+     "tol": 15.0,
+     "tol_source": "default"
+    }
+   ],
+   "visual": "",
+   "source": {
+    "document": "完整动作标准.pdf",
+    "pages": "1-7",
+    "text": "第 5-6 拍 手臂动作 大臂小臂与地面平行。",
+    "derived": "original"
+   },
+   "audit": "unchanged",
+   "window_beats": [
+    -0.5,
+    0.5
+   ]
+  },
+  {
+   "rule_id": "R10",
+   "src_item": 10,
+   "section": "1",
+   "side": "front",
+   "eight": 4,
+   "beat": 6,
+   "count": "4-6",
+   "part": "arm",
+   "temporal": "F",
+   "text": "第 5-6 拍 手臂动作 大臂小臂与地面平行。",
+   "predicates": [
+    {
+     "signal": "elev",
+     "args": [
+      "L_upperarm"
+     ],
+     "op": "approx",
+     "value": 0,
+     "tol": 15.0,
+     "tol_source": "default"
+    },
+    {
+     "signal": "elev",
+     "args": [
+      "L_forearm"
+     ],
+     "op": "approx",
+     "value": 0,
+     "tol": 15.0,
+     "tol_source": "default"
+    },
+    {
+     "signal": "elev",
+     "args": [
+      "R_upperarm"
+     ],
+     "op": "approx",
+     "value": 0,
+     "tol": 15.0,
+     "tol_source": "default"
+    },
+    {
+     "signal": "elev",
+     "args": [
+      "R_forearm"
+     ],
+     "op": "approx",
+     "value": 0,
+     "tol": 15.0,
+     "tol_source": "default"
+    }
+   ],
+   "visual": "",
+   "source": {
+    "document": "完整动作标准.pdf",
+    "pages": "1-7",
+    "text": "第 5-6 拍 手臂动作 大臂小臂与地面平行。",
+    "derived": "original"
+   },
+   "audit": "unchanged",
+   "window_beats": [
+    -0.5,
+    0.5
+   ]
+  },
+  {
+   "rule_id": "R10m",
+   "src_item": 10,
+   "section": "1",
+   "side": "back",
+   "eight": 8,
+   "beat": 5,
+   "count": "8-5",
+   "part": "arm",
+   "temporal": "F",
+   "text": "第 5-6 拍 手臂动作 大臂小臂与地面平行。",
+   "predicates": [
+    {
+     "signal": "elev",
+     "args": [
+      "R_upperarm"
+     ],
+     "op": "approx",
+     "value": 0,
+     "tol": 15.0,
+     "tol_source": "default"
+    },
+    {
+     "signal": "elev",
+     "args": [
+      "R_forearm"
+     ],
+     "op": "approx",
+     "value": 0,
+     "tol": 15.0,
+     "tol_source": "default"
+    },
+    {
+     "signal": "elev",
+     "args": [
+      "L_upperarm"
+     ],
+     "op": "approx",
+     "value": 0,
+     "tol": 15.0,
+     "tol_source": "default"
+    },
+    {
+     "signal": "elev",
+     "args": [
+      "L_forearm"
+     ],
+     "op": "approx",
+     "value": 0,
+     "tol": 15.0,
+     "tol_source": "default"
+    }
+   ],
+   "visual": "",
+   "source": {
+    "document": "完整动作标准.pdf",
+    "pages": "1-7",
+    "text": "第 5-6 拍 手臂动作 大臂小臂与地面平行。",
+    "derived": "mirror of front side"
+   },
+   "audit": "unchanged",
+   "window_beats": [
+    -0.5,
+    0.5
+   ]
+  },
+  {
+   "rule_id": "R10m",
+   "src_item": 10,
+   "section": "1",
+   "side": "back",
+   "eight": 8,
+   "beat": 6,
+   "count": "8-6",
+   "part": "arm",
+   "temporal": "F",
+   "text": "第 5-6 拍 手臂动作 大臂小臂与地面平行。",
+   "predicates": [
+    {
+     "signal": "elev",
+     "args": [
+      "R_upperarm"
+     ],
+     "op": "approx",
+     "value": 0,
+     "tol": 15.0,
+     "tol_source": "default"
+    },
+    {
+     "signal": "elev",
+     "args": [
+      "R_forearm"
+     ],
+     "op": "approx",
+     "value": 0,
+     "tol": 15.0,
+     "tol_source": "default"
+    },
+    {
+     "signal": "elev",
+     "args": [
+      "L_upperarm"
+     ],
+     "op": "approx",
+     "value": 0,
+     "tol": 15.0,
+     "tol_source": "default"
+    },
+    {
+     "signal": "elev",
+     "args": [
+      "L_forearm"
+     ],
+     "op": "approx",
+     "value": 0,
+     "tol": 15.0,
+     "tol_source": "default"
+    }
+   ],
+   "visual": "",
+   "source": {
+    "document": "完整动作标准.pdf",
+    "pages": "1-7",
+    "text": "第 5-6 拍 手臂动作 大臂小臂与地面平行。",
+    "derived": "mirror of front side"
+   },
+   "audit": "unchanged",
+   "window_beats": [
+    -0.5,
+    0.5
+   ]
+  },
+  {
+   "rule_id": "R11",
+   "src_item": 11,
+   "section": "1",
+   "side": "front",
+   "eight": 4,
+   "beat": 7,
+   "count": "4-7",
+   "part": "arm",
+   "temporal": "F",
+   "text": "第 7-8 拍 大臂小臂与地面垂直",
+   "predicates": [
+    {
+     "any_of": [
+      [
+       {
+        "signal": "elev",
+        "args": [
+         "R_arm"
+        ],
+        "op": "approx",
+        "value": 74.73,
+        "tol": 15.0,
+        "tol_source": "default",
+        "calibrated_from": 90
+       },
+       {
+        "signal": "elev",
+        "args": [
+         "L_arm"
+        ],
+        "op": "approx",
+        "value": -70.0,
+        "tol": 15.0,
+        "tol_source": "default",
+        "calibrated_from": -90
+       }
+      ],
+      [
+       {
+        "signal": "elev",
+        "args": [
+         "L_arm"
+        ],
+        "op": "approx",
+        "value": 90,
+        "tol": 15.0,
+        "tol_source": "default"
+       },
+       {
+        "signal": "elev",
+        "args": [
+         "R_arm"
+        ],
+        "op": "approx",
+        "value": -90,
+        "tol": 15.0,
+        "tol_source": "default"
+       }
+      ]
+     ]
+    }
+   ],
+   "visual": "",
+   "source": {
+    "document": "完整动作标准.pdf",
+    "pages": "1-7",
+    "text": "第 7-8 拍 大臂小臂与地面垂直",
+    "derived": "original"
+   },
+   "audit": "fixed",
+   "window_beats": [
+    -0.5,
+    0.5
+   ]
+  },
+  {
+   "rule_id": "R11",
+   "src_item": 11,
+   "section": "1",
+   "side": "front",
+   "eight": 4,
+   "beat": 8,
+   "count": "4-8",
+   "part": "arm",
+   "temporal": "F",
+   "text": "第 7-8 拍 大臂小臂与地面垂直",
+   "predicates": [
+    {
+     "any_of": [
+      [
+       {
+        "signal": "elev",
+        "args": [
+         "R_arm"
+        ],
+        "op": "approx",
+        "value": 90,
+        "tol": 15.0,
+        "tol_source": "default"
+       },
+       {
+        "signal": "elev",
+        "args": [
+         "L_arm"
+        ],
+        "op": "approx",
+        "value": -90,
+        "tol": 15.0,
+        "tol_source": "default"
+       }
+      ],
+      [
+       {
+        "signal": "elev",
+        "args": [
+         "L_arm"
+        ],
+        "op": "approx",
+        "value": 90,
+        "tol": 15.0,
+        "tol_source": "default"
+       },
+       {
+        "signal": "elev",
+        "args": [
+         "R_arm"
+        ],
+        "op": "approx",
+        "value": -70.0,
+        "tol": 15.0,
+        "tol_source": "default",
+        "calibrated_from": -90
+       }
+      ]
+     ]
+    }
+   ],
+   "visual": "",
+   "source": {
+    "document": "完整动作标准.pdf",
+    "pages": "1-7",
+    "text": "第 7-8 拍 大臂小臂与地面垂直",
+    "derived": "original"
+   },
+   "audit": "fixed",
+   "window_beats": [
+    -0.5,
+    0.5
+   ]
+  },
+  {
+   "rule_id": "R11m",
+   "src_item": 11,
+   "section": "1",
+   "side": "back",
+   "eight": 8,
+   "beat": 7,
+   "count": "8-7",
+   "part": "arm",
+   "temporal": "F",
+   "text": "第 7-8 拍 大臂小臂与地面垂直",
+   "predicates": [
+    {
+     "any_of": [
+      [
+       {
+        "signal": "elev",
+        "args": [
+         "L_arm"
+        ],
+        "op": "approx",
+        "value": 90,
+        "tol": 15.0,
+        "tol_source": "default"
+       },
+       {
+        "signal": "elev",
+        "args": [
+         "R_arm"
+        ],
+        "op": "approx",
+        "value": -90,
+        "tol": 15.0,
+        "tol_source": "default"
+       }
+      ],
+      [
+       {
+        "signal": "elev",
+        "args": [
+         "R_arm"
+        ],
+        "op": "approx",
+        "value": 90,
+        "tol": 15.0,
+        "tol_source": "default"
+       },
+       {
+        "signal": "elev",
+        "args": [
+         "L_arm"
+        ],
+        "op": "approx",
+        "value": -70.0,
+        "tol": 15.0,
+        "tol_source": "default",
+        "calibrated_from": -90
+       }
+      ]
+     ]
+    }
+   ],
+   "visual": "",
+   "source": {
+    "document": "完整动作标准.pdf",
+    "pages": "1-7",
+    "text": "第 7-8 拍 大臂小臂与地面垂直",
+    "derived": "mirror of front side"
+   },
+   "audit": "fixed",
+   "window_beats": [
+    -0.5,
+    0.5
+   ]
+  },
+  {
+   "rule_id": "R11m",
+   "src_item": 11,
+   "section": "1",
+   "side": "back",
+   "eight": 8,
+   "beat": 8,
+   "count": "8-8",
+   "part": "arm",
+   "temporal": "F",
+   "text": "第 7-8 拍 大臂小臂与地面垂直",
+   "predicates": [
+    {
+     "any_of": [
+      [
+       {
+        "signal": "elev",
+        "args": [
+         "L_arm"
+        ],
+        "op": "approx",
+        "value": 90,
+        "tol": 15.0,
+        "tol_source": "default"
+       },
+       {
+        "signal": "elev",
+        "args": [
+         "R_arm"
+        ],
+        "op": "approx",
+        "value": -90,
+        "tol": 15.0,
+        "tol_source": "default"
+       }
+      ],
+      [
+       {
+        "signal": "elev",
+        "args": [
+         "R_arm"
+        ],
+        "op": "approx",
+        "value": 90,
+        "tol": 15.0,
+        "tol_source": "default"
+       },
+       {
+        "signal": "elev",
+        "args": [
+         "L_arm"
+        ],
+        "op": "approx",
+        "value": -70.68,
+        "tol": 15.0,
+        "tol_source": "default",
+        "calibrated_from": -90
+       }
+      ]
+     ]
+    }
+   ],
+   "visual": "",
+   "source": {
+    "document": "完整动作标准.pdf",
+    "pages": "1-7",
+    "text": "第 7-8 拍 大臂小臂与地面垂直",
+    "derived": "mirror of front side"
+   },
+   "audit": "fixed",
+   "window_beats": [
+    -0.5,
+    0.5
+   ]
+  },
+  {
+   "rule_id": "R12",
+   "src_item": 12,
+   "section": "2",
+   "side": "front",
+   "eight": 9,
+   "beat": 1,
+   "count": "9-1",
+   "part": "arm",
+   "temporal": "F",
+   "text": "右臂上屈且与地面成 90°",
+   "predicates": [
+    {
+     "signal": "joint",
+     "args": [
+      "R_elbow"
+     ],
+     "op": "approx",
+     "value": 70.0,
+     "tol": 15.0,
+     "tol_source": "default",
+     "calibrated_from": 90
+    },
+    {
+     "signal": "elev",
+     "args": [
+      "R_forearm"
+     ],
+     "op": "ge",
+     "value": 30,
+     "tol": null
+    }
+   ],
+   "visual": "",
+   "source": {
+    "document": "完整动作标准.pdf",
+    "pages": "8-12",
+    "text": "右臂上屈且与地面成 90°",
+    "derived": "original"
+   },
+   "audit": "fixed",
+   "window_beats": [
+    -0.5,
+    0.5
+   ]
+  },
+  {
+   "rule_id": "R12",
+   "src_item": 12,
+   "section": "2",
+   "side": "front",
+   "eight": 9,
+   "beat": 2,
+   "count": "9-2",
+   "part": "arm",
+   "temporal": "F",
+   "text": "右臂上屈且与地面成 90°",
+   "predicates": [
+    {
+     "signal": "joint",
+     "args": [
+      "R_elbow"
+     ],
+     "op": "approx",
+     "value": 90,
+     "tol": 15.0,
+     "tol_source": "default"
+    },
+    {
+     "signal": "elev",
+     "args": [
+      "R_forearm"
+     ],
+     "op": "ge",
+     "value": 30,
+     "tol": null
+    }
+   ],
+   "visual": "",
+   "source": {
+    "document": "完整动作标准.pdf",
+    "pages": "8-12",
+    "text": "右臂上屈且与地面成 90°",
+    "derived": "original"
+   },
+   "audit": "fixed",
+   "window_beats": [
+    -0.5,
+    0.5
+   ]
+  },
+  {
+   "rule_id": "R12m",
+   "src_item": 12,
+   "section": "2",
+   "side": "back",
+   "eight": 13,
+   "beat": 1,
+   "count": "13-1",
+   "part": "arm",
+   "temporal": "F",
+   "text": "左臂上屈且与地面成 90°",
+   "predicates": [
+    {
+     "signal": "joint",
+     "args": [
+      "L_elbow"
+     ],
+     "op": "approx",
+     "value": 70.0,
+     "tol": 15.0,
+     "tol_source": "default",
+     "calibrated_from": 90
+    },
+    {
+     "signal": "elev",
+     "args": [
+      "L_forearm"
+     ],
+     "op": "ge",
+     "value": 30,
+     "tol": null
+    }
+   ],
+   "visual": "",
+   "source": {
+    "document": "完整动作标准.pdf",
+    "pages": "8-12",
+    "text": "右臂上屈且与地面成 90°",
+    "derived": "mirror of front side"
+   },
+   "audit": "fixed",
+   "window_beats": [
+    -0.5,
+    0.5
+   ]
+  },
+  {
+   "rule_id": "R12m",
+   "src_item": 12,
+   "section": "2",
+   "side": "back",
+   "eight": 13,
+   "beat": 2,
+   "count": "13-2",
+   "part": "arm",
+   "temporal": "F",
+   "text": "左臂上屈且与地面成 90°",
+   "predicates": [
+    {
+     "signal": "joint",
+     "args": [
+      "L_elbow"
+     ],
+     "op": "approx",
+     "value": 90,
+     "tol": 15.0,
+     "tol_source": "default"
+    },
+    {
+     "signal": "elev",
+     "args": [
+      "L_forearm"
+     ],
+     "op": "ge",
+     "value": 30,
+     "tol": null
+    }
+   ],
+   "visual": "",
+   "source": {
+    "document": "完整动作标准.pdf",
+    "pages": "8-12",
+    "text": "右臂上屈且与地面成 90°",
+    "derived": "mirror of front side"
+   },
+   "audit": "fixed",
+   "window_beats": [
+    -0.5,
+    0.5
+   ]
+  },
+  {
+   "rule_id": "R13",
+   "src_item": 13,
+   "section": "2",
+   "side": "front",
+   "eight": 9,
+   "beat": 1,
+   "count": "9-1",
+   "part": "arm",
+   "temporal": "F",
+   "text": "左臂伸直斜下举且与垂直线成 45°",
+   "predicates": [
+    {
+     "signal": "elev",
+     "args": [
+      "L_arm"
+     ],
+     "op": "approx",
+     "value": -45,
+     "tol": 15.0,
+     "tol_source": "default"
+    },
+    {
+     "signal": "joint",
+     "args": [
+      "L_elbow"
+     ],
+     "op": "ge",
+     "value": 156.776,
+     "tol": null,
+     "calibrated_from": 165
+    }
+   ],
+   "visual": "",
+   "source": {
+    "document": "完整动作标准.pdf",
+    "pages": "8-12",
+    "text": "左臂伸直斜下举且与垂直线成 45°",
+    "derived": "original"
+   },
+   "audit": "unchanged",
+   "window_beats": [
+    -0.5,
+    0.5
+   ]
+  },
+  {
+   "rule_id": "R13",
+   "src_item": 13,
+   "section": "2",
+   "side": "front",
+   "eight": 9,
+   "beat": 2,
+   "count": "9-2",
+   "part": "arm",
+   "temporal": "F",
+   "text": "左臂伸直斜下举且与垂直线成 45°",
+   "predicates": [
+    {
+     "signal": "elev",
+     "args": [
+      "L_arm"
+     ],
+     "op": "approx",
+     "value": -45,
+     "tol": 15.0,
+     "tol_source": "default"
+    },
+    {
+     "signal": "joint",
+     "args": [
+      "L_elbow"
+     ],
+     "op": "ge",
+     "value": 165,
+     "tol": null
+    }
+   ],
+   "visual": "",
+   "source": {
+    "document": "完整动作标准.pdf",
+    "pages": "8-12",
+    "text": "左臂伸直斜下举且与垂直线成 45°",
+    "derived": "original"
+   },
+   "audit": "unchanged",
+   "window_beats": [
+    -0.5,
+    0.5
+   ]
+  },
+  {
+   "rule_id": "R13m",
+   "src_item": 13,
+   "section": "2",
+   "side": "back",
+   "eight": 13,
+   "beat": 1,
+   "count": "13-1",
+   "part": "arm",
+   "temporal": "F",
+   "text": "右臂伸直斜下举且与垂直线成 45°",
+   "predicates": [
+    {
+     "signal": "elev",
+     "args": [
+      "R_arm"
+     ],
+     "op": "approx",
+     "value": -45,
+     "tol": 15.0,
+     "tol_source": "default"
+    },
+    {
+     "signal": "joint",
+     "args": [
+      "R_elbow"
+     ],
+     "op": "ge",
+     "value": 152.083,
+     "tol": null,
+     "calibrated_from": 165
+    }
+   ],
+   "visual": "",
+   "source": {
+    "document": "完整动作标准.pdf",
+    "pages": "8-12",
+    "text": "左臂伸直斜下举且与垂直线成 45°",
+    "derived": "mirror of front side"
+   },
+   "audit": "unchanged",
+   "window_beats": [
+    -0.5,
+    0.5
+   ]
+  },
+  {
+   "rule_id": "R13m",
+   "src_item": 13,
+   "section": "2",
+   "side": "back",
+   "eight": 13,
+   "beat": 2,
+   "count": "13-2",
+   "part": "arm",
+   "temporal": "F",
+   "text": "右臂伸直斜下举且与垂直线成 45°",
+   "predicates": [
+    {
+     "signal": "elev",
+     "args": [
+      "R_arm"
+     ],
+     "op": "approx",
+     "value": -45,
+     "tol": 15.0,
+     "tol_source": "default"
+    },
+    {
+     "signal": "joint",
+     "args": [
+      "R_elbow"
+     ],
+     "op": "ge",
+     "value": 161.468,
+     "tol": null,
+     "calibrated_from": 165
+    }
+   ],
+   "visual": "",
+   "source": {
+    "document": "完整动作标准.pdf",
+    "pages": "8-12",
+    "text": "左臂伸直斜下举且与垂直线成 45°",
+    "derived": "mirror of front side"
+   },
+   "audit": "unchanged",
+   "window_beats": [
+    -0.5,
+    0.5
+   ]
+  },
+  {
+   "rule_id": "R14",
+   "src_item": 14,
+   "section": "2",
+   "side": "front",
+   "eight": 9,
+   "beat": 3,
+   "count": "9-3",
+   "part": "arm",
+   "temporal": "F",
+   "text": "手臂动作与第 1-2 拍动作相同、方向相反",
+   "predicates": [
+    {
+     "signal": "joint",
+     "args": [
+      "L_elbow"
+     ],
+     "op": "approx",
+     "value": 70.0,
+     "tol": 15.0,
+     "tol_source": "default",
+     "calibrated_from": 90
+    },
+    {
+     "signal": "elev",
+     "args": [
+      "L_forearm"
+     ],
+     "op": "ge",
+     "value": 30,
+     "tol": null
+    },
+    {
+     "signal": "elev",
+     "args": [
+      "R_arm"
+     ],
+     "op": "approx",
+     "value": -45,
+     "tol": 15.0,
+     "tol_source": "default"
+    },
+    {
+     "signal": "joint",
+     "args": [
+      "R_elbow"
+     ],
+     "op": "ge",
+     "value": 156.226,
+     "tol": null,
+     "calibrated_from": 165
+    }
+   ],
+   "visual": "",
+   "source": {
+    "document": "完整动作标准.pdf",
+    "pages": "8-12",
+    "text": "手臂动作与第 1-2 拍动作相同、方向相反",
+    "derived": "original"
+   },
+   "audit": "fixed",
+   "window_beats": [
+    -0.5,
+    0.5
+   ]
+  },
+  {
+   "rule_id": "R14",
+   "src_item": 14,
+   "section": "2",
+   "side": "front",
+   "eight": 9,
+   "beat": 4,
+   "count": "9-4",
+   "part": "arm",
+   "temporal": "F",
+   "text": "手臂动作与第 1-2 拍动作相同、方向相反",
+   "predicates": [
+    {
+     "signal": "joint",
+     "args": [
+      "L_elbow"
+     ],
+     "op": "approx",
+     "value": 109.46,
+     "tol": 15.0,
+     "tol_source": "default",
+     "calibrated_from": 90
+    },
+    {
+     "signal": "elev",
+     "args": [
+      "L_forearm"
+     ],
+     "op": "ge",
+     "value": 30,
+     "tol": null
+    },
+    {
+     "signal": "elev",
+     "args": [
+      "R_arm"
+     ],
+     "op": "approx",
+     "value": -45,
+     "tol": 15.0,
+     "tol_source": "default"
+    },
+    {
+     "signal": "joint",
+     "args": [
+      "R_elbow"
+     ],
+     "op": "ge",
+     "value": 165,
+     "tol": null
+    }
+   ],
+   "visual": "",
+   "source": {
+    "document": "完整动作标准.pdf",
+    "pages": "8-12",
+    "text": "手臂动作与第 1-2 拍动作相同、方向相反",
+    "derived": "original"
+   },
+   "audit": "fixed",
+   "window_beats": [
+    -0.5,
+    0.5
+   ]
+  },
+  {
+   "rule_id": "R14m",
+   "src_item": 14,
+   "section": "2",
+   "side": "back",
+   "eight": 13,
+   "beat": 3,
+   "count": "13-3",
+   "part": "arm",
+   "temporal": "F",
+   "text": "手臂动作与第 1-2 拍动作相同、方向相反",
+   "predicates": [
+    {
+     "signal": "joint",
+     "args": [
+      "R_elbow"
+     ],
+     "op": "approx",
+     "value": 90,
+     "tol": 15.0,
+     "tol_source": "default"
+    },
+    {
+     "signal": "elev",
+     "args": [
+      "R_forearm"
+     ],
+     "op": "ge",
+     "value": 30,
+     "tol": null
+    },
+    {
+     "signal": "elev",
+     "args": [
+      "L_arm"
+     ],
+     "op": "approx",
+     "value": -45,
+     "tol": 15.0,
+     "tol_source": "default"
+    },
+    {
+     "signal": "joint",
+     "args": [
+      "L_elbow"
+     ],
+     "op": "ge",
+     "value": 161.353,
+     "tol": null,
+     "calibrated_from": 165
+    }
+   ],
+   "visual": "",
+   "source": {
+    "document": "完整动作标准.pdf",
+    "pages": "8-12",
+    "text": "手臂动作与第 1-2 拍动作相同、方向相反",
+    "derived": "mirror of front side"
+   },
+   "audit": "fixed",
+   "window_beats": [
+    -0.5,
+    0.5
+   ]
+  },
+  {
+   "rule_id": "R14m",
+   "src_item": 14,
+   "section": "2",
+   "side": "back",
+   "eight": 13,
+   "beat": 4,
+   "count": "13-4",
+   "part": "arm",
+   "temporal": "F",
+   "text": "手臂动作与第 1-2 拍动作相同、方向相反",
+   "predicates": [
+    {
+     "signal": "joint",
+     "args": [
+      "R_elbow"
+     ],
+     "op": "approx",
+     "value": 105.65,
+     "tol": 15.0,
+     "tol_source": "default",
+     "calibrated_from": 90
+    },
+    {
+     "signal": "elev",
+     "args": [
+      "R_forearm"
+     ],
+     "op": "ge",
+     "value": 30,
+     "tol": null
+    },
+    {
+     "signal": "elev",
+     "args": [
+      "L_arm"
+     ],
+     "op": "approx",
+     "value": -45,
+     "tol": 15.0,
+     "tol_source": "default"
+    },
+    {
+     "signal": "joint",
+     "args": [
+      "L_elbow"
+     ],
+     "op": "ge",
+     "value": 165,
+     "tol": null
+    }
+   ],
+   "visual": "",
+   "source": {
+    "document": "完整动作标准.pdf",
+    "pages": "8-12",
+    "text": "手臂动作与第 1-2 拍动作相同、方向相反",
+    "derived": "mirror of front side"
+   },
+   "audit": "fixed",
+   "window_beats": [
+    -0.5,
+    0.5
+   ]
+  },
+  {
+   "rule_id": "R15",
+   "src_item": 15,
+   "section": "2",
+   "side": "front",
+   "eight": 9,
+   "beat": 8,
+   "count": "9-8",
+   "part": "arm",
+   "temporal": "F",
+   "text": "右臂斜上举与水平面成 45°",
+   "predicates": [
+    {
+     "signal": "elev",
+     "args": [
+      "R_arm"
+     ],
+     "op": "approx",
+     "value": 26.94,
+     "tol": 15.0,
+     "tol_source": "default",
+     "calibrated_from": 45
+    }
+   ],
+   "visual": "",
+   "source": {
+    "document": "完整动作标准.pdf",
+    "pages": "8-12",
+    "text": "右臂斜上举与水平面成 45°",
+    "derived": "original"
+   },
+   "audit": "unchanged",
+   "window_beats": [
+    -0.5,
+    0.5
+   ]
+  },
+  {
+   "rule_id": "R15m",
+   "src_item": 15,
+   "section": "2",
+   "side": "back",
+   "eight": 13,
+   "beat": 8,
+   "count": "13-8",
+   "part": "arm",
+   "temporal": "F",
+   "text": "左臂斜上举与水平面成 45°",
+   "predicates": [
+    {
+     "signal": "elev",
+     "args": [
+      "L_arm"
+     ],
+     "op": "approx",
+     "value": 45,
+     "tol": 15.0,
+     "tol_source": "default"
+    }
+   ],
+   "visual": "",
+   "source": {
+    "document": "完整动作标准.pdf",
+    "pages": "8-12",
+    "text": "右臂斜上举与水平面成 45°",
+    "derived": "mirror of front side"
+   },
+   "audit": "unchanged",
+   "window_beats": [
+    -0.5,
+    0.5
+   ]
+  },
+  {
+   "rule_id": "R16",
+   "src_item": 16,
+   "section": "2",
+   "side": "front",
+   "eight": 9,
+   "beat": 8,
+   "count": "9-8",
+   "part": "arm",
+   "temporal": "F",
+   "text": "左臂弯曲触头后方",
+   "predicates": [
+    {
+     "signal": "joint",
+     "args": [
+      "L_elbow"
+     ],
+     "op": "le",
+     "value": 140,
+     "tol": null
+    },
+    {
+     "signal": "dist",
+     "args": [
+      "L_wrist",
+      "head_back"
+     ],
+     "op": "le",
+     "value": 0.65,
+     "tol": null,
+     "calibrated_from": 0.35
+    }
+   ],
+   "visual": "左手触碰头后方",
+   "source": {
+    "document": "完整动作标准.pdf",
+    "pages": "8-12",
+    "text": "左臂弯曲触头后方",
+    "derived": "original"
+   },
+   "audit": "ok_note",
+   "window_beats": [
+    -0.5,
+    0.5
+   ]
+  },
+  {
+   "rule_id": "R16m",
+   "src_item": 16,
+   "section": "2",
+   "side": "back",
+   "eight": 13,
+   "beat": 8,
+   "count": "13-8",
+   "part": "arm",
+   "temporal": "F",
+   "text": "右臂弯曲触头后方",
+   "predicates": [
+    {
+     "signal": "joint",
+     "args": [
+      "R_elbow"
+     ],
+     "op": "le",
+     "value": 140,
+     "tol": null
+    },
+    {
+     "signal": "dist",
+     "args": [
+      "R_wrist",
+      "head_back"
+     ],
+     "op": "le",
+     "value": 0.65,
+     "tol": null,
+     "calibrated_from": 0.35
+    }
+   ],
+   "visual": "右手触碰头后方",
+   "source": {
+    "document": "完整动作标准.pdf",
+    "pages": "8-12",
+    "text": "左臂弯曲触头后方",
+    "derived": "mirror of front side"
+   },
+   "audit": "ok_note",
+   "window_beats": [
+    -0.5,
+    0.5
+   ]
+  },
+  {
+   "rule_id": "R17",
+   "src_item": 17,
+   "section": "2",
+   "side": "front",
+   "eight": 9,
+   "beat": 8,
+   "count": "9-8",
+   "part": "leg",
+   "temporal": "F",
+   "text": "左腿直立、右腿微微弯曲点地，两腿触碰",
+   "predicates": [
+    {
+     "signal": "joint",
+     "args": [
+      "L_knee"
+     ],
+     "op": "ge",
+     "value": 159.338,
+     "tol": null,
+     "calibrated_from": 165
+    },
+    {
+     "signal": "joint",
+     "args": [
+      "R_knee"
+     ],
+     "op": "ge",
+     "value": 131.401,
+     "tol": null,
+     "calibrated_from": 140
+    },
+    {
+     "signal": "joint",
+     "args": [
+      "R_knee"
+     ],
+     "op": "le",
+     "value": 170,
+     "tol": null
+    },
+    {
+     "signal": "feet_sep",
+     "args": [],
+     "op": "le",
+     "value": 0.6,
+     "tol": null
+    }
+   ],
+   "visual": "",
+   "source": {
+    "document": "完整动作标准.pdf",
+    "pages": "8-12",
+    "text": "左腿直立、右腿微微弯曲点地，两腿触碰",
+    "derived": "original"
+   },
+   "audit": "unchanged",
+   "window_beats": [
+    -0.5,
+    0.5
+   ]
+  },
+  {
+   "rule_id": "R17m",
+   "src_item": 17,
+   "section": "2",
+   "side": "back",
+   "eight": 13,
+   "beat": 8,
+   "count": "13-8",
+   "part": "leg",
+   "temporal": "F",
+   "text": "右腿直立、左腿微微弯曲点地，两腿触碰",
+   "predicates": [
+    {
+     "signal": "joint",
+     "args": [
+      "R_knee"
+     ],
+     "op": "ge",
+     "value": 150.834,
+     "tol": null,
+     "calibrated_from": 165
+    },
+    {
+     "signal": "joint",
+     "args": [
+      "L_knee"
+     ],
+     "op": "ge",
+     "value": 126.202,
+     "tol": null,
+     "calibrated_from": 140
+    },
+    {
+     "signal": "joint",
+     "args": [
+      "L_knee"
+     ],
+     "op": "le",
+     "value": 170,
+     "tol": null
+    },
+    {
+     "signal": "feet_sep",
+     "args": [],
+     "op": "le",
+     "value": 0.6,
+     "tol": null
+    }
+   ],
+   "visual": "",
+   "source": {
+    "document": "完整动作标准.pdf",
+    "pages": "8-12",
+    "text": "左腿直立、右腿微微弯曲点地，两腿触碰",
+    "derived": "mirror of front side"
+   },
+   "audit": "unchanged",
+   "window_beats": [
+    -0.5,
+    0.5
+   ]
+  },
+  {
+   "rule_id": "R18",
+   "src_item": 18,
+   "section": "2",
+   "side": "front",
+   "eight": 10,
+   "beat": 2,
+   "count": "10-2",
+   "part": "arm",
+   "temporal": "F",
+   "text": "右臂伸直斜上举与水平面成 45°",
+   "predicates": [
+    {
+     "signal": "elev",
+     "args": [
+      "R_arm"
+     ],
+     "op": "approx",
+     "value": 45,
+     "tol": 15.0,
+     "tol_source": "default"
+    },
+    {
+     "signal": "joint",
+     "args": [
+      "R_elbow"
+     ],
+     "op": "ge",
+     "value": 160.667,
+     "tol": null,
+     "calibrated_from": 165
+    }
+   ],
+   "visual": "",
+   "source": {
+    "document": "完整动作标准.pdf",
+    "pages": "8-12",
+    "text": "右臂伸直斜上举与水平面成 45°",
+    "derived": "original"
+   },
+   "audit": "unchanged",
+   "window_beats": [
+    -0.5,
+    0.5
+   ]
+  },
+  {
+   "rule_id": "R18m",
+   "src_item": 18,
+   "section": "2",
+   "side": "back",
+   "eight": 14,
+   "beat": 2,
+   "count": "14-2",
+   "part": "arm",
+   "temporal": "F",
+   "text": "左臂伸直斜上举与水平面成 45°",
+   "predicates": [
+    {
+     "signal": "elev",
+     "args": [
+      "L_arm"
+     ],
+     "op": "approx",
+     "value": 45,
+     "tol": 15.0,
+     "tol_source": "default"
+    },
+    {
+     "signal": "joint",
+     "args": [
+      "L_elbow"
+     ],
+     "op": "ge",
+     "value": 145.0,
+     "tol": null,
+     "calibrated_from": 165
+    }
+   ],
+   "visual": "",
+   "source": {
+    "document": "完整动作标准.pdf",
+    "pages": "8-12",
+    "text": "右臂伸直斜上举与水平面成 45°",
+    "derived": "mirror of front side"
+   },
+   "audit": "unchanged",
+   "window_beats": [
+    -0.5,
+    0.5
+   ]
+  },
+  {
+   "rule_id": "R19",
+   "src_item": 19,
+   "section": "2",
+   "side": "front",
+   "eight": 10,
+   "beat": 2,
+   "count": "10-2",
+   "part": "arm",
+   "temporal": "F",
+   "text": "左臂胸前平屈与地面平行",
+   "predicates": [
+    {
+     "signal": "elev",
+     "args": [
+      "L_arm"
+     ],
+     "op": "approx",
+     "value": 0,
+     "tol": 15.0,
+     "tol_source": "default"
+    },
+    {
+     "signal": "joint",
+     "args": [
+      "L_elbow"
+     ],
+     "op": "le",
+     "value": 140,
+     "tol": null
+    }
+   ],
+   "visual": "",
+   "source": {
+    "document": "完整动作标准.pdf",
+    "pages": "8-12",
+    "text": "左臂胸前平屈与地面平行",
+    "derived": "original"
+   },
+   "audit": "unchanged",
+   "window_beats": [
+    -0.5,
+    0.5
+   ]
+  },
+  {
+   "rule_id": "R19m",
+   "src_item": 19,
+   "section": "2",
+   "side": "back",
+   "eight": 14,
+   "beat": 2,
+   "count": "14-2",
+   "part": "arm",
+   "temporal": "F",
+   "text": "右臂胸前平屈与地面平行",
+   "predicates": [
+    {
+     "signal": "elev",
+     "args": [
+      "R_arm"
+     ],
+     "op": "approx",
+     "value": 0,
+     "tol": 15.0,
+     "tol_source": "default"
+    },
+    {
+     "signal": "joint",
+     "args": [
+      "R_elbow"
+     ],
+     "op": "le",
+     "value": 140,
+     "tol": null
+    }
+   ],
+   "visual": "",
+   "source": {
+    "document": "完整动作标准.pdf",
+    "pages": "8-12",
+    "text": "左臂胸前平屈与地面平行",
+    "derived": "mirror of front side"
+   },
+   "audit": "unchanged",
+   "window_beats": [
+    -0.5,
+    0.5
+   ]
+  },
+  {
+   "rule_id": "R20",
+   "src_item": 20,
+   "section": "2",
+   "side": "front",
+   "eight": 10,
+   "beat": 2,
+   "count": "10-2",
+   "part": "leg",
+   "temporal": "F",
+   "text": "左腿微微弯曲点地、右腿直立，两腿触碰",
+   "predicates": [
+    {
+     "signal": "joint",
+     "args": [
+      "L_knee"
+     ],
+     "op": "ge",
+     "value": 140,
+     "tol": null
+    },
+    {
+     "signal": "joint",
+     "args": [
+      "L_knee"
+     ],
+     "op": "le",
+     "value": 170,
+     "tol": null
+    },
+    {
+     "signal": "joint",
+     "args": [
+      "R_knee"
+     ],
+     "op": "ge",
+     "value": 165,
+     "tol": null
+    },
+    {
+     "signal": "feet_sep",
+     "args": [],
+     "op": "le",
+     "value": 0.902,
+     "tol": null,
+     "calibrated_from": 0.6
+    }
+   ],
+   "visual": "",
+   "source": {
+    "document": "完整动作标准.pdf",
+    "pages": "8-12",
+    "text": "左腿微微弯曲点地、右腿直立，两腿触碰",
+    "derived": "original"
+   },
+   "audit": "unchanged",
+   "window_beats": [
+    -0.5,
+    0.5
+   ]
+  },
+  {
+   "rule_id": "R20m",
+   "src_item": 20,
+   "section": "2",
+   "side": "back",
+   "eight": 14,
+   "beat": 2,
+   "count": "14-2",
+   "part": "leg",
+   "temporal": "F",
+   "text": "右腿微微弯曲点地、左腿直立，两腿触碰",
+   "predicates": [
+    {
+     "signal": "joint",
+     "args": [
+      "R_knee"
+     ],
+     "op": "ge",
+     "value": 124.508,
+     "tol": null,
+     "calibrated_from": 140
+    },
+    {
+     "signal": "joint",
+     "args": [
+      "R_knee"
+     ],
+     "op": "le",
+     "value": 170,
+     "tol": null
+    },
+    {
+     "signal": "joint",
+     "args": [
+      "L_knee"
+     ],
+     "op": "ge",
+     "value": 160.416,
+     "tol": null,
+     "calibrated_from": 165
+    },
+    {
+     "signal": "feet_sep",
+     "args": [],
+     "op": "le",
+     "value": 1.064,
+     "tol": null,
+     "calibrated_from": 0.6
+    }
+   ],
+   "visual": "",
+   "source": {
+    "document": "完整动作标准.pdf",
+    "pages": "8-12",
+    "text": "左腿微微弯曲点地、右腿直立，两腿触碰",
+    "derived": "mirror of front side"
+   },
+   "audit": "unchanged",
+   "window_beats": [
+    -0.5,
+    0.5
+   ]
+  },
+  {
+   "rule_id": "R21",
+   "src_item": 21,
+   "section": "2",
+   "side": "front",
+   "eight": 10,
+   "beat": 4,
+   "count": "10-4",
+   "part": "arm",
+   "temporal": "F",
+   "text": "左臂伸直斜下举与水平面成 45°",
+   "predicates": [
+    {
+     "signal": "elev",
+     "args": [
+      "L_arm"
+     ],
+     "op": "approx",
+     "value": -45,
+     "tol": 15.0,
+     "tol_source": "default"
+    },
+    {
+     "signal": "joint",
+     "args": [
+      "L_elbow"
+     ],
+     "op": "ge",
+     "value": 165,
+     "tol": null
+    }
+   ],
+   "visual": "",
+   "source": {
+    "document": "完整动作标准.pdf",
+    "pages": "8-12",
+    "text": "左臂伸直斜下举与水平面成 45°",
+    "derived": "original"
+   },
+   "audit": "unchanged",
+   "window_beats": [
+    -0.5,
+    0.5
+   ]
+  },
+  {
+   "rule_id": "R21m",
+   "src_item": 21,
+   "section": "2",
+   "side": "back",
+   "eight": 14,
+   "beat": 4,
+   "count": "14-4",
+   "part": "arm",
+   "temporal": "F",
+   "text": "右臂伸直斜下举与水平面成 45°",
+   "predicates": [
+    {
+     "signal": "elev",
+     "args": [
+      "R_arm"
+     ],
+     "op": "approx",
+     "value": -45,
+     "tol": 15.0,
+     "tol_source": "default"
+    },
+    {
+     "signal": "joint",
+     "args": [
+      "R_elbow"
+     ],
+     "op": "ge",
+     "value": 161.544,
+     "tol": null,
+     "calibrated_from": 165
+    }
+   ],
+   "visual": "",
+   "source": {
+    "document": "完整动作标准.pdf",
+    "pages": "8-12",
+    "text": "左臂伸直斜下举与水平面成 45°",
+    "derived": "mirror of front side"
+   },
+   "audit": "unchanged",
+   "window_beats": [
+    -0.5,
+    0.5
+   ]
+  },
+  {
+   "rule_id": "R22",
+   "src_item": 22,
+   "section": "2",
+   "side": "front",
+   "eight": 10,
+   "beat": 4,
+   "count": "10-4",
+   "part": "arm",
+   "temporal": "F",
+   "text": "右臂胸前平屈与地面平行",
+   "predicates": [
+    {
+     "signal": "elev",
+     "args": [
+      "R_arm"
+     ],
+     "op": "approx",
+     "value": 0,
+     "tol": 15.0,
+     "tol_source": "default"
+    },
+    {
+     "signal": "joint",
+     "args": [
+      "R_elbow"
+     ],
+     "op": "le",
+     "value": 140,
+     "tol": null
+    }
+   ],
+   "visual": "",
+   "source": {
+    "document": "完整动作标准.pdf",
+    "pages": "8-12",
+    "text": "右臂胸前平屈与地面平行",
+    "derived": "original"
+   },
+   "audit": "unchanged",
+   "window_beats": [
+    -0.5,
+    0.5
+   ]
+  },
+  {
+   "rule_id": "R22m",
+   "src_item": 22,
+   "section": "2",
+   "side": "back",
+   "eight": 14,
+   "beat": 4,
+   "count": "14-4",
+   "part": "arm",
+   "temporal": "F",
+   "text": "左臂胸前平屈与地面平行",
+   "predicates": [
+    {
+     "signal": "elev",
+     "args": [
+      "L_arm"
+     ],
+     "op": "approx",
+     "value": 0,
+     "tol": 15.0,
+     "tol_source": "default"
+    },
+    {
+     "signal": "joint",
+     "args": [
+      "L_elbow"
+     ],
+     "op": "le",
+     "value": 140,
+     "tol": null
+    }
+   ],
+   "visual": "",
+   "source": {
+    "document": "完整动作标准.pdf",
+    "pages": "8-12",
+    "text": "右臂胸前平屈与地面平行",
+    "derived": "mirror of front side"
+   },
+   "audit": "unchanged",
+   "window_beats": [
+    -0.5,
+    0.5
+   ]
+  },
+  {
+   "rule_id": "R23",
+   "src_item": 23,
+   "section": "2",
+   "side": "front",
+   "eight": 10,
+   "beat": 4,
+   "count": "10-4",
+   "part": "leg",
+   "temporal": "F",
+   "text": "两腿并拢",
+   "predicates": [
+    {
+     "signal": "feet_sep",
+     "args": [],
+     "op": "le",
+     "value": 0.6,
+     "tol": null
+    }
+   ],
+   "visual": "",
+   "source": {
+    "document": "完整动作标准.pdf",
+    "pages": "8-12",
+    "text": "两腿并拢",
+    "derived": "original"
+   },
+   "audit": "unchanged",
+   "window_beats": [
+    -0.5,
+    0.5
+   ]
+  },
+  {
+   "rule_id": "R23m",
+   "src_item": 23,
+   "section": "2",
+   "side": "back",
+   "eight": 14,
+   "beat": 4,
+   "count": "14-4",
+   "part": "leg",
+   "temporal": "F",
+   "text": "两腿并拢",
+   "predicates": [
+    {
+     "signal": "feet_sep",
+     "args": [],
+     "op": "le",
+     "value": 0.6,
+     "tol": null
+    }
+   ],
+   "visual": "",
+   "source": {
+    "document": "完整动作标准.pdf",
+    "pages": "8-12",
+    "text": "两腿并拢",
+    "derived": "mirror of front side"
+   },
+   "audit": "unchanged",
+   "window_beats": [
+    -0.5,
+    0.5
+   ]
+  },
+  {
+   "rule_id": "R24",
+   "src_item": 24,
+   "section": "2",
+   "side": "front",
+   "eight": 10,
+   "beat": 7,
+   "count": "10-7",
+   "part": "arm",
+   "temporal": "F",
+   "text": "双臂弯曲、双手触头后方，肘关节与地面平行",
+   "predicates": [
+    {
+     "signal": "joint",
+     "args": [
+      "L_elbow"
+     ],
+     "op": "le",
+     "value": 140,
+     "tol": null
+    },
+    {
+     "signal": "joint",
+     "args": [
+      "R_elbow"
+     ],
+     "op": "le",
+     "value": 140,
+     "tol": null
+    },
+    {
+     "signal": "dist",
+     "args": [
+      "L_wrist",
+      "head_back"
+     ],
+     "op": "le",
+     "value": 0.35,
+     "tol": null
+    },
+    {
+     "signal": "dist",
+     "args": [
+      "R_wrist",
+      "head_back"
+     ],
+     "op": "le",
+     "value": 0.35,
+     "tol": null
+    },
+    {
+     "signal": "elev",
+     "args": [
+      "L_upperarm"
+     ],
+     "op": "approx",
+     "value": 0,
+     "tol": 15.0,
+     "tol_source": "default"
+    },
+    {
+     "signal": "elev",
+     "args": [
+      "R_upperarm"
+     ],
+     "op": "approx",
+     "value": 0,
+     "tol": 15.0,
+     "tol_source": "default"
+    }
+   ],
+   "visual": "双手触碰头后方",
+   "source": {
+    "document": "完整动作标准.pdf",
+    "pages": "8-12",
+    "text": "双臂弯曲、双手触头后方，肘关节与地面平行",
+    "derived": "original"
+   },
+   "audit": "ok_note",
+   "window_beats": [
+    -0.5,
+    0.5
+   ]
+  },
+  {
+   "rule_id": "R24m",
+   "src_item": 24,
+   "section": "2",
+   "side": "back",
+   "eight": 14,
+   "beat": 7,
+   "count": "14-7",
+   "part": "arm",
+   "temporal": "F",
+   "text": "双臂弯曲、双手触头后方，肘关节与地面平行",
+   "predicates": [
+    {
+     "signal": "joint",
+     "args": [
+      "R_elbow"
+     ],
+     "op": "le",
+     "value": 140,
+     "tol": null
+    },
+    {
+     "signal": "joint",
+     "args": [
+      "L_elbow"
+     ],
+     "op": "le",
+     "value": 140,
+     "tol": null
+    },
+    {
+     "signal": "dist",
+     "args": [
+      "R_wrist",
+      "head_back"
+     ],
+     "op": "le",
+     "value": 0.386,
+     "tol": null,
+     "calibrated_from": 0.35
+    },
+    {
+     "signal": "dist",
+     "args": [
+      "L_wrist",
+      "head_back"
+     ],
+     "op": "le",
+     "value": 0.395,
+     "tol": null,
+     "calibrated_from": 0.35
+    },
+    {
+     "signal": "elev",
+     "args": [
+      "R_upperarm"
+     ],
+     "op": "approx",
+     "value": 0,
+     "tol": 15.0,
+     "tol_source": "default"
+    },
+    {
+     "signal": "elev",
+     "args": [
+      "L_upperarm"
+     ],
+     "op": "approx",
+     "value": 0,
+     "tol": 15.0,
+     "tol_source": "default"
+    }
+   ],
+   "visual": "双手触碰头后方",
+   "source": {
+    "document": "完整动作标准.pdf",
+    "pages": "8-12",
+    "text": "双臂弯曲、双手触头后方，肘关节与地面平行",
+    "derived": "mirror of front side"
+   },
+   "audit": "ok_note",
+   "window_beats": [
+    -0.5,
+    0.5
+   ]
+  },
+  {
+   "rule_id": "R25",
+   "src_item": 25,
+   "section": "2",
+   "side": "front",
+   "eight": 10,
+   "beat": 7,
+   "count": "10-7",
+   "part": "leg",
+   "temporal": "F",
+   "text": "两腿开立",
+   "predicates": [
+    {
+     "signal": "feet_sep",
+     "args": [],
+     "op": "ge",
+     "value": 1.2,
+     "tol": null
+    }
+   ],
+   "visual": "",
+   "source": {
+    "document": "完整动作标准.pdf",
+    "pages": "8-12",
+    "text": "两腿开立",
+    "derived": "original"
+   },
+   "audit": "unchanged",
+   "window_beats": [
+    -0.5,
+    0.5
+   ]
+  },
+  {
+   "rule_id": "R25m",
+   "src_item": 25,
+   "section": "2",
+   "side": "back",
+   "eight": 14,
+   "beat": 7,
+   "count": "14-7",
+   "part": "leg",
+   "temporal": "F",
+   "text": "两腿开立",
+   "predicates": [
+    {
+     "signal": "feet_sep",
+     "args": [],
+     "op": "ge",
+     "value": 1.2,
+     "tol": null
+    }
+   ],
+   "visual": "",
+   "source": {
+    "document": "完整动作标准.pdf",
+    "pages": "8-12",
+    "text": "两腿开立",
+    "derived": "mirror of front side"
+   },
+   "audit": "unchanged",
+   "window_beats": [
+    -0.5,
+    0.5
+   ]
+  },
+  {
+   "rule_id": "R26",
+   "src_item": 26,
+   "section": "2",
+   "side": "front",
+   "eight": 11,
+   "beat": 1,
+   "count": "11-1",
+   "part": "arm",
+   "temporal": "F",
+   "text": "双臂胸前平屈，与地面平行",
+   "predicates": [
+    {
+     "signal": "elev",
+     "args": [
+      "L_arm"
+     ],
+     "op": "approx",
+     "value": 0,
+     "tol": 15.0,
+     "tol_source": "default"
+    },
+    {
+     "signal": "elev",
+     "args": [
+      "R_arm"
+     ],
+     "op": "approx",
+     "value": 0,
+     "tol": 15.0,
+     "tol_source": "default"
+    },
+    {
+     "signal": "joint",
+     "args": [
+      "L_elbow"
+     ],
+     "op": "le",
+     "value": 140,
+     "tol": null
+    },
+    {
+     "signal": "joint",
+     "args": [
+      "R_elbow"
+     ],
+     "op": "le",
+     "value": 140,
+     "tol": null
+    }
+   ],
+   "visual": "",
+   "source": {
+    "document": "完整动作标准.pdf",
+    "pages": "8-12",
+    "text": "双臂胸前平屈，与地面平行",
+    "derived": "original"
+   },
+   "audit": "unchanged",
+   "window_beats": [
+    -0.5,
+    0.5
+   ]
+  },
+  {
+   "rule_id": "R26m",
+   "src_item": 26,
+   "section": "2",
+   "side": "back",
+   "eight": 15,
+   "beat": 1,
+   "count": "15-1",
+   "part": "arm",
+   "temporal": "F",
+   "text": "双臂胸前平屈，与地面平行",
+   "predicates": [
+    {
+     "signal": "elev",
+     "args": [
+      "R_arm"
+     ],
+     "op": "approx",
+     "value": 0,
+     "tol": 15.0,
+     "tol_source": "default"
+    },
+    {
+     "signal": "elev",
+     "args": [
+      "L_arm"
+     ],
+     "op": "approx",
+     "value": 0,
+     "tol": 15.0,
+     "tol_source": "default"
+    },
+    {
+     "signal": "joint",
+     "args": [
+      "R_elbow"
+     ],
+     "op": "le",
+     "value": 140,
+     "tol": null
+    },
+    {
+     "signal": "joint",
+     "args": [
+      "L_elbow"
+     ],
+     "op": "le",
+     "value": 140,
+     "tol": null
+    }
+   ],
+   "visual": "",
+   "source": {
+    "document": "完整动作标准.pdf",
+    "pages": "8-12",
+    "text": "双臂胸前平屈，与地面平行",
+    "derived": "mirror of front side"
+   },
+   "audit": "unchanged",
+   "window_beats": [
+    -0.5,
+    0.5
+   ]
+  },
+  {
+   "rule_id": "R27",
+   "src_item": 27,
+   "section": "2",
+   "side": "front",
+   "eight": 11,
+   "beat": 1,
+   "count": "11-1",
+   "part": "leg",
+   "temporal": "F",
+   "text": "左腿直立触地，右腿小腿后屈、右腿大腿与左腿紧贴",
+   "predicates": [
+    {
+     "signal": "joint",
+     "args": [
+      "L_knee"
+     ],
+     "op": "ge",
+     "value": 165,
+     "tol": null
+    },
+    {
+     "signal": "joint",
+     "args": [
+      "R_knee"
+     ],
+     "op": "le",
+     "value": 140,
+     "tol": null
+    },
+    {
+     "signal": "dist",
+     "args": [
+      "L_knee",
+      "R_knee"
+     ],
+     "op": "le",
+     "value": 0.35,
+     "tol": null
+    }
+   ],
+   "visual": "",
+   "source": {
+    "document": "完整动作标准.pdf",
+    "pages": "8-12",
+    "text": "左腿直立触地，右腿小腿后屈、右腿大腿与左腿紧贴",
+    "derived": "original"
+   },
+   "audit": "fixed",
+   "window_beats": [
+    -0.5,
+    0.5
+   ]
+  },
+  {
+   "rule_id": "R27m",
+   "src_item": 27,
+   "section": "2",
+   "side": "back",
+   "eight": 15,
+   "beat": 1,
+   "count": "15-1",
+   "part": "leg",
+   "temporal": "F",
+   "text": "右腿直立触地，左腿小腿后屈、左腿大腿与右腿紧贴",
+   "predicates": [
+    {
+     "signal": "joint",
+     "args": [
+      "R_knee"
+     ],
+     "op": "ge",
+     "value": 165,
+     "tol": null
+    },
+    {
+     "signal": "joint",
+     "args": [
+      "L_knee"
+     ],
+     "op": "le",
+     "value": 140,
+     "tol": null
+    },
+    {
+     "signal": "dist",
+     "args": [
+      "R_knee",
+      "L_knee"
+     ],
+     "op": "le",
+     "value": 0.35,
+     "tol": null
+    }
+   ],
+   "visual": "",
+   "source": {
+    "document": "完整动作标准.pdf",
+    "pages": "8-12",
+    "text": "左腿直立触地，右腿小腿后屈、右腿大腿与左腿紧贴",
+    "derived": "mirror of front side"
+   },
+   "audit": "fixed",
+   "window_beats": [
+    -0.5,
+    0.5
+   ]
+  },
+  {
+   "rule_id": "R28",
+   "src_item": 28,
+   "section": "2",
+   "side": "front",
+   "eight": 11,
+   "beat": 2,
+   "count": "11-2",
+   "part": "arm",
+   "temporal": "F",
+   "text": "左臂伸直向上，右臂侧平举，两臂夹角 90°",
+   "predicates": [
+    {
+     "signal": "elev",
+     "args": [
+      "L_arm"
+     ],
+     "op": "approx",
+     "value": 90,
+     "tol": 15.0,
+     "tol_source": "default"
+    },
+    {
+     "signal": "joint",
+     "args": [
+      "L_elbow"
+     ],
+     "op": "ge",
+     "value": 165,
+     "tol": null
+    },
+    {
+     "signal": "elev",
+     "args": [
+      "R_arm"
+     ],
+     "op": "approx",
+     "value": 0,
+     "tol": 15.0,
+     "tol_source": "default"
+    },
+    {
+     "signal": "between",
+     "args": [
+      "L_arm",
+      "R_arm"
+     ],
+     "op": "approx",
+     "value": 90,
+     "tol": 15.0,
+     "tol_source": "default"
+    }
+   ],
+   "visual": "",
+   "source": {
+    "document": "完整动作标准.pdf",
+    "pages": "8-12",
+    "text": "左臂伸直向上，右臂侧平举，两臂夹角 90°",
+    "derived": "original"
+   },
+   "audit": "unchanged",
+   "window_beats": [
+    -0.5,
+    0.5
+   ]
+  },
+  {
+   "rule_id": "R28m",
+   "src_item": 28,
+   "section": "2",
+   "side": "back",
+   "eight": 15,
+   "beat": 2,
+   "count": "15-2",
+   "part": "arm",
+   "temporal": "F",
+   "text": "右臂伸直向上，左臂侧平举，两臂夹角 90°",
+   "predicates": [
+    {
+     "signal": "elev",
+     "args": [
+      "R_arm"
+     ],
+     "op": "approx",
+     "value": 70.0,
+     "tol": 15.0,
+     "tol_source": "default",
+     "calibrated_from": 90
+    },
+    {
+     "signal": "joint",
+     "args": [
+      "R_elbow"
+     ],
+     "op": "ge",
+     "value": 160.257,
+     "tol": null,
+     "calibrated_from": 165
+    },
+    {
+     "signal": "elev",
+     "args": [
+      "L_arm"
+     ],
+     "op": "approx",
+     "value": 0,
+     "tol": 15.0,
+     "tol_source": "default"
+    },
+    {
+     "signal": "between",
+     "args": [
+      "R_arm",
+      "L_arm"
+     ],
+     "op": "approx",
+     "value": 90,
+     "tol": 15.0,
+     "tol_source": "default"
+    }
+   ],
+   "visual": "",
+   "source": {
+    "document": "完整动作标准.pdf",
+    "pages": "8-12",
+    "text": "左臂伸直向上，右臂侧平举，两臂夹角 90°",
+    "derived": "mirror of front side"
+   },
+   "audit": "unchanged",
+   "window_beats": [
+    -0.5,
+    0.5
+   ]
+  },
+  {
+   "rule_id": "R29",
+   "src_item": 29,
+   "section": "2",
+   "side": "front",
+   "eight": 11,
+   "beat": 2,
+   "count": "11-2",
+   "part": "leg",
+   "temporal": "F",
+   "text": "左腿直立触地，右腿前踢",
+   "predicates": [
+    {
+     "signal": "joint",
+     "args": [
+      "L_knee"
+     ],
+     "op": "ge",
+     "value": 165,
+     "tol": null
+    },
+    {
+     "signal": "elev",
+     "args": [
+      "R_thigh"
+     ],
+     "op": "ge",
+     "value": -50.0,
+     "tol": null,
+     "tol_source": "researcher",
+     "calibrated_from": -30
+    },
+    {
+     "signal": "joint",
+     "args": [
+      "R_knee"
+     ],
+     "op": "ge",
+     "value": 150,
+     "tol": null,
+     "tol_source": "researcher"
+    }
+   ],
+   "visual": "",
+   "source": {
+    "document": "完整动作标准.pdf",
+    "pages": "8-12",
+    "text": "左腿直立触地，右腿前踢",
+    "derived": "original"
+   },
+   "audit": "fixed",
+   "window_beats": [
+    -0.5,
+    1.0
+   ]
+  },
+  {
+   "rule_id": "R29m",
+   "src_item": 29,
+   "section": "2",
+   "side": "back",
+   "eight": 15,
+   "beat": 2,
+   "count": "15-2",
+   "part": "leg",
+   "temporal": "F",
+   "text": "右腿直立触地，左腿前踢",
+   "predicates": [
+    {
+     "signal": "joint",
+     "args": [
+      "R_knee"
+     ],
+     "op": "ge",
+     "value": 165,
+     "tol": null
+    },
+    {
+     "signal": "elev",
+     "args": [
+      "L_thigh"
+     ],
+     "op": "ge",
+     "value": -50.0,
+     "tol": null,
+     "tol_source": "researcher",
+     "calibrated_from": -30
+    },
+    {
+     "signal": "joint",
+     "args": [
+      "L_knee"
+     ],
+     "op": "ge",
+     "value": 150,
+     "tol": null,
+     "tol_source": "researcher"
+    }
+   ],
+   "visual": "",
+   "source": {
+    "document": "完整动作标准.pdf",
+    "pages": "8-12",
+    "text": "左腿直立触地，右腿前踢",
+    "derived": "mirror of front side"
+   },
+   "audit": "fixed",
+   "window_beats": [
+    -0.5,
+    1.0
+   ]
+  },
+  {
+   "rule_id": "R30",
+   "src_item": 30,
+   "section": "2",
+   "side": "front",
+   "eight": 11,
+   "beat": 3,
+   "count": "11-3",
+   "part": "arm",
+   "temporal": "F",
+   "text": "手臂动作与第 1 拍动作相同",
+   "predicates": [
+    {
+     "signal": "elev",
+     "args": [
+      "L_arm"
+     ],
+     "op": "approx",
+     "value": 0,
+     "tol": 15.0,
+     "tol_source": "default"
+    },
+    {
+     "signal": "elev",
+     "args": [
+      "R_arm"
+     ],
+     "op": "approx",
+     "value": 20.0,
+     "tol": 15.0,
+     "tol_source": "default",
+     "calibrated_from": 0
+    },
+    {
+     "signal": "joint",
+     "args": [
+      "L_elbow"
+     ],
+     "op": "le",
+     "value": 140,
+     "tol": null
+    },
+    {
+     "signal": "joint",
+     "args": [
+      "R_elbow"
+     ],
+     "op": "le",
+     "value": 140,
+     "tol": null
+    }
+   ],
+   "visual": "",
+   "source": {
+    "document": "完整动作标准.pdf",
+    "pages": "8-12",
+    "text": "手臂动作与第 1 拍动作相同",
+    "derived": "original"
+   },
+   "audit": "unchanged",
+   "window_beats": [
+    -0.5,
+    0.5
+   ]
+  },
+  {
+   "rule_id": "R30m",
+   "src_item": 30,
+   "section": "2",
+   "side": "back",
+   "eight": 15,
+   "beat": 3,
+   "count": "15-3",
+   "part": "arm",
+   "temporal": "F",
+   "text": "手臂动作与第 1 拍动作相同",
+   "predicates": [
+    {
+     "signal": "elev",
+     "args": [
+      "R_arm"
+     ],
+     "op": "approx",
+     "value": 0,
+     "tol": 15.0,
+     "tol_source": "default"
+    },
+    {
+     "signal": "elev",
+     "args": [
+      "L_arm"
+     ],
+     "op": "approx",
+     "value": 0,
+     "tol": 15.0,
+     "tol_source": "default"
+    },
+    {
+     "signal": "joint",
+     "args": [
+      "R_elbow"
+     ],
+     "op": "le",
+     "value": 140,
+     "tol": null
+    },
+    {
+     "signal": "joint",
+     "args": [
+      "L_elbow"
+     ],
+     "op": "le",
+     "value": 140,
+     "tol": null
+    }
+   ],
+   "visual": "",
+   "source": {
+    "document": "完整动作标准.pdf",
+    "pages": "8-12",
+    "text": "手臂动作与第 1 拍动作相同",
+    "derived": "mirror of front side"
+   },
+   "audit": "unchanged",
+   "window_beats": [
+    -0.5,
+    0.5
+   ]
+  },
+  {
+   "rule_id": "R31",
+   "src_item": 31,
+   "section": "2",
+   "side": "front",
+   "eight": 11,
+   "beat": 3,
+   "count": "11-3",
+   "part": "leg",
+   "temporal": "F",
+   "text": "脚下步伐与第 1 拍动作相反",
+   "predicates": [
+    {
+     "signal": "joint",
+     "args": [
+      "R_knee"
+     ],
+     "op": "ge",
+     "value": 165,
+     "tol": null
+    },
+    {
+     "signal": "joint",
+     "args": [
+      "L_knee"
+     ],
+     "op": "le",
+     "value": 140,
+     "tol": null
+    },
+    {
+     "signal": "dist",
+     "args": [
+      "L_knee",
+      "R_knee"
+     ],
+     "op": "le",
+     "value": 0.35,
+     "tol": null
+    }
+   ],
+   "visual": "",
+   "source": {
+    "document": "完整动作标准.pdf",
+    "pages": "8-12",
+    "text": "脚下步伐与第 1 拍动作相反",
+    "derived": "original"
+   },
+   "audit": "fixed",
+   "window_beats": [
+    -0.5,
+    0.5
+   ]
+  },
+  {
+   "rule_id": "R31m",
+   "src_item": 31,
+   "section": "2",
+   "side": "back",
+   "eight": 15,
+   "beat": 3,
+   "count": "15-3",
+   "part": "leg",
+   "temporal": "F",
+   "text": "脚下步伐与第 1 拍动作相反",
+   "predicates": [
+    {
+     "signal": "joint",
+     "args": [
+      "L_knee"
+     ],
+     "op": "ge",
+     "value": 165,
+     "tol": null
+    },
+    {
+     "signal": "joint",
+     "args": [
+      "R_knee"
+     ],
+     "op": "le",
+     "value": 140,
+     "tol": null
+    },
+    {
+     "signal": "dist",
+     "args": [
+      "R_knee",
+      "L_knee"
+     ],
+     "op": "le",
+     "value": 0.35,
+     "tol": null
+    }
+   ],
+   "visual": "",
+   "source": {
+    "document": "完整动作标准.pdf",
+    "pages": "8-12",
+    "text": "脚下步伐与第 1 拍动作相反",
+    "derived": "mirror of front side"
+   },
+   "audit": "fixed",
+   "window_beats": [
+    -0.5,
+    0.5
+   ]
+  },
+  {
+   "rule_id": "R32",
+   "src_item": 32,
+   "section": "2",
+   "side": "front",
+   "eight": 11,
+   "beat": 4,
+   "count": "11-4",
+   "part": "arm",
+   "temporal": "F",
+   "text": "手臂与脚下动作，动作相同、方向相反",
+   "predicates": [
+    {
+     "signal": "elev",
+     "args": [
+      "R_arm"
+     ],
+     "op": "approx",
+     "value": 70.0,
+     "tol": 15.0,
+     "tol_source": "default",
+     "calibrated_from": 90
+    },
+    {
+     "signal": "joint",
+     "args": [
+      "R_elbow"
+     ],
+     "op": "ge",
+     "value": 159.565,
+     "tol": null,
+     "calibrated_from": 165
+    },
+    {
+     "signal": "elev",
+     "args": [
+      "L_arm"
+     ],
+     "op": "approx",
+     "value": 0,
+     "tol": 15.0,
+     "tol_source": "default"
+    },
+    {
+     "signal": "between",
+     "args": [
+      "R_arm",
+      "L_arm"
+     ],
+     "op": "approx",
+     "value": 90,
+     "tol": 15.0,
+     "tol_source": "default"
+    },
+    {
+     "signal": "joint",
+     "args": [
+      "R_knee"
+     ],
+     "op": "ge",
+     "value": 160.434,
+     "tol": null,
+     "calibrated_from": 165
+    },
+    {
+     "signal": "elev",
+     "args": [
+      "L_thigh"
+     ],
+     "op": "ge",
+     "value": -50.0,
+     "tol": null,
+     "tol_source": "researcher",
+     "calibrated_from": -30
+    },
+    {
+     "signal": "joint",
+     "args": [
+      "L_knee"
+     ],
+     "op": "ge",
+     "value": 150,
+     "tol": null,
+     "tol_source": "researcher"
+    }
+   ],
+   "visual": "",
+   "source": {
+    "document": "完整动作标准.pdf",
+    "pages": "8-12",
+    "text": "手臂与脚下动作，动作相同、方向相反",
+    "derived": "original"
+   },
+   "audit": "fixed",
+   "window_beats": [
+    -0.5,
+    0.5
+   ]
+  },
+  {
+   "rule_id": "R32m",
+   "src_item": 32,
+   "section": "2",
+   "side": "back",
+   "eight": 15,
+   "beat": 4,
+   "count": "15-4",
+   "part": "arm",
+   "temporal": "F",
+   "text": "手臂与脚下动作，动作相同、方向相反",
+   "predicates": [
+    {
+     "signal": "elev",
+     "args": [
+      "L_arm"
+     ],
+     "op": "approx",
+     "value": 90,
+     "tol": 15.0,
+     "tol_source": "default"
+    },
+    {
+     "signal": "joint",
+     "args": [
+      "L_elbow"
+     ],
+     "op": "ge",
+     "value": 165,
+     "tol": null
+    },
+    {
+     "signal": "elev",
+     "args": [
+      "R_arm"
+     ],
+     "op": "approx",
+     "value": 0,
+     "tol": 15.0,
+     "tol_source": "default"
+    },
+    {
+     "signal": "between",
+     "args": [
+      "L_arm",
+      "R_arm"
+     ],
+     "op": "approx",
+     "value": 90,
+     "tol": 15.0,
+     "tol_source": "default"
+    },
+    {
+     "signal": "joint",
+     "args": [
+      "L_knee"
+     ],
+     "op": "ge",
+     "value": 161.811,
+     "tol": null,
+     "calibrated_from": 165
+    },
+    {
+     "signal": "elev",
+     "args": [
+      "R_thigh"
+     ],
+     "op": "ge",
+     "value": -50.0,
+     "tol": null,
+     "tol_source": "researcher",
+     "calibrated_from": -30
+    },
+    {
+     "signal": "joint",
+     "args": [
+      "R_knee"
+     ],
+     "op": "ge",
+     "value": 150,
+     "tol": null,
+     "tol_source": "researcher"
+    }
+   ],
+   "visual": "",
+   "source": {
+    "document": "完整动作标准.pdf",
+    "pages": "8-12",
+    "text": "手臂与脚下动作，动作相同、方向相反",
+    "derived": "mirror of front side"
+   },
+   "audit": "fixed",
+   "window_beats": [
+    -0.5,
+    0.5
+   ]
+  },
+  {
+   "rule_id": "R33",
+   "src_item": 33,
+   "section": "2",
+   "side": "front",
+   "eight": 12,
+   "beat": 1,
+   "count": "12-1",
+   "part": "arm",
+   "temporal": "F",
+   "text": "右臂伸直与地面平行，左臂伸直上举与右臂成 90°夹角",
+   "predicates": [
+    {
+     "signal": "elev",
+     "args": [
+      "R_arm"
+     ],
+     "op": "approx",
+     "value": 0,
+     "tol": 15.0,
+     "tol_source": "default"
+    },
+    {
+     "signal": "joint",
+     "args": [
+      "R_elbow"
+     ],
+     "op": "ge",
+     "value": 165,
+     "tol": null
+    },
+    {
+     "signal": "elev",
+     "args": [
+      "L_arm"
+     ],
+     "op": "approx",
+     "value": 90,
+     "tol": 15.0,
+     "tol_source": "default"
+    },
+    {
+     "signal": "joint",
+     "args": [
+      "L_elbow"
+     ],
+     "op": "ge",
+     "value": 165,
+     "tol": null
+    },
+    {
+     "signal": "between",
+     "args": [
+      "L_arm",
+      "R_arm"
+     ],
+     "op": "approx",
+     "value": 90,
+     "tol": 15.0,
+     "tol_source": "default"
+    }
+   ],
+   "visual": "",
+   "source": {
+    "document": "完整动作标准.pdf",
+    "pages": "8-12",
+    "text": "右臂伸直与地面平行，左臂伸直上举与右臂成 90°夹角",
+    "derived": "original"
+   },
+   "audit": "unchanged",
+   "window_beats": [
+    -0.5,
+    0.5
+   ]
+  },
+  {
+   "rule_id": "R33m",
+   "src_item": 33,
+   "section": "2",
+   "side": "back",
+   "eight": 16,
+   "beat": 1,
+   "count": "16-1",
+   "part": "arm",
+   "temporal": "F",
+   "text": "左臂伸直与地面平行，右臂伸直上举与左臂成 90°夹角",
+   "predicates": [
+    {
+     "signal": "elev",
+     "args": [
+      "L_arm"
+     ],
+     "op": "approx",
+     "value": 0,
+     "tol": 15.0,
+     "tol_source": "default"
+    },
+    {
+     "signal": "joint",
+     "args": [
+      "L_elbow"
+     ],
+     "op": "ge",
+     "value": 165,
+     "tol": null
+    },
+    {
+     "signal": "elev",
+     "args": [
+      "R_arm"
+     ],
+     "op": "approx",
+     "value": 90,
+     "tol": 15.0,
+     "tol_source": "default"
+    },
+    {
+     "signal": "joint",
+     "args": [
+      "R_elbow"
+     ],
+     "op": "ge",
+     "value": 152.973,
+     "tol": null,
+     "calibrated_from": 165
+    },
+    {
+     "signal": "between",
+     "args": [
+      "R_arm",
+      "L_arm"
+     ],
+     "op": "approx",
+     "value": 90,
+     "tol": 15.0,
+     "tol_source": "default"
+    }
+   ],
+   "visual": "",
+   "source": {
+    "document": "完整动作标准.pdf",
+    "pages": "8-12",
+    "text": "右臂伸直与地面平行，左臂伸直上举与右臂成 90°夹角",
+    "derived": "mirror of front side"
+   },
+   "audit": "unchanged",
+   "window_beats": [
+    -0.5,
+    0.5
+   ]
+  },
+  {
+   "rule_id": "R34",
+   "src_item": 34,
+   "section": "2",
+   "side": "front",
+   "eight": 12,
+   "beat": 1,
+   "count": "12-1",
+   "part": "leg",
+   "temporal": "F",
+   "text": "右腿向左前方迈步，左腿微弯屈",
+   "predicates": [
+    {
+     "signal": "joint",
+     "args": [
+      "L_knee"
+     ],
+     "op": "ge",
+     "value": 140,
+     "tol": null
+    },
+    {
+     "signal": "joint",
+     "args": [
+      "L_knee"
+     ],
+     "op": "le",
+     "value": 170,
+     "tol": null
+    }
+   ],
+   "visual": "右腿向左前方迈步",
+   "source": {
+    "document": "完整动作标准.pdf",
+    "pages": "8-12",
+    "text": "右腿向左前方迈步，左腿微弯屈",
+    "derived": "original"
+   },
+   "audit": "unchanged",
+   "window_beats": [
+    -0.5,
+    0.5
+   ]
+  },
+  {
+   "rule_id": "R34m",
+   "src_item": 34,
+   "section": "2",
+   "side": "back",
+   "eight": 16,
+   "beat": 1,
+   "count": "16-1",
+   "part": "leg",
+   "temporal": "F",
+   "text": "左腿向右前方迈步，右腿微弯屈",
+   "predicates": [
+    {
+     "signal": "joint",
+     "args": [
+      "R_knee"
+     ],
+     "op": "ge",
+     "value": 140,
+     "tol": null
+    },
+    {
+     "signal": "joint",
+     "args": [
+      "R_knee"
+     ],
+     "op": "le",
+     "value": 170,
+     "tol": null
+    }
+   ],
+   "visual": "左腿向右前方迈步",
+   "source": {
+    "document": "完整动作标准.pdf",
+    "pages": "8-12",
+    "text": "右腿向左前方迈步，左腿微弯屈",
+    "derived": "mirror of front side"
+   },
+   "audit": "unchanged",
+   "window_beats": [
+    -0.5,
+    0.5
+   ]
+  },
+  {
+   "rule_id": "R35",
+   "src_item": 35,
+   "section": "2",
+   "side": "front",
+   "eight": 12,
+   "beat": 5,
+   "count": "12-5",
+   "part": "arm",
+   "temporal": "F",
+   "text": "左臂弯屈在前、轻触腹部，右臂弯屈在后、轻触头后方",
+   "predicates": [
+    {
+     "signal": "joint",
+     "args": [
+      "L_elbow"
+     ],
+     "op": "le",
+     "value": 140,
+     "tol": null
+    },
+    {
+     "signal": "dist",
+     "args": [
+      "L_wrist",
+      "belly"
+     ],
+     "op": "le",
+     "value": 0.35,
+     "tol": null
+    },
+    {
+     "signal": "joint",
+     "args": [
+      "R_elbow"
+     ],
+     "op": "le",
+     "value": 140,
+     "tol": null
+    },
+    {
+     "signal": "dist",
+     "args": [
+      "R_wrist",
+      "head_back"
+     ],
+     "op": "le",
+     "value": 0.393,
+     "tol": null,
+     "calibrated_from": 0.35
+    }
+   ],
+   "visual": "左手轻触腹部、右手轻触头后方",
+   "source": {
+    "document": "完整动作标准.pdf",
+    "pages": "8-12",
+    "text": "左臂弯屈在前、轻触腹部，右臂弯屈在后、轻触头后方",
+    "derived": "original"
+   },
+   "audit": "ok_note",
+   "window_beats": [
+    -0.5,
+    0.5
+   ]
+  },
+  {
+   "rule_id": "R35m",
+   "src_item": 35,
+   "section": "2",
+   "side": "back",
+   "eight": 16,
+   "beat": 5,
+   "count": "16-5",
+   "part": "arm",
+   "temporal": "F",
+   "text": "右臂弯屈在前、轻触腹部，左臂弯屈在后、轻触头后方",
+   "predicates": [
+    {
+     "signal": "joint",
+     "args": [
+      "R_elbow"
+     ],
+     "op": "le",
+     "value": 140,
+     "tol": null
+    },
+    {
+     "signal": "dist",
+     "args": [
+      "R_wrist",
+      "belly"
+     ],
+     "op": "le",
+     "value": 0.35,
+     "tol": null
+    },
+    {
+     "signal": "joint",
+     "args": [
+      "L_elbow"
+     ],
+     "op": "le",
+     "value": 140,
+     "tol": null
+    },
+    {
+     "signal": "dist",
+     "args": [
+      "L_wrist",
+      "head_back"
+     ],
+     "op": "le",
+     "value": 0.65,
+     "tol": null,
+     "calibrated_from": 0.35
+    }
+   ],
+   "visual": "右手轻触腹部、左手轻触头后方",
+   "source": {
+    "document": "完整动作标准.pdf",
+    "pages": "8-12",
+    "text": "左臂弯屈在前、轻触腹部，右臂弯屈在后、轻触头后方",
+    "derived": "mirror of front side"
+   },
+   "audit": "ok_note",
+   "window_beats": [
+    -0.5,
+    0.5
+   ]
+  },
+  {
+   "rule_id": "R36",
+   "src_item": 36,
+   "section": "2",
+   "side": "front",
+   "eight": 12,
+   "beat": 5,
+   "count": "12-5",
+   "part": "leg",
+   "temporal": "F",
+   "text": "左腿向右前方迈步，右腿微弯屈",
+   "predicates": [
+    {
+     "signal": "joint",
+     "args": [
+      "R_knee"
+     ],
+     "op": "ge",
+     "value": 140,
+     "tol": null
+    },
+    {
+     "signal": "joint",
+     "args": [
+      "R_knee"
+     ],
+     "op": "le",
+     "value": 170,
+     "tol": null
+    }
+   ],
+   "visual": "左腿向右前方迈步",
+   "source": {
+    "document": "完整动作标准.pdf",
+    "pages": "8-12",
+    "text": "左腿向右前方迈步，右腿微弯屈",
+    "derived": "original"
+   },
+   "audit": "unchanged",
+   "window_beats": [
+    -0.5,
+    0.5
+   ]
+  },
+  {
+   "rule_id": "R36m",
+   "src_item": 36,
+   "section": "2",
+   "side": "back",
+   "eight": 16,
+   "beat": 5,
+   "count": "16-5",
+   "part": "leg",
+   "temporal": "F",
+   "text": "右腿向左前方迈步，左腿微弯屈",
+   "predicates": [
+    {
+     "signal": "joint",
+     "args": [
+      "L_knee"
+     ],
+     "op": "ge",
+     "value": 140,
+     "tol": null
+    },
+    {
+     "signal": "joint",
+     "args": [
+      "L_knee"
+     ],
+     "op": "le",
+     "value": 170,
+     "tol": null
+    }
+   ],
+   "visual": "右腿向左前方迈步",
+   "source": {
+    "document": "完整动作标准.pdf",
+    "pages": "8-12",
+    "text": "左腿向右前方迈步，右腿微弯屈",
+    "derived": "mirror of front side"
+   },
+   "audit": "unchanged",
+   "window_beats": [
+    -0.5,
+    0.5
+   ]
+  },
+  {
+   "rule_id": "R37",
+   "src_item": 37,
+   "section": "2",
+   "side": "front",
+   "eight": 12,
+   "beat": 7,
+   "count": "12-7",
+   "part": "arm",
+   "temporal": "F",
+   "text": "两臂伸直斜上举，与地面夹角 45°",
+   "predicates": [
+    {
+     "signal": "elev",
+     "args": [
+      "L_arm"
+     ],
+     "op": "approx",
+     "value": 45,
+     "tol": 15.0,
+     "tol_source": "default"
+    },
+    {
+     "signal": "elev",
+     "args": [
+      "R_arm"
+     ],
+     "op": "approx",
+     "value": 45,
+     "tol": 15.0,
+     "tol_source": "default"
+    },
+    {
+     "signal": "joint",
+     "args": [
+      "L_elbow"
+     ],
+     "op": "ge",
+     "value": 165,
+     "tol": null
+    },
+    {
+     "signal": "joint",
+     "args": [
+      "R_elbow"
+     ],
+     "op": "ge",
+     "value": 160.688,
+     "tol": null,
+     "calibrated_from": 165
+    }
+   ],
+   "visual": "",
+   "source": {
+    "document": "完整动作标准.pdf",
+    "pages": "8-12",
+    "text": "两臂伸直斜上举，与地面夹角 45°",
+    "derived": "original"
+   },
+   "audit": "unchanged",
+   "window_beats": [
+    -0.5,
+    0.5
+   ]
+  },
+  {
+   "rule_id": "R37m",
+   "src_item": 37,
+   "section": "2",
+   "side": "back",
+   "eight": 16,
+   "beat": 7,
+   "count": "16-7",
+   "part": "arm",
+   "temporal": "F",
+   "text": "两臂伸直斜上举，与地面夹角 45°",
+   "predicates": [
+    {
+     "signal": "elev",
+     "args": [
+      "R_arm"
+     ],
+     "op": "approx",
+     "value": 45,
+     "tol": 15.0,
+     "tol_source": "default"
+    },
+    {
+     "signal": "elev",
+     "args": [
+      "L_arm"
+     ],
+     "op": "approx",
+     "value": 45,
+     "tol": 15.0,
+     "tol_source": "default"
+    },
+    {
+     "signal": "joint",
+     "args": [
+      "R_elbow"
+     ],
+     "op": "ge",
+     "value": 154.995,
+     "tol": null,
+     "calibrated_from": 165
+    },
+    {
+     "signal": "joint",
+     "args": [
+      "L_elbow"
+     ],
+     "op": "ge",
+     "value": 165,
+     "tol": null
+    }
+   ],
+   "visual": "",
+   "source": {
+    "document": "完整动作标准.pdf",
+    "pages": "8-12",
+    "text": "两臂伸直斜上举，与地面夹角 45°",
+    "derived": "mirror of front side"
+   },
+   "audit": "unchanged",
+   "window_beats": [
+    -0.5,
+    0.5
+   ]
+  },
+  {
+   "rule_id": "R38",
+   "src_item": 38,
+   "section": "3",
+   "side": "front",
+   "eight": 17,
+   "beat": 5,
+   "count": "17-5",
+   "part": "arm",
+   "temporal": "F",
+   "text": "两臂侧平举，与地面平行。",
+   "predicates": [
+    {
+     "signal": "elev",
+     "args": [
+      "L_arm"
+     ],
+     "op": "approx",
+     "value": 0,
+     "tol": 15.0,
+     "tol_source": "default"
+    },
+    {
+     "signal": "elev",
+     "args": [
+      "R_arm"
+     ],
+     "op": "approx",
+     "value": 0,
+     "tol": 15.0,
+     "tol_source": "default"
+    }
+   ],
+   "visual": "",
+   "source": {
+    "document": "完整动作标准.pdf",
+    "pages": "13-14",
+    "text": "两臂侧平举，与地面平行。",
+    "derived": "original"
+   },
+   "audit": "unchanged",
+   "window_beats": [
+    -0.5,
+    0.5
+   ]
+  },
+  {
+   "rule_id": "R39",
+   "src_item": 39,
+   "section": "3",
+   "side": "front",
+   "eight": 17,
+   "beat": 6,
+   "count": "17-6",
+   "part": "arm",
+   "temporal": "F",
+   "text": "左臂上举与地面垂直，右臂弯曲、右手叉腰。",
+   "predicates": [
+    {
+     "signal": "elev",
+     "args": [
+      "L_arm"
+     ],
+     "op": "approx",
+     "value": 90,
+     "tol": 15.0,
+     "tol_source": "default"
+    },
+    {
+     "signal": "joint",
+     "args": [
+      "R_elbow"
+     ],
+     "op": "le",
+     "value": 160,
+     "tol": null
+    },
+    {
+     "signal": "dist",
+     "args": [
+      "R_wrist",
+      "waist_R"
+     ],
+     "op": "le",
+     "value": 0.35,
+     "tol": null
+    }
+   ],
+   "visual": "",
+   "source": {
+    "document": "完整动作标准.pdf",
+    "pages": "13-14",
+    "text": "左臂上举与地面垂直，右臂弯曲、右手叉腰。",
+    "derived": "original"
+   },
+   "audit": "unchanged",
+   "window_beats": [
+    -0.5,
+    0.5
+   ]
+  },
+  {
+   "rule_id": "R40",
+   "src_item": 40,
+   "section": "3",
+   "side": "front",
+   "eight": 17,
+   "beat": 6,
+   "count": "17-6",
+   "part": "leg",
+   "temporal": "F",
+   "text": "两腿并拢。",
+   "predicates": [
+    {
+     "signal": "feet_sep",
+     "args": [],
+     "op": "le",
+     "value": 0.677,
+     "tol": null,
+     "calibrated_from": 0.6
+    }
+   ],
+   "visual": "",
+   "source": {
+    "document": "完整动作标准.pdf",
+    "pages": "13-14",
+    "text": "两腿并拢。",
+    "derived": "original"
+   },
+   "audit": "unchanged",
+   "window_beats": [
+    -0.5,
+    0.5
+   ]
+  },
+  {
+   "rule_id": "R41",
+   "src_item": 41,
+   "section": "3",
+   "side": "front",
+   "eight": 17,
+   "beat": 7,
+   "count": "17-7",
+   "part": "arm",
+   "temporal": "F",
+   "text": "要求与第 5 拍动作相同。",
+   "predicates": [
+    {
+     "signal": "elev",
+     "args": [
+      "L_arm"
+     ],
+     "op": "approx",
+     "value": 0,
+     "tol": 15.0,
+     "tol_source": "default"
+    },
+    {
+     "signal": "elev",
+     "args": [
+      "R_arm"
+     ],
+     "op": "approx",
+     "value": 0,
+     "tol": 15.0,
+     "tol_source": "default"
+    }
+   ],
+   "visual": "",
+   "source": {
+    "document": "完整动作标准.pdf",
+    "pages": "13-14",
+    "text": "要求与第 5 拍动作相同。",
+    "derived": "original"
+   },
+   "audit": "unchanged",
+   "window_beats": [
+    -0.5,
+    0.5
+   ]
+  },
+  {
+   "rule_id": "R42",
+   "src_item": 42,
+   "section": "3",
+   "side": "front",
+   "eight": 18,
+   "beat": 5,
+   "count": "18-5",
+   "part": "arm",
+   "temporal": "F",
+   "text": "左臂伸直斜上举，且与水平面成 45°夹角；右臂弯屈、右手叉腰。",
+   "predicates": [
+    {
+     "signal": "elev",
+     "args": [
+      "L_arm"
+     ],
+     "op": "approx",
+     "value": 45,
+     "tol": 15.0,
+     "tol_source": "default"
+    },
+    {
+     "signal": "joint",
+     "args": [
+      "L_elbow"
+     ],
+     "op": "ge",
+     "value": 160,
+     "tol": null
+    },
+    {
+     "signal": "joint",
+     "args": [
+      "R_elbow"
+     ],
+     "op": "le",
+     "value": 160,
+     "tol": null
+    },
+    {
+     "signal": "dist",
+     "args": [
+      "R_wrist",
+      "waist_R"
+     ],
+     "op": "le",
+     "value": 0.35,
+     "tol": null
+    }
+   ],
+   "visual": "",
+   "source": {
+    "document": "完整动作标准.pdf",
+    "pages": "13-14",
+    "text": "左臂伸直斜上举，且与水平面成 45°夹角；右臂弯屈、右手叉腰。",
+    "derived": "original"
+   },
+   "audit": "unchanged",
+   "window_beats": [
+    -0.5,
+    0.5
+   ]
+  },
+  {
+   "rule_id": "R43",
+   "src_item": 43,
+   "section": "3",
+   "side": "front",
+   "eight": 18,
+   "beat": 7,
+   "count": "18-7",
+   "part": "arm",
+   "temporal": "F",
+   "text": "右臂伸直斜上举，且与水平面成 45°夹角；左臂弯屈、左手叉腰。",
+   "predicates": [
+    {
+     "signal": "elev",
+     "args": [
+      "R_arm"
+     ],
+     "op": "approx",
+     "value": 45,
+     "tol": 15.0,
+     "tol_source": "default"
+    },
+    {
+     "signal": "joint",
+     "args": [
+      "R_elbow"
+     ],
+     "op": "ge",
+     "value": 150.702,
+     "tol": null,
+     "calibrated_from": 160
+    },
+    {
+     "signal": "joint",
+     "args": [
+      "L_elbow"
+     ],
+     "op": "le",
+     "value": 160,
+     "tol": null
+    },
+    {
+     "signal": "dist",
+     "args": [
+      "L_wrist",
+      "waist_L"
+     ],
+     "op": "le",
+     "value": 0.35,
+     "tol": null
+    }
+   ],
+   "visual": "",
+   "source": {
+    "document": "完整动作标准.pdf",
+    "pages": "13-14",
+    "text": "右臂伸直斜上举，且与水平面成 45°夹角；左臂弯屈、左手叉腰。",
+    "derived": "original"
+   },
+   "audit": "unchanged",
+   "window_beats": [
+    -0.5,
+    0.5
+   ]
+  },
+  {
+   "rule_id": "R44",
+   "src_item": 44,
+   "section": "4",
+   "side": "front",
+   "eight": 21,
+   "beat": 1,
+   "count": "21-1",
+   "part": "arm",
+   "temporal": "F",
+   "text": "右臂伸直上举且与地面垂直，左臂贴紧身体。",
+   "predicates": [
+    {
+     "signal": "elev",
+     "args": [
+      "R_arm"
+     ],
+     "op": "approx",
+     "value": 90,
+     "tol": 15.0,
+     "tol_source": "default"
+    },
+    {
+     "signal": "joint",
+     "args": [
+      "R_elbow"
+     ],
+     "op": "ge",
+     "value": 165,
+     "tol": null
+    },
+    {
+     "signal": "dist",
+     "args": [
+      "L_wrist",
+      "L_hip"
+     ],
+     "op": "le",
+     "value": 0.35,
+     "tol": null
+    }
+   ],
+   "visual": "",
+   "source": {
+    "document": "完整动作标准.pdf",
+    "pages": "15-18",
+    "text": "右臂伸直上举且与地面垂直，左臂贴紧身体。",
+    "derived": "original"
+   },
+   "audit": "unchanged",
+   "window_beats": [
+    -0.5,
+    0.5
+   ]
+  },
+  {
+   "rule_id": "R44m",
+   "src_item": 44,
+   "section": "4",
+   "side": "back",
+   "eight": 25,
+   "beat": 1,
+   "count": "25-1",
+   "part": "arm",
+   "temporal": "F",
+   "text": "左臂伸直上举且与地面垂直，右臂贴紧身体。",
+   "predicates": [
+    {
+     "signal": "elev",
+     "args": [
+      "L_arm"
+     ],
+     "op": "approx",
+     "value": 90,
+     "tol": 15.0,
+     "tol_source": "default"
+    },
+    {
+     "signal": "joint",
+     "args": [
+      "L_elbow"
+     ],
+     "op": "ge",
+     "value": 165,
+     "tol": null
+    },
+    {
+     "signal": "dist",
+     "args": [
+      "R_wrist",
+      "R_hip"
+     ],
+     "op": "le",
+     "value": 0.35,
+     "tol": null
+    }
+   ],
+   "visual": "",
+   "source": {
+    "document": "完整动作标准.pdf",
+    "pages": "15-18",
+    "text": "右臂伸直上举且与地面垂直，左臂贴紧身体。",
+    "derived": "mirror of front side"
+   },
+   "audit": "unchanged",
+   "window_beats": [
+    -0.5,
+    0.5
+   ]
+  },
+  {
+   "rule_id": "R45",
+   "src_item": 45,
+   "section": "4",
+   "side": "front",
+   "eight": 21,
+   "beat": 3,
+   "count": "21-3",
+   "part": "arm",
+   "temporal": "F",
+   "text": "左臂弯屈且肘关节与地面平行，右臂下垂。",
+   "predicates": [
+    {
+     "signal": "elev",
+     "args": [
+      "L_upperarm"
+     ],
+     "op": "approx",
+     "value": 0,
+     "tol": 15.0,
+     "tol_source": "default"
+    },
+    {
+     "signal": "joint",
+     "args": [
+      "L_elbow"
+     ],
+     "op": "le",
+     "value": 140,
+     "tol": null
+    },
+    {
+     "signal": "elev",
+     "args": [
+      "R_arm"
+     ],
+     "op": "approx",
+     "value": -90,
+     "tol": 15.0,
+     "tol_source": "default"
+    }
+   ],
+   "visual": "",
+   "source": {
+    "document": "完整动作标准.pdf",
+    "pages": "15-18",
+    "text": "左臂弯屈且肘关节与地面平行，右臂下垂。",
+    "derived": "original"
+   },
+   "audit": "unchanged",
+   "window_beats": [
+    -0.5,
+    0.5
+   ]
+  },
+  {
+   "rule_id": "R45m",
+   "src_item": 45,
+   "section": "4",
+   "side": "back",
+   "eight": 25,
+   "beat": 3,
+   "count": "25-3",
+   "part": "arm",
+   "temporal": "F",
+   "text": "右臂弯屈且肘关节与地面平行，左臂下垂。",
+   "predicates": [
+    {
+     "signal": "elev",
+     "args": [
+      "R_upperarm"
+     ],
+     "op": "approx",
+     "value": 0,
+     "tol": 15.0,
+     "tol_source": "default"
+    },
+    {
+     "signal": "joint",
+     "args": [
+      "R_elbow"
+     ],
+     "op": "le",
+     "value": 140,
+     "tol": null
+    },
+    {
+     "signal": "elev",
+     "args": [
+      "L_arm"
+     ],
+     "op": "approx",
+     "value": -90,
+     "tol": 15.0,
+     "tol_source": "default"
+    }
+   ],
+   "visual": "",
+   "source": {
+    "document": "完整动作标准.pdf",
+    "pages": "15-18",
+    "text": "左臂弯屈且肘关节与地面平行，右臂下垂。",
+    "derived": "mirror of front side"
+   },
+   "audit": "unchanged",
+   "window_beats": [
+    -0.5,
+    0.5
+   ]
+  },
+  {
+   "rule_id": "R46",
+   "src_item": 46,
+   "section": "4",
+   "side": "front",
+   "eight": 21,
+   "beat": 6,
+   "count": "21-6",
+   "part": "arm",
+   "temporal": "F",
+   "text": "两臂斜上举且与水平面成 45°夹角。",
+   "predicates": [
+    {
+     "signal": "elev",
+     "args": [
+      "L_arm"
+     ],
+     "op": "approx",
+     "value": 45,
+     "tol": 15.0,
+     "tol_source": "default"
+    },
+    {
+     "signal": "elev",
+     "args": [
+      "R_arm"
+     ],
+     "op": "approx",
+     "value": 45,
+     "tol": 15.0,
+     "tol_source": "default"
+    }
+   ],
+   "visual": "",
+   "source": {
+    "document": "完整动作标准.pdf",
+    "pages": "15-18",
+    "text": "两臂斜上举且与水平面成 45°夹角。",
+    "derived": "original"
+   },
+   "audit": "unchanged",
+   "window_beats": [
+    -0.5,
+    0.5
+   ]
+  },
+  {
+   "rule_id": "R46m",
+   "src_item": 46,
+   "section": "4",
+   "side": "back",
+   "eight": 25,
+   "beat": 6,
+   "count": "25-6",
+   "part": "arm",
+   "temporal": "F",
+   "text": "两臂斜上举且与水平面成 45°夹角。",
+   "predicates": [
+    {
+     "signal": "elev",
+     "args": [
+      "R_arm"
+     ],
+     "op": "approx",
+     "value": 45,
+     "tol": 15.0,
+     "tol_source": "default"
+    },
+    {
+     "signal": "elev",
+     "args": [
+      "L_arm"
+     ],
+     "op": "approx",
+     "value": 45,
+     "tol": 15.0,
+     "tol_source": "default"
+    }
+   ],
+   "visual": "",
+   "source": {
+    "document": "完整动作标准.pdf",
+    "pages": "15-18",
+    "text": "两臂斜上举且与水平面成 45°夹角。",
+    "derived": "mirror of front side"
+   },
+   "audit": "unchanged",
+   "window_beats": [
+    -0.5,
+    0.5
+   ]
+  },
+  {
+   "rule_id": "R47",
+   "src_item": 47,
+   "section": "4",
+   "side": "front",
+   "eight": 21,
+   "beat": 6,
+   "count": "21-6",
+   "part": "leg",
+   "temporal": "F",
+   "text": "右腿直立触地，左腿小腿后屈。",
+   "predicates": [
+    {
+     "signal": "joint",
+     "args": [
+      "R_knee"
+     ],
+     "op": "ge",
+     "value": 165,
+     "tol": null
+    },
+    {
+     "signal": "joint",
+     "args": [
+      "L_knee"
+     ],
+     "op": "le",
+     "value": 140,
+     "tol": null
+    }
+   ],
+   "visual": "",
+   "source": {
+    "document": "完整动作标准.pdf",
+    "pages": "15-18",
+    "text": "右腿直立触地，左腿小腿后屈。",
+    "derived": "original"
+   },
+   "audit": "unchanged",
+   "window_beats": [
+    -0.5,
+    0.5
+   ]
+  },
+  {
+   "rule_id": "R47m",
+   "src_item": 47,
+   "section": "4",
+   "side": "back",
+   "eight": 25,
+   "beat": 6,
+   "count": "25-6",
+   "part": "leg",
+   "temporal": "F",
+   "text": "左腿直立触地，右腿小腿后屈。",
+   "predicates": [
+    {
+     "signal": "joint",
+     "args": [
+      "L_knee"
+     ],
+     "op": "ge",
+     "value": 161.434,
+     "tol": null,
+     "calibrated_from": 165
+    },
+    {
+     "signal": "joint",
+     "args": [
+      "R_knee"
+     ],
+     "op": "le",
+     "value": 140,
+     "tol": null
+    }
+   ],
+   "visual": "",
+   "source": {
+    "document": "完整动作标准.pdf",
+    "pages": "15-18",
+    "text": "右腿直立触地，左腿小腿后屈。",
+    "derived": "mirror of front side"
+   },
+   "audit": "unchanged",
+   "window_beats": [
+    -0.5,
+    0.5
+   ]
+  },
+  {
+   "rule_id": "R48",
+   "src_item": 48,
+   "section": "4",
+   "side": "front",
+   "eight": 23,
+   "beat": 3,
+   "count": "23-3",
+   "part": "arm",
+   "temporal": "F",
+   "text": "左臂侧上举、右臂侧下举，均与水平面成 45°夹角。",
+   "predicates": [
+    {
+     "signal": "elev",
+     "args": [
+      "L_arm"
+     ],
+     "op": "approx",
+     "value": 45,
+     "tol": 15.0,
+     "tol_source": "default"
+    },
+    {
+     "signal": "elev",
+     "args": [
+      "R_arm"
+     ],
+     "op": "approx",
+     "value": -45,
+     "tol": 15.0,
+     "tol_source": "default"
+    }
+   ],
+   "visual": "",
+   "source": {
+    "document": "完整动作标准.pdf",
+    "pages": "15-18",
+    "text": "左臂侧上举、右臂侧下举，均与水平面成 45°夹角。",
+    "derived": "original"
+   },
+   "audit": "unchanged",
+   "window_beats": [
+    -0.5,
+    0.5
+   ]
+  },
+  {
+   "rule_id": "R48",
+   "src_item": 48,
+   "section": "4",
+   "side": "front",
+   "eight": 23,
+   "beat": 4,
+   "count": "23-4",
+   "part": "arm",
+   "temporal": "F",
+   "text": "左臂侧上举、右臂侧下举，均与水平面成 45°夹角。",
+   "predicates": [
+    {
+     "signal": "elev",
+     "args": [
+      "L_arm"
+     ],
+     "op": "approx",
+     "value": 25.0,
+     "tol": 15.0,
+     "tol_source": "default",
+     "calibrated_from": 45
+    },
+    {
+     "signal": "elev",
+     "args": [
+      "R_arm"
+     ],
+     "op": "approx",
+     "value": -45,
+     "tol": 15.0,
+     "tol_source": "default"
+    }
+   ],
+   "visual": "",
+   "source": {
+    "document": "完整动作标准.pdf",
+    "pages": "15-18",
+    "text": "左臂侧上举、右臂侧下举，均与水平面成 45°夹角。",
+    "derived": "original"
+   },
+   "audit": "unchanged",
+   "window_beats": [
+    -0.5,
+    0.5
+   ]
+  },
+  {
+   "rule_id": "R48m",
+   "src_item": 48,
+   "section": "4",
+   "side": "back",
+   "eight": 27,
+   "beat": 3,
+   "count": "27-3",
+   "part": "arm",
+   "temporal": "F",
+   "text": "右臂侧上举、左臂侧下举，均与水平面成 45°夹角。",
+   "predicates": [
+    {
+     "signal": "elev",
+     "args": [
+      "R_arm"
+     ],
+     "op": "approx",
+     "value": 45,
+     "tol": 15.0,
+     "tol_source": "default"
+    },
+    {
+     "signal": "elev",
+     "args": [
+      "L_arm"
+     ],
+     "op": "approx",
+     "value": -45,
+     "tol": 15.0,
+     "tol_source": "default"
+    }
+   ],
+   "visual": "",
+   "source": {
+    "document": "完整动作标准.pdf",
+    "pages": "15-18",
+    "text": "左臂侧上举、右臂侧下举，均与水平面成 45°夹角。",
+    "derived": "mirror of front side"
+   },
+   "audit": "unchanged",
+   "window_beats": [
+    -0.5,
+    0.5
+   ]
+  },
+  {
+   "rule_id": "R48m",
+   "src_item": 48,
+   "section": "4",
+   "side": "back",
+   "eight": 27,
+   "beat": 4,
+   "count": "27-4",
+   "part": "arm",
+   "temporal": "F",
+   "text": "右臂侧上举、左臂侧下举，均与水平面成 45°夹角。",
+   "predicates": [
+    {
+     "signal": "elev",
+     "args": [
+      "R_arm"
+     ],
+     "op": "approx",
+     "value": 25.0,
+     "tol": 15.0,
+     "tol_source": "default",
+     "calibrated_from": 45
+    },
+    {
+     "signal": "elev",
+     "args": [
+      "L_arm"
+     ],
+     "op": "approx",
+     "value": -45,
+     "tol": 15.0,
+     "tol_source": "default"
+    }
+   ],
+   "visual": "",
+   "source": {
+    "document": "完整动作标准.pdf",
+    "pages": "15-18",
+    "text": "左臂侧上举、右臂侧下举，均与水平面成 45°夹角。",
+    "derived": "mirror of front side"
+   },
+   "audit": "unchanged",
+   "window_beats": [
+    -0.5,
+    0.5
+   ]
+  },
+  {
+   "rule_id": "R49",
+   "src_item": 49,
+   "section": "4",
+   "side": "front",
+   "eight": 23,
+   "beat": 7,
+   "count": "23-7",
+   "part": "arm",
+   "temporal": "F",
+   "text": "两臂侧上举，与水平面成 45°夹角。",
+   "predicates": [
+    {
+     "signal": "elev",
+     "args": [
+      "L_arm"
+     ],
+     "op": "approx",
+     "value": 45,
+     "tol": 15.0,
+     "tol_source": "default"
+    },
+    {
+     "signal": "elev",
+     "args": [
+      "R_arm"
+     ],
+     "op": "approx",
+     "value": 45,
+     "tol": 15.0,
+     "tol_source": "default"
+    }
+   ],
+   "visual": "",
+   "source": {
+    "document": "完整动作标准.pdf",
+    "pages": "15-18",
+    "text": "两臂侧上举，与水平面成 45°夹角。",
+    "derived": "original"
+   },
+   "audit": "unchanged",
+   "window_beats": [
+    -0.5,
+    0.5
+   ]
+  },
+  {
+   "rule_id": "R49",
+   "src_item": 49,
+   "section": "4",
+   "side": "front",
+   "eight": 23,
+   "beat": 8,
+   "count": "23-8",
+   "part": "arm",
+   "temporal": "F",
+   "text": "两臂侧上举，与水平面成 45°夹角。",
+   "predicates": [
+    {
+     "signal": "elev",
+     "args": [
+      "L_arm"
+     ],
+     "op": "approx",
+     "value": 45,
+     "tol": 15.0,
+     "tol_source": "default"
+    },
+    {
+     "signal": "elev",
+     "args": [
+      "R_arm"
+     ],
+     "op": "approx",
+     "value": 45,
+     "tol": 15.0,
+     "tol_source": "default"
+    }
+   ],
+   "visual": "",
+   "source": {
+    "document": "完整动作标准.pdf",
+    "pages": "15-18",
+    "text": "两臂侧上举，与水平面成 45°夹角。",
+    "derived": "original"
+   },
+   "audit": "unchanged",
+   "window_beats": [
+    -0.5,
+    0.5
+   ]
+  },
+  {
+   "rule_id": "R49m",
+   "src_item": 49,
+   "section": "4",
+   "side": "back",
+   "eight": 27,
+   "beat": 7,
+   "count": "27-7",
+   "part": "arm",
+   "temporal": "F",
+   "text": "两臂侧上举，与水平面成 45°夹角。",
+   "predicates": [
+    {
+     "signal": "elev",
+     "args": [
+      "R_arm"
+     ],
+     "op": "approx",
+     "value": 45,
+     "tol": 15.0,
+     "tol_source": "default"
+    },
+    {
+     "signal": "elev",
+     "args": [
+      "L_arm"
+     ],
+     "op": "approx",
+     "value": 45,
+     "tol": 15.0,
+     "tol_source": "default"
+    }
+   ],
+   "visual": "",
+   "source": {
+    "document": "完整动作标准.pdf",
+    "pages": "15-18",
+    "text": "两臂侧上举，与水平面成 45°夹角。",
+    "derived": "mirror of front side"
+   },
+   "audit": "unchanged",
+   "window_beats": [
+    -0.5,
+    0.5
+   ]
+  },
+  {
+   "rule_id": "R49m",
+   "src_item": 49,
+   "section": "4",
+   "side": "back",
+   "eight": 27,
+   "beat": 8,
+   "count": "27-8",
+   "part": "arm",
+   "temporal": "F",
+   "text": "两臂侧上举，与水平面成 45°夹角。",
+   "predicates": [
+    {
+     "signal": "elev",
+     "args": [
+      "R_arm"
+     ],
+     "op": "approx",
+     "value": 45,
+     "tol": 15.0,
+     "tol_source": "default"
+    },
+    {
+     "signal": "elev",
+     "args": [
+      "L_arm"
+     ],
+     "op": "approx",
+     "value": 45,
+     "tol": 15.0,
+     "tol_source": "default"
+    }
+   ],
+   "visual": "",
+   "source": {
+    "document": "完整动作标准.pdf",
+    "pages": "15-18",
+    "text": "两臂侧上举，与水平面成 45°夹角。",
+    "derived": "mirror of front side"
+   },
+   "audit": "unchanged",
+   "window_beats": [
+    -0.5,
+    0.5
+   ]
+  },
+  {
+   "rule_id": "R50",
+   "src_item": 50,
+   "section": "4",
+   "side": "front",
+   "eight": 23,
+   "beat": 7,
+   "count": "23-7",
+   "part": "leg",
+   "temporal": "F",
+   "text": "右腿在前。",
+   "predicates": [],
+   "visual": "右腿在前",
+   "source": {
+    "document": "完整动作标准.pdf",
+    "pages": "15-18",
+    "text": "右腿在前。",
+    "derived": "original"
+   },
+   "audit": "unchanged",
+   "window_beats": [
+    -0.5,
+    0.5
+   ]
+  },
+  {
+   "rule_id": "R50",
+   "src_item": 50,
+   "section": "4",
+   "side": "front",
+   "eight": 23,
+   "beat": 8,
+   "count": "23-8",
+   "part": "leg",
+   "temporal": "F",
+   "text": "右腿在前。",
+   "predicates": [],
+   "visual": "右腿在前",
+   "source": {
+    "document": "完整动作标准.pdf",
+    "pages": "15-18",
+    "text": "右腿在前。",
+    "derived": "original"
+   },
+   "audit": "unchanged",
+   "window_beats": [
+    -0.5,
+    0.5
+   ]
+  },
+  {
+   "rule_id": "R50m",
+   "src_item": 50,
+   "section": "4",
+   "side": "back",
+   "eight": 27,
+   "beat": 7,
+   "count": "27-7",
+   "part": "leg",
+   "temporal": "F",
+   "text": "左腿在前。",
+   "predicates": [],
+   "visual": "左腿在前",
+   "source": {
+    "document": "完整动作标准.pdf",
+    "pages": "15-18",
+    "text": "右腿在前。",
+    "derived": "mirror of front side"
+   },
+   "audit": "unchanged",
+   "window_beats": [
+    -0.5,
+    0.5
+   ]
+  },
+  {
+   "rule_id": "R50m",
+   "src_item": 50,
+   "section": "4",
+   "side": "back",
+   "eight": 27,
+   "beat": 8,
+   "count": "27-8",
+   "part": "leg",
+   "temporal": "F",
+   "text": "左腿在前。",
+   "predicates": [],
+   "visual": "左腿在前",
+   "source": {
+    "document": "完整动作标准.pdf",
+    "pages": "15-18",
+    "text": "右腿在前。",
+    "derived": "mirror of front side"
+   },
+   "audit": "unchanged",
+   "window_beats": [
+    -0.5,
+    0.5
+   ]
+  },
+  {
+   "rule_id": "R51",
+   "src_item": 51,
+   "section": "4",
+   "side": "front",
+   "eight": 24,
+   "beat": 7,
+   "count": "24-7",
+   "part": "arm",
+   "temporal": "F",
+   "text": "右臂伸直上举，且与地面垂直。",
+   "predicates": [
+    {
+     "signal": "elev",
+     "args": [
+      "R_arm"
+     ],
+     "op": "approx",
+     "value": 70.25,
+     "tol": 15.0,
+     "tol_source": "default",
+     "calibrated_from": 90
+    },
+    {
+     "signal": "joint",
+     "args": [
+      "R_elbow"
+     ],
+     "op": "ge",
+     "value": 160.154,
+     "tol": null,
+     "calibrated_from": 165
+    }
+   ],
+   "visual": "",
+   "source": {
+    "document": "完整动作标准.pdf",
+    "pages": "15-18",
+    "text": "右臂伸直上举，且与地面垂直。",
+    "derived": "original"
+   },
+   "audit": "unchanged",
+   "window_beats": [
+    -0.5,
+    0.5
+   ]
+  },
+  {
+   "rule_id": "R51m",
+   "src_item": 51,
+   "section": "4",
+   "side": "back",
+   "eight": 28,
+   "beat": 7,
+   "count": "28-7",
+   "part": "arm",
+   "temporal": "F",
+   "text": "左臂伸直上举，且与地面垂直。",
+   "predicates": [
+    {
+     "signal": "elev",
+     "args": [
+      "L_arm"
+     ],
+     "op": "approx",
+     "value": 90,
+     "tol": 15.0,
+     "tol_source": "default"
+    },
+    {
+     "signal": "joint",
+     "args": [
+      "L_elbow"
+     ],
+     "op": "ge",
+     "value": 150.887,
+     "tol": null,
+     "calibrated_from": 165
+    }
+   ],
+   "visual": "",
+   "source": {
+    "document": "完整动作标准.pdf",
+    "pages": "15-18",
+    "text": "右臂伸直上举，且与地面垂直。",
+    "derived": "mirror of front side"
+   },
+   "audit": "unchanged",
+   "window_beats": [
+    -0.5,
+    0.5
+   ]
+  },
+  {
+   "rule_id": "R52",
+   "src_item": 52,
+   "section": "4",
+   "side": "front",
+   "eight": 24,
+   "beat": 8,
+   "count": "24-8",
+   "part": "arm",
+   "temporal": "F",
+   "text": "右臂向上弯屈且与地面垂直。",
+   "predicates": [
+    {
+     "signal": "elev",
+     "args": [
+      "R_forearm"
+     ],
+     "op": "approx",
+     "value": 70.0,
+     "tol": 15.0,
+     "tol_source": "default",
+     "calibrated_from": 90
+    },
+    {
+     "signal": "joint",
+     "args": [
+      "R_elbow"
+     ],
+     "op": "le",
+     "value": 140,
+     "tol": null
+    }
+   ],
+   "visual": "",
+   "source": {
+    "document": "完整动作标准.pdf",
+    "pages": "15-18",
+    "text": "右臂向上弯屈且与地面垂直。",
+    "derived": "original"
+   },
+   "audit": "fixed",
+   "window_beats": [
+    -0.5,
+    0.5
+   ]
+  },
+  {
+   "rule_id": "R52m",
+   "src_item": 52,
+   "section": "4",
+   "side": "back",
+   "eight": 28,
+   "beat": 8,
+   "count": "28-8",
+   "part": "arm",
+   "temporal": "F",
+   "text": "左臂向上弯屈且与地面垂直。",
+   "predicates": [
+    {
+     "signal": "elev",
+     "args": [
+      "L_forearm"
+     ],
+     "op": "approx",
+     "value": 90,
+     "tol": 15.0,
+     "tol_source": "default"
+    },
+    {
+     "signal": "joint",
+     "args": [
+      "L_elbow"
+     ],
+     "op": "le",
+     "value": 140,
+     "tol": null
+    }
+   ],
+   "visual": "",
+   "source": {
+    "document": "完整动作标准.pdf",
+    "pages": "15-18",
+    "text": "右臂向上弯屈且与地面垂直。",
+    "derived": "mirror of front side"
+   },
+   "audit": "fixed",
+   "window_beats": [
+    -0.5,
+    0.5
+   ]
+  },
+  {
+   "rule_id": "R53",
+   "src_item": 53,
+   "section": "4",
+   "side": "front",
+   "eight": 24,
+   "beat": 8,
+   "count": "24-8",
+   "part": "leg",
+   "temporal": "F",
+   "text": "左腿直立、右腿弯屈点地，两腿触碰。",
+   "predicates": [
+    {
+     "signal": "joint",
+     "args": [
+      "L_knee"
+     ],
+     "op": "ge",
+     "value": 165,
+     "tol": null
+    },
+    {
+     "signal": "joint",
+     "args": [
+      "R_knee"
+     ],
+     "op": "le",
+     "value": 140,
+     "tol": null
+    },
+    {
+     "signal": "feet_sep",
+     "args": [],
+     "op": "le",
+     "value": 0.6,
+     "tol": null
+    }
+   ],
+   "visual": "",
+   "source": {
+    "document": "完整动作标准.pdf",
+    "pages": "15-18",
+    "text": "左腿直立、右腿弯屈点地，两腿触碰。",
+    "derived": "original"
+   },
+   "audit": "fixed",
+   "window_beats": [
+    -0.5,
+    0.5
+   ]
+  },
+  {
+   "rule_id": "R53m",
+   "src_item": 53,
+   "section": "4",
+   "side": "back",
+   "eight": 28,
+   "beat": 8,
+   "count": "28-8",
+   "part": "leg",
+   "temporal": "F",
+   "text": "右腿直立、左腿弯屈点地，两腿触碰。",
+   "predicates": [
+    {
+     "signal": "joint",
+     "args": [
+      "R_knee"
+     ],
+     "op": "ge",
+     "value": 165,
+     "tol": null
+    },
+    {
+     "signal": "joint",
+     "args": [
+      "L_knee"
+     ],
+     "op": "le",
+     "value": 140,
+     "tol": null
+    },
+    {
+     "signal": "feet_sep",
+     "args": [],
+     "op": "le",
+     "value": 0.715,
+     "tol": null,
+     "calibrated_from": 0.6
+    }
+   ],
+   "visual": "",
+   "source": {
+    "document": "完整动作标准.pdf",
+    "pages": "15-18",
+    "text": "左腿直立、右腿弯屈点地，两腿触碰。",
+    "derived": "mirror of front side"
+   },
+   "audit": "fixed",
+   "window_beats": [
+    -0.5,
+    0.5
+   ]
+  }
+ ]
+}
