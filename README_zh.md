@@ -1,5 +1,7 @@
 # RuleTrace
 
+<p align="center"><a href="https://petermaosx.github.io/RuleTrace-Traceable-Action-Quality-Assessment-Grounded-in-Written-Rules/"><b>🌐 项目主页</b></a> &nbsp;·&nbsp; <a href="README.md">English</a> &nbsp;·&nbsp; 论文：审稿中</p>
+
 **基于书面规则、可追溯的动作质量评估**：面向健美操以及同类"有书面标准、配乐固定、所有学员练同一套编排"的运动
 （广播体操、啦啦操、团体操课等）。
 

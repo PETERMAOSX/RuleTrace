@@ -1,5 +1,7 @@
 # RuleTrace
 
+<p align="center"><a href="https://petermaosx.github.io/RuleTrace-Traceable-Action-Quality-Assessment-Grounded-in-Written-Rules/"><b>🌐 Project page</b></a> &nbsp;·&nbsp; <a href="README_zh.md">中文说明</a> &nbsp;·&nbsp; Paper: under review</p>
+
 **Traceable action quality assessment grounded in written rules** — for aerobics and other choreographed routines that
 come with a written standard, a fixed piece of music and one choreography for every learner (radio calisthenics,
 cheerleading, group fitness, …).

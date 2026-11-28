@@ -1,0 +1,624 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>RuleTrace</title>
+<meta name="description" content="RuleTrace: traceable action quality assessment grounded in written rules. Every verdict points to a sentence of the rule document and an instant of the video.">
+<meta property="og:title" content="RuleTrace: Traceable Action Quality Assessment Grounded in Written Rules">
+<meta property="og:description" content="Every verdict, traced to the rule.">
+<meta property="og:image" content="assets/overview.jpg">
+<style>:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: Apple-style product page — one dark hero band, then alternating quiet bands; one big moment per band. */
+:root{
+  --bg:#fbfbfd; --band:#f2f2f6; --surface:#ffffff; --ink:#1d1d1f; --mut:#6e6e73; --line:#d9d9e0;
+  --accent:#2a62d6; --accent-soft:rgba(42,98,214,.12);
+  --ok:#1f9d6b; --bad:#d93b30; --unk:#c58a14; --ok-soft:rgba(31,157,107,.14); --bad-soft:rgba(217,59,48,.12); --unk-soft:rgba(197,138,20,.14);
+  --hero:#000000; --hero-ink:#f5f5f7; --hero-mut:#a1a1a6; --glass:rgba(251,251,253,.72);
+  --paper:#ffffff;
+  --f-display:"Inter Tight","Helvetica Neue",Arial,sans-serif;
+  --f-body:"Inter",-apple-system,"Segoe UI","Helvetica Neue",Arial,sans-serif;
+  --f-mono:"JetBrains Mono",ui-monospace,"SFMono-Regular",Menlo,monospace;
+  --r-l:28px; --r-m:18px; --r-s:12px;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#000000; --band:#0d0d0f; --surface:#161618; --ink:#f5f5f7; --mut:#9a9aa1; --line:#2c2c31;
+  --accent:#5a8cff; --accent-soft:rgba(90,140,255,.16);
+  --ok:#3fca8c; --bad:#ff6a5c; --unk:#e9ad3c; --ok-soft:rgba(63,202,140,.16); --bad-soft:rgba(255,106,92,.14); --unk-soft:rgba(233,173,60,.16);
+  --hero:#000000; --hero-ink:#f5f5f7; --hero-mut:#a1a1a6; --glass:rgba(22,22,24,.72); --paper:#f4f4f6; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#000000; --band:#0d0d0f; --surface:#161618; --ink:#f5f5f7; --mut:#9a9aa1; --line:#2c2c31;
+  --accent:#5a8cff; --accent-soft:rgba(90,140,255,.16);
+  --ok:#3fca8c; --bad:#ff6a5c; --unk:#e9ad3c; --ok-soft:rgba(63,202,140,.16); --bad-soft:rgba(255,106,92,.14); --unk-soft:rgba(233,173,60,.16);
+  --hero:#000000; --hero-ink:#f5f5f7; --hero-mut:#a1a1a6; --glass:rgba(22,22,24,.72); --paper:#f4f4f6; color-scheme:dark}
+
+*{box-sizing:border-box}
+img{height:auto}
+body{background:var(--bg);color:var(--ink);font:17px/1.55 var(--f-body);-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:60;background:var(--glass)}
+a{color:var(--accent);text-decoration:none} a:hover{text-decoration:underline}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:6px}
+h1,h2,h3{font-family:var(--f-display);text-wrap:balance;margin:0;letter-spacing:-.02em}
+p{margin:0}
+.wrap{max-width:1080px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.band{padding-block:clamp(64px,10vw,128px)}
+.band.alt{background:var(--band)}
+.eyebrow{font:600 13px/1 var(--f-body);letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
+.lede{font-size:clamp(19px,2.1vw,23px);line-height:1.45;color:var(--mut);max-width:40ch}
+.h2{font-size:clamp(34px,5.4vw,60px);font-weight:700;line-height:1.04}
+.head{display:flex;flex-direction:column;gap:16px;margin-bottom:clamp(36px,5vw,60px)}
+.mono{font-family:var(--f-mono)}
+.num{font-variant-numeric:tabular-nums}
+
+/* nav */
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:50;background:var(--glass);backdrop-filter:saturate(180%) blur(20px);-webkit-backdrop-filter:saturate(180%) blur(20px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:24px;height:52px}
+nav .brand{font:700 18px var(--f-display);color:var(--ink);letter-spacing:-.01em}
+nav .links{display:flex;gap:22px;margin-left:auto;font-size:14px}
+nav .links a{color:var(--mut)} nav .links a:hover{color:var(--ink);text-decoration:none}
+nav .cta{font-size:13px;font-weight:600;background:var(--accent);color:#fff;padding:6px 14px;border-radius:999px}
+nav .cta:hover{text-decoration:none;filter:brightness(1.08)}
+@media(max-width:720px){nav .links{display:none} nav .cta{margin-left:auto}}
+
+/* hero */
+.hero{background:var(--hero);color:var(--hero-ink);position:relative;overflow:hidden}
+.hero .wrap{padding-block:clamp(56px,9vw,112px) clamp(48px,7vw,88px);display:flex;flex-direction:column;align-items:center;text-align:center;gap:22px;position:relative;z-index:1}
+.hero .spot{position:absolute;inset:0;background:radial-gradient(600px circle at var(--mx,50%) var(--my,30%),rgba(90,140,255,.16),transparent 60%);pointer-events:none;transition:background .2s}
+.hero .eyebrow{color:#8fb0ff}
+.hero h1{font-size:clamp(44px,8.4vw,96px);font-weight:800;line-height:.98;letter-spacing:-.035em;max-width:13ch}
+.hero h1 .g{background:linear-gradient(100deg,#f5f5f7 10%,#8fb0ff 55%,#5bd6a0 95%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero .sub{font-size:clamp(18px,2.2vw,24px);color:var(--hero-mut);max-width:34ch;line-height:1.4}
+.btns{display:flex;gap:14px;flex-wrap:wrap;justify-content:center;margin-top:6px}
+.btn{display:inline-flex;align-items:center;gap:8px;font-weight:600;font-size:16px;padding:12px 22px;border-radius:999px;transition:transform .2s,filter .2s}
+.btn:hover{text-decoration:none;transform:translateY(-1px)}
+.btn.p{background:#f5f5f7;color:#000} .btn.s{border:1px solid #48484d;color:#f5f5f7}
+.stage{perspective:1400px;width:100%;margin-top:clamp(28px,5vw,56px)}
+.win{max-width:960px;margin:0 auto;border-radius:22px;background:#1c1c1e;padding:10px;box-shadow:0 40px 120px rgba(42,98,214,.28),0 0 0 1px rgba(255,255,255,.08);transform:rotateX(var(--rx,8deg)) rotateY(var(--ry,0deg));transition:transform .35s cubic-bezier(.2,.7,.2,1);transform-style:preserve-3d}
+.win .bar{display:flex;gap:7px;padding:6px 8px 12px}
+.win .bar i{width:11px;height:11px;border-radius:50%;background:#3a3a3c}
+.win .bar span{margin-left:10px;font:12px var(--f-mono);color:#8e8e93}
+.win img{display:block;width:100%;border-radius:12px;background:#fff}
+.hero .cap{font-size:13px;color:var(--hero-mut);max-width:70ch}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;width:100%;max-width:960px;margin-top:clamp(28px,4vw,44px)}
+.stat{text-align:left;padding:22px 22px 20px;border-radius:var(--r-m);background:#111113;border:1px solid #232326}
+.stat b{display:block;font:800 clamp(34px,5vw,52px)/1 var(--f-display);letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.stat b small{font-size:.45em;font-weight:600;color:var(--hero-mut);margin-left:6px;letter-spacing:0}
+.stat > span{display:block;margin-top:10px;font-size:14px;color:var(--hero-mut);line-height:1.4}
+@media(max-width:720px){.stats{grid-template-columns:1fr}}
+
+/* what vs how well */
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(28px,5vw,64px);align-items:center}
+.split .txt{display:flex;flex-direction:column;gap:18px}
+.split .txt p{color:var(--mut);font-size:19px;max-width:42ch}
+.paper{background:var(--paper);border-radius:var(--r-m);padding:14px;box-shadow:0 20px 60px rgba(0,0,0,.08);border:1px solid var(--line)}
+.paper img{display:block;width:100%;border-radius:8px}
+@media(max-width:820px){.split{grid-template-columns:minmax(0,1fr)}}
+
+/* playground */
+.play{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px}
+.card{min-width:0;background:var(--surface);border:1px solid var(--line);border-radius:var(--r-l);padding:clamp(20px,3vw,32px)}
+.rule{display:flex;flex-direction:column;gap:18px}
+.rule .zh{font:600 22px/1.4 var(--f-body)}
+.rule .en{color:var(--mut);font-size:15px}
+.arrow{display:flex;align-items:center;gap:10px;color:var(--mut);font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase}
+.arrow::after{content:"";flex:1;height:1px;background:var(--line)}
+.formula{font:500 clamp(14px,1.6vw,17px)/1.7 var(--f-mono);background:var(--band);border-radius:var(--r-s);padding:16px 18px;overflow-x:auto;white-space:nowrap}
+.formula .k{color:var(--accent)} .formula .t{color:var(--ok)}
+.ctrl{display:flex;flex-direction:column;gap:14px;margin-top:6px}
+.ctrl label{display:flex;justify-content:space-between;font-size:14px;color:var(--mut)}
+.ctrl label b{color:var(--ink);font-variant-numeric:tabular-nums}
+input[type=range]{width:100%;accent-color:var(--accent);height:28px}
+.toggle{display:flex;align-items:center;gap:12px;font-size:15px;cursor:pointer;user-select:none}
+.toggle input{position:absolute;opacity:0;width:1px;height:1px}
+.toggle .sw{width:46px;height:28px;border-radius:999px;background:var(--line);position:relative;transition:background .25s;flex:none}
+.toggle .sw::after{content:"";position:absolute;top:3px;left:3px;width:22px;height:22px;border-radius:50%;background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.25);transition:transform .25s}
+.toggle input:checked + .sw{background:var(--unk)} .toggle input:checked + .sw::after{transform:translateX(18px)}
+.toggle input:focus-visible + .sw{outline:2px solid var(--accent);outline-offset:3px}
+.viz{display:flex;flex-direction:column;gap:16px}
+.viz svg{width:100%;height:auto;display:block}
+.readout{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.ro{border-radius:var(--r-s);background:var(--band);padding:12px 14px}
+.ro span{display:block;font-size:12px;color:var(--mut);letter-spacing:.04em;text-transform:uppercase}
+.ro b{display:block;font:700 24px/1.2 var(--f-display);font-variant-numeric:tabular-nums;margin-top:4px}
+.verdict{display:inline-flex;align-items:center;gap:8px;font-weight:700;border-radius:999px;padding:4px 12px;font-size:15px;transition:background .25s,color .25s}
+.v-ok{background:var(--ok-soft);color:var(--ok)} .v-bad{background:var(--bad-soft);color:var(--bad)} .v-unk{background:var(--unk-soft);color:var(--unk)}
+.note{font-size:13px;color:var(--mut)}
+@media(max-width:860px){.play{grid-template-columns:minmax(0,1fr)}}
+
+/* stages */
+.stages{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(24px,4vw,48px)}
+.steps{display:flex;flex-direction:column;gap:12px}
+.step{border-radius:var(--r-m);padding:20px 22px;border:1px solid transparent;cursor:pointer;transition:background .3s,border-color .3s,opacity .3s;opacity:.55;text-align:left;background:none;color:inherit;font:inherit}
+.step:hover{opacity:.85}
+.step.on{background:var(--surface);border-color:var(--line);opacity:1;box-shadow:0 10px 30px rgba(0,0,0,.05)}
+.step .n{font:600 13px var(--f-mono);color:var(--accent)}
+.step h3{font-size:22px;margin:6px 0 6px}
+.step p{color:var(--mut);font-size:15.5px}
+.figstick{position:sticky;top:calc(env(safe-area-inset-top,0px) + 76px);align-self:start}
+.figwrap{position:relative;background:var(--paper);border-radius:var(--r-m);padding:12px;border:1px solid var(--line);box-shadow:0 30px 80px rgba(0,0,0,.08)}
+.figwrap img{display:block;width:100%;border-radius:6px}
+.hl{position:absolute;border-radius:14px;box-shadow:0 0 0 2px var(--accent),0 0 0 9999px rgba(0,0,0,.42);transition:all .55s cubic-bezier(.2,.7,.2,1);pointer-events:none}
+.figwrap .clip{position:absolute;inset:12px;overflow:hidden;border-radius:6px;pointer-events:none}
+@media(max-width:900px){.stages{grid-template-columns:minmax(0,1fr)}.figstick{position:relative;top:0}}
+
+/* drift */
+.drift .top{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;margin-bottom:18px}
+.seg{display:inline-flex;background:var(--band);border-radius:999px;padding:4px;gap:2px}
+.seg button{border:0;background:none;color:var(--mut);font:600 14px var(--f-body);padding:8px 16px;border-radius:999px;cursor:pointer;transition:background .2s,color .2s}
+.seg button.on{background:var(--surface);color:var(--ink);box-shadow:0 1px 4px rgba(0,0,0,.12)}
+#drift{width:100%;height:auto;display:block}
+.drift .legend{display:flex;gap:18px;flex-wrap:wrap;font-size:13px;color:var(--mut);margin-top:12px}
+.drift .legend i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+
+/* results */
+.grid2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px}
+@media(max-width:860px){.grid2{grid-template-columns:minmax(0,1fr)}}
+.card h3{font-size:22px;margin-bottom:6px}
+.card .sub2{color:var(--mut);font-size:15px;margin-bottom:20px}
+.bars{display:flex;flex-direction:column;gap:9px}
+.brow{display:grid;grid-template-columns:132px minmax(0,1fr) 44px;align-items:center;gap:10px;font-size:13.5px}
+.brow .nm{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:var(--mut)}
+.brow.me .nm{color:var(--ink);font-weight:700}
+.track{position:relative;height:18px;background:var(--band);border-radius:6px}
+.track .zero{position:absolute;top:-3px;bottom:-3px;width:1px;background:var(--mut);opacity:.5}
+.track .fill{position:absolute;top:3px;bottom:3px;border-radius:4px;background:var(--mut);opacity:.55;transition:width 1s cubic-bezier(.2,.7,.2,1),left 1s cubic-bezier(.2,.7,.2,1)}
+.brow.me .fill{background:var(--accent);opacity:1}
+.track .ci{position:absolute;top:8px;height:2px;background:var(--ink);opacity:.35}
+.brow .v{font:600 14px var(--f-mono);text-align:right;font-variant-numeric:tabular-nums}
+.axis{display:grid;grid-template-columns:132px minmax(0,1fr) 44px;gap:10px;font-size:11px;color:var(--mut);margin-top:4px}
+.axis div{display:flex;justify-content:space-between}
+@media(max-width:480px){.brow,.axis{grid-template-columns:96px minmax(0,1fr) 40px}}
+#fs{width:100%;height:auto;display:block}
+#fs text{fill:var(--mut);font:12px var(--f-body)}
+#fs .gl{stroke:var(--line)}
+#fs .rt{stroke:var(--accent);fill:none;stroke-width:3}
+#fs .tsa{stroke:var(--mut);fill:none;stroke-width:3;stroke-dasharray:1 0}
+#fs .dd{stroke:var(--unk);stroke-dasharray:5 5;stroke-width:1.5}
+#fs .dot-rt{fill:var(--accent)} #fs .dot-tsa{fill:var(--mut)}
+#fs .cur{stroke:var(--ink);stroke-width:1;opacity:.25}
+.fsread{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+.mae{display:flex;flex-direction:column;gap:16px;margin-top:8px}
+.mrow{display:flex;flex-direction:column;gap:6px}
+.mrow .l{display:flex;justify-content:space-between;font-size:15px}
+.mrow .l b{font:700 20px var(--f-display);font-variant-numeric:tabular-nums}
+.mrow .t{height:12px;border-radius:6px;background:var(--band);overflow:hidden}
+.mrow .t i{display:block;height:100%;border-radius:6px;background:var(--mut);opacity:.5;transition:width 1.2s cubic-bezier(.2,.7,.2,1)}
+.mrow.me .t i{background:var(--accent);opacity:1}
+
+/* where */
+.where{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.wc{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-m);padding:20px;display:flex;flex-direction:column;gap:12px}
+.wc h3{font-size:18px}
+.wc .who{font-size:13px;color:var(--mut)}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{font-size:12px;font-weight:600;border-radius:999px;padding:3px 10px}
+.wc .res{margin-top:auto;font:500 14px var(--f-mono);color:var(--ink)}
+@media(max-width:900px){.where{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.where{grid-template-columns:1fr}}
+
+.media2{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(24px,4vw,48px);align-items:center}
+@media(max-width:860px){.media2{grid-template-columns:minmax(0,1fr)}}
+.media2 ul{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:14px}
+.media2 li{display:flex;gap:12px;font-size:17px;color:var(--mut)}
+.media2 li b{color:var(--ink);font-weight:600}
+.dot{width:10px;height:10px;border-radius:3px;flex:none;margin-top:8px}
+
+/* cite */
+pre.bib{font:13.5px/1.6 var(--f-mono);background:var(--surface);border:1px solid var(--line);border-radius:var(--r-m);padding:20px 22px;overflow-x:auto;margin:0}
+.citehead{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:12px}
+.copy{border:1px solid var(--line);background:var(--surface);color:var(--ink);font:600 14px var(--f-body);padding:8px 16px;border-radius:999px;cursor:pointer}
+footer{border-top:1px solid var(--line);padding-block:32px;color:var(--mut);font-size:13px}
+footer .wrap{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
+
+/* motion */
+.rise{transform:translateY(28px) scale(.985);transition:transform .9s cubic-bezier(.2,.7,.2,1)}
+.rise.in{transform:none}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}.rise{transform:none}.win{transform:none}}
+</style>
+</head>
+<body>
+
+
+<nav aria-label="Sections">
+  <div class="wrap">
+    <a class="brand" href="#top">RuleTrace</a>
+    <div class="links">
+      <a href="#idea">Idea</a><a href="#try">Try a rule</a><a href="#method">Method</a><a href="#beat">On the beat</a><a href="#results">Results</a><a href="#cite">Cite</a>
+    </div>
+    <a class="cta" href="https://github.com/PETERMAOSX/RuleTrace-Traceable-Action-Quality-Assessment-Grounded-in-Written-Rules" target="_blank" rel="noopener">Code</a>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="spot" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="eyebrow">Action quality assessment · under review</div>
+    <h1>Every verdict, <span class="g">traced to the rule.</span></h1>
+    <p class="sub">RuleTrace reads the teacher's written standard, checks each requirement on the beat it belongs to, and says what to fix.</p>
+    <div class="btns">
+      <a class="btn p" href="https://github.com/PETERMAOSX/RuleTrace-Traceable-Action-Quality-Assessment-Grounded-in-Written-Rules" target="_blank" rel="noopener">View the code ↗</a>
+      <a class="btn s" href="#try">Try a rule</a>
+    </div>
+    <div class="stage">
+      <div class="win" id="win">
+        <div class="bar" aria-hidden="true"><i></i><i></i><i></i><span>report · eight-count 3</span></div>
+        <img src="assets/eightcount.gif" alt="One eight-count of a RuleTrace report: the student next to the demonstration beat by beat, and for each ruled beat the rule sentence, verdict and measurement" width="1100" height="528">
+      </div>
+    </div>
+    <p class="cap">A real report for one student (faces blurred). Beats 3‑5 and 3‑6 miss the standard; 3‑7 and 3‑8 meet it, each with the sentence of the rule document and the measured value.</p>
+    <div class="stats">
+      <div class="stat"><b class="num" data-count="0.85" data-dec="2">0.85</b><span>Spearman ρ with the teacher, with no training at all (best MLLM judge: 0.56)</span></div>
+      <div class="stat"><b class="num"><span data-count="4.71" data-dec="2">4.71</span><small>pts</small></b><span>error predicting the teacher's score from 27 scored routines (CoRe: 6.30)</span></div>
+      <div class="stat"><b class="num"><span data-count="13" data-dec="0">13</span><small>/ 13</small></b><span>screenshot anchors from the rule document land on the right count</span></div>
+    </div>
+  </div>
+</header>
+
+<section class="band" id="idea">
+  <div class="wrap split">
+    <div class="txt rise">
+      <div class="eyebrow">The question</div>
+      <h2 class="h2">Not what. How well.</h2>
+      <p>Action recognition names the move. Quality assessment has to see that the thigh is 32° short of level on beat 6, and say so.</p>
+      <p>Score regressors need thousands of judged videos and return one number. A PE class has a few dozen recordings and a written standard. RuleTrace is built for that class.</p>
+    </div>
+    <div class="paper rise"><img src="assets/ar_aqa.jpg" alt="Action recognition gives every student the same label; action quality assessment scores the fine-grained difference" width="1400" height="861" loading="lazy"></div>
+  </div>
+</section>
+
+<section class="band alt" id="try">
+  <div class="wrap">
+    <div class="head rise">
+      <div class="eyebrow">Try a rule</div>
+      <h2 class="h2">From a sentence to a verdict.</h2>
+      <p class="lede">An MLLM compiles each sentence of the document into a formula once. After that, every verdict is plain measurement. Move the thigh and watch.</p>
+    </div>
+    <div class="play">
+      <div class="card rule rise">
+        <div class="arrow">Rule document, page 3</div>
+        <div>
+          <div class="zh">第 6 拍：吸腿时大腿与地面平行。</div>
+          <div class="en">Beat 6: thigh parallel to the floor in the knee lift.</div>
+        </div>
+        <div class="arrow">Compiled to signal temporal logic</div>
+        <div class="formula" aria-label="compiled formula"><span class="k">F</span><sub>[τ₆ − T/2, τ₆ + T/2)</sub> ( elev(thigh) <span class="t">≈ 0° ± 15°</span> )</div>
+        <p class="note">F means “reached at least once inside the count”. T = 434.6 ms, located from the music. The tolerance is the library default because the document gives none.</p>
+        <div class="ctrl">
+          <label for="ang">Thigh elevation <b id="angv">−32°</b></label>
+          <input id="ang" type="range" min="-70" max="25" step="1" value="-32" aria-describedby="angv">
+          <label class="toggle" for="side"><input id="side" type="checkbox"><span class="sw" aria-hidden="true"></span>Performer turns side-on to the camera</label>
+        </div>
+      </div>
+      <div class="card viz rise">
+        <svg id="fig" viewBox="0 0 420 300" role="img" aria-label="Side view of the knee lift with the tolerance band"></svg>
+        <div class="readout">
+          <div class="ro"><span>Robustness ρ</span><b id="rho">−1.13</b></div>
+          <div class="ro"><span>Credit</span><b id="cred">10%</b></div>
+          <div class="ro"><span>Verdict</span><b><span id="verd" class="verdict v-bad">✘ violated</span></b></div>
+        </div>
+        <p class="note" id="why">ρ = (15° − |θ|) / 15°. Positive inside the standard, negative outside, in tolerance units.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="method">
+  <div class="wrap">
+    <div class="head rise">
+      <div class="eyebrow">Method</div>
+      <h2 class="h2">Four stages. Nothing hidden.</h2>
+      <p class="lede">Each stage hands the next an intermediate result you can open and check.</p>
+    </div>
+    <div class="stages">
+      <div class="steps" role="tablist" aria-label="Stages">
+        <button class="step on" data-k="0" role="tab" aria-selected="true"><div class="n">Stage 1</div><h3>Rule compilation</h3><p>The MLLM turns each requirement into STL over a fixed predicate library. Three label-free checks flag doubtful rules; 83% need no correction.</p></button>
+        <button class="step" data-k="1" role="tab" aria-selected="false"><div class="n">Stage 2</div><h3>Temporal grounding</h3><p>A long-lag beat grid and a lag HMM place all 224 counts in the video, so “beat 6” is checked on beat 6.</p></button>
+        <button class="step" data-k="2" role="tab" aria-selected="false"><div class="n">Stage 3</div><h3>Three-valued evaluation</h3><p>Pose signals give each requirement a robustness and a verdict: met, missed, or “can't see”. Definite verdicts are provably sound.</p></button>
+        <button class="step" data-k="3" role="tab" aria-selected="false"><div class="n">Stage 4</div><h3>Differentiable rule scoring</h3><p>With a few teacher scores, a smooth copy of the evaluator learns eleven constants. The score can only rise when a student does better.</p></button>
+      </div>
+      <div class="figstick rise">
+        <div class="figwrap" id="ov">
+          <img src="assets/overview.jpg" alt="Overview of RuleTrace: rule compilation, temporal grounding, evaluation and rule scoring" width="2160" height="936" loading="lazy">
+          <div class="clip"><div class="hl" id="hl"></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band alt" id="beat">
+  <div class="wrap">
+    <div class="head rise">
+      <div class="eyebrow">On the beat</div>
+      <h2 class="h2">A 1% tempo error costs a whole beat.</h2>
+      <p class="lede">Across 224 counts a small error in the period adds up. Reading the period from a long autocorrelation lag keeps the drift under 23 ms.</p>
+    </div>
+    <div class="card drift rise">
+      <div class="top">
+        <div class="seg" role="group" aria-label="Period estimate">
+          <button id="m-old" class="on" type="button">Beat tracker</button>
+          <button id="m-new" type="button">Long-lag estimate</button>
+        </div>
+        <div class="num" style="font-size:15px;color:var(--mut)">Anchors on the right count: <b id="inside" style="color:var(--ink)">—</b></div>
+      </div>
+      <canvas id="drift" width="1000" height="260" role="img" aria-label="Predicted count windows drifting away from the true beats"></canvas>
+      <div class="legend"><span><i style="background:var(--ok)"></i>anchor inside its count</span><span><i style="background:var(--bad)"></i>anchor on the wrong count</span><span><i style="background:var(--accent)"></i>predicted count window</span></div>
+      <p class="note" style="margin-top:10px">Illustration with the paper's period (434.6 ms) and a grid fitted to the whole routine. Measured on the 13 frame-accurate screenshots: 46% inside with the beat tracker, 100% with the long-lag estimate.</p>
+    </div>
+    <div class="paper rise" style="margin-top:20px"><img src="assets/timeline.jpg" alt="A student's recording with the 28 eight-counts located by music synchronization" width="2216" height="727" loading="lazy"></div>
+  </div>
+</section>
+
+<section class="band" id="results">
+  <div class="wrap">
+    <div class="head rise">
+      <div class="eyebrow">Results</div>
+      <h2 class="h2">Compile with the MLLM. Judge with measurement.</h2>
+      <p class="lede">Asked to judge directly, eight open MLLMs put 75–100% of their scores on three values. As a compiler, the same kind of model gets 83% of requirements right.</p>
+    </div>
+    <div class="grid2">
+      <div class="card rise">
+        <h3>Zero-shot agreement with the teacher</h3>
+        <p class="sub2">Spearman ρ on 28 routines, 95% bootstrap interval.</p>
+        <div class="bars" id="bars"></div>
+        <div class="axis"><span></span><div><span>−0.5</span><span>0</span><span>0.5</span><span>1</span></div><span></span></div>
+      </div>
+      <div class="card rise">
+        <h3>Few scores, or many?</h3>
+        <p class="sub2">FineDiving, Spearman ρ on 589 test dives against TSA.</p>
+        <div class="seg" role="group" aria-label="Metric" style="margin-bottom:12px"><button id="f-exe" class="on" type="button">Execution</button><button id="f-tot" type="button">Total</button></div>
+        <svg id="fs" viewBox="0 0 460 250" role="img" aria-label="Spearman correlation against number of training dives"></svg>
+        <div class="fsread" id="fsread"></div>
+      </div>
+    </div>
+    <div class="card rise" style="margin-top:20px">
+      <h3>Predicting the teacher's score</h3>
+      <p class="sub2">Leave-one-out mean absolute error on aerobics, in points. Lower is better.</p>
+      <div class="mae" id="mae"></div>
+    </div>
+  </div>
+</section>
+
+<section class="band alt" id="where">
+  <div class="wrap">
+    <div class="head rise">
+      <div class="eyebrow">Scope</div>
+      <h2 class="h2">Where written rules work.</h2>
+      <p class="lede">It works when performers often miss the standard and the body is easy to measure. Elite sports fail both tests.</p>
+    </div>
+    <div class="where" id="wc"></div>
+  </div>
+</section>
+
+<section class="band" id="verdicts">
+  <div class="wrap media2">
+    <div class="paper rise"><img src="assets/verdicts.gif" alt="Per-count verdicts for two students drawn from their measured pose" width="792" height="484" loading="lazy"></div>
+    <div class="rise" style="display:flex;flex-direction:column;gap:20px">
+      <div class="eyebrow">What the verdicts show</div>
+      <h2 class="h2" style="font-size:clamp(30px,4.2vw,46px)">Same counts. Different students.</h2>
+      <ul>
+        <li><span class="dot" style="background:var(--ok)"></span><span><b>Leg requirements separate students most.</b> Knee lifts and stances are where weaker performers fall short.</span></li>
+        <li><span class="dot" style="background:var(--bad)"></span><span><b>Mistakes repeat on the same counts.</b> They mark the hardest positions of the choreography.</span></li>
+        <li><span class="dot" style="background:var(--unk)"></span><span><b>81% of abstentions come from side-on moves.</b> The system says “can't see” instead of guessing.</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="band alt" id="cite">
+  <div class="wrap">
+    <div class="head rise" style="margin-bottom:24px">
+      <div class="eyebrow">Cite</div>
+      <h2 class="h2" style="font-size:clamp(30px,4.2vw,46px)">BibTeX</h2>
+    </div>
+    <div class="citehead"><span class="note">The paper is under review. Authors will be added after the decision.</span><button class="copy" id="copy" type="button">Copy</button></div>
+<pre class="bib" id="bib">@article{ruletrace2026,
+  title  = {RuleTrace: Traceable Action Quality Assessment Grounded in Written Rules},
+  author = {Anonymous},
+  year   = {2026},
+  note   = {under review}
+}</pre>
+  </div>
+</section>
+
+<footer><div class="wrap"><span>RuleTrace · traceable action quality assessment grounded in written rules</span><span>Faces in all recordings are blurred. Code under Apache-2.0.</span></div></footer>
+
+<script>
+(() => {
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const css = n => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+
+/* hero: spotlight + tilt */
+const hero = document.querySelector('.hero'), win = document.getElementById('win');
+if (!reduce) {
+  hero.addEventListener('pointermove', e => {
+    const r = hero.getBoundingClientRect(), x = (e.clientX - r.left) / r.width, y = (e.clientY - r.top) / r.height;
+    hero.style.setProperty('--mx', (x * 100) + '%'); hero.style.setProperty('--my', (y * 100) + '%');
+    win.style.setProperty('--ry', ((x - .5) * 8).toFixed(2) + 'deg'); win.style.setProperty('--rx', (6 - (y - .5) * 6).toFixed(2) + 'deg');
+  });
+  hero.addEventListener('pointerleave', () => { win.style.setProperty('--ry', '0deg'); win.style.setProperty('--rx', '8deg'); });
+  addEventListener('scroll', () => { const p = Math.min(1, scrollY / 500); win.style.setProperty('--rx', (8 * (1 - p)).toFixed(2) + 'deg'); }, { passive: true });
+}
+
+/* reveal + counters */
+const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { threshold: .12 });
+document.querySelectorAll('.rise').forEach(el => io.observe(el));
+const countUp = el => { const to = +el.dataset.count, d = +el.dataset.dec, t0 = performance.now(), dur = 1300;
+  const f = t => { const a = Math.min(1, (t - t0) / dur), e = 1 - Math.pow(1 - a, 3); el.textContent = (to * e).toFixed(d); if (a < 1) requestAnimationFrame(f); }; requestAnimationFrame(f); };
+if (!reduce) { const cio = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { countUp(e.target); cio.unobserve(e.target); } }), { threshold: .6 });
+  document.querySelectorAll('[data-count]').forEach(el => cio.observe(el)); }
+
+/* rule playground */
+const svg = document.getElementById('fig'), ang = document.getElementById('ang'), side = document.getElementById('side');
+const NS = 'http://www.w3.org/2000/svg';
+const mk = (t, a) => { const e = document.createElementNS(NS, t); for (const k in a) e.setAttribute(k, a[k]); return e; };
+let shown = -32, target = -32;
+function draw(theta) {
+  const sideOn = side.checked;
+  const ok = css('--ok'), bad = css('--bad'), unk = css('--unk'), ink = css('--ink'), mut = css('--mut'), line = css('--line');
+  svg.innerHTML = '';
+  const hx = 190, hy = 150, L = 92, sh = 86;
+  // tolerance band
+  const band = (a0, a1, r) => { const p = a => [hx + r * Math.cos(a * Math.PI / 180), hy - r * Math.sin(a * Math.PI / 180)];
+    const [x0, y0] = p(a0), [x1, y1] = p(a1); return `M${hx},${hy} L${x0},${y0} A${r},${r} 0 0 0 ${x1},${y1} Z`; };
+  svg.append(mk('path', { d: band(-15, 15, 150), fill: sideOn ? 'none' : ok, 'fill-opacity': .13 }));
+  svg.append(mk('line', { x1: hx, y1: hy, x2: hx + 160, y2: hy, stroke: mut, 'stroke-dasharray': '4 5', 'stroke-width': 1.2 }));
+  const t1 = mk('text', { x: hx + 160, y: hy - 8, 'text-anchor': 'end', fill: mut, 'font-size': 12, 'font-family': 'Inter, sans-serif' }); t1.textContent = 'level ± 15°'; svg.append(t1);
+  // floor
+  svg.append(mk('line', { x1: 80, y1: 268, x2: 340, y2: 268, stroke: line, 'stroke-width': 2 }));
+  // body (side view, facing right)
+  const st = { stroke: ink, 'stroke-width': 9, 'stroke-linecap': 'round', fill: 'none' };
+  svg.append(mk('line', { x1: hx, y1: hy, x2: hx, y2: hy - 100, ...st }));
+  svg.append(mk('circle', { cx: hx, cy: hy - 122, r: 19, fill: ink }));
+  svg.append(mk('polyline', { points: `${hx},${hy - 88} ${hx + 40},${hy - 70} ${hx + 40},${hy - 110}`, ...st, 'stroke-linejoin': 'round' }));
+  svg.append(mk('polyline', { points: `${hx},${hy} ${hx - 3},${hy + 58} ${hx},${hy + 116}`, ...st, 'stroke-linejoin': 'round' }));
+  const a = theta * Math.PI / 180, kx = hx + L * Math.cos(a), ky = hy - L * Math.sin(a);
+  const col = sideOn ? unk : (Math.abs(theta) <= 15 ? ok : bad);
+  svg.append(mk('polyline', { points: `${hx},${hy} ${kx},${ky} ${kx - 4},${Math.min(266, ky + sh)}`, stroke: col, 'stroke-width': 10, 'stroke-linecap': 'round', 'stroke-linejoin': 'round', fill: 'none' }));
+  svg.append(mk('circle', { cx: hx, cy: hy, r: 6, fill: ink }));
+  // angle arc
+  if (!sideOn && Math.abs(theta) > 1) { const r = 46, sw = theta < 0 ? 1 : 0;
+    svg.append(mk('path', { d: `M${hx + r},${hy} A${r},${r} 0 0 ${sw} ${hx + r * Math.cos(a)},${hy - r * Math.sin(a)}`, stroke: col, 'stroke-width': 2, fill: 'none' })); }
+  const lab = mk('text', { x: kx + 14, y: ky + (theta < 0 ? 18 : -8), fill: col, 'font-size': 15, 'font-weight': 700, 'font-family': 'Inter Tight, sans-serif' });
+  lab.textContent = sideOn ? 'not measurable' : (theta > 0 ? '+' : '') + Math.round(theta) + '°'; svg.append(lab);
+  if (sideOn) { const g = mk('text', { x: 210, y: 40, 'text-anchor': 'middle', fill: unk, 'font-size': 13, 'font-family': 'Inter, sans-serif' }); g.textContent = 'shoulder width collapses → view gate closes'; svg.append(g); }
+}
+function readout(theta) {
+  const sideOn = side.checked, rho = (15 - Math.abs(theta)) / 15, cred = 1 / (1 + Math.exp(-rho / .5));
+  document.getElementById('angv').textContent = (theta > 0 ? '+' : theta < 0 ? '−' : '') + Math.abs(Math.round(theta)) + '°';
+  document.getElementById('rho').textContent = sideOn ? '—' : (rho < 0 ? '−' : '+') + Math.abs(rho).toFixed(2);
+  document.getElementById('cred').textContent = sideOn ? 'not scored' : Math.round(cred * 100) + '%';
+  const v = document.getElementById('verd');
+  v.className = 'verdict ' + (sideOn ? 'v-unk' : rho >= 0 ? 'v-ok' : 'v-bad');
+  v.textContent = sideOn ? '? abstain' : rho >= 0 ? '✔ satisfied' : '✘ violated';
+  document.getElementById('why').textContent = sideOn
+    ? 'The performer is side-on, so the frontal check abstains. It is reported as “can’t see” and left out of the score.'
+    : 'ρ = (15° − |θ|) / 15°. Positive inside the standard, negative outside, in tolerance units. Credit = σ(ρ / 0.5).';
+}
+function tick() { shown += (target - shown) * (reduce ? 1 : .25); if (Math.abs(target - shown) < .05) shown = target; draw(shown); readout(shown); if (shown !== target) requestAnimationFrame(tick); }
+ang.addEventListener('input', () => { target = +ang.value; requestAnimationFrame(tick); });
+side.addEventListener('change', () => { draw(shown); readout(shown); });
+draw(shown); readout(shown);
+
+/* stages highlight (fractions of the overview figure) */
+const R = [[.136, .095, .300, .43], [.136, .515, .300, .36], [.443, .095, .178, .78], [.628, .095, .178, .78]];
+const hl = document.getElementById('hl'), steps = [...document.querySelectorAll('.step')];
+const setStep = k => { steps.forEach((s, i) => { s.classList.toggle('on', i === k); s.setAttribute('aria-selected', i === k); });
+  const [x, y, w, h] = R[k]; Object.assign(hl.style, { left: x * 100 + '%', top: y * 100 + '%', width: w * 100 + '%', height: h * 100 + '%' }); };
+steps.forEach((s, i) => s.addEventListener('click', () => setStep(i)));
+setStep(0);
+if (matchMedia('(min-width: 901px)').matches) {
+  const sio = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) setStep(+e.target.dataset.k); }), { rootMargin: '-45% 0px -45% 0px' });
+  steps.forEach(s => sio.observe(s));
+}
+
+/* drift illustration */
+const cv = document.getElementById('drift'), ctx = cv.getContext('2d');
+const T = 434.6, N = 224, anchors = [6, 22, 41, 58, 77, 95, 112, 128, 146, 163, 181, 199, 217];
+let mode = 'old', errShown = 0.0115, errTarget = 0.0115;
+function drawDrift(err) {
+  const dpr = devicePixelRatio || 1, W = cv.clientWidth, H = W < 560 ? 220 : 260;
+  cv.width = W * dpr; cv.height = H * dpr; cv.style.height = H + 'px'; ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  const ok = css('--ok'), bad = css('--bad'), acc = css('--accent'), mut = css('--mut'), line = css('--line'), ink = css('--ink');
+  ctx.clearRect(0, 0, W, H);
+  const pad = 14, x = k => pad + (W - 2 * pad) * k / N, mid = N / 2;
+  const off = k => (k - mid) * T * err;          // ms, grid fitted to the whole routine
+  const yT = 64, yP = 150, yC = 206;
+  ctx.font = '12px Inter, sans-serif'; ctx.fillStyle = mut;
+  ctx.fillText('true beats', pad, yT - 30); ctx.fillText('predicted count windows', pad, yP - 34); ctx.fillText('drift (ms)', pad, yC - 14);
+  for (let k = 0; k <= N; k += 1) { ctx.fillStyle = line; ctx.fillRect(x(k), yT - 16, 1, k % 8 === 0 ? 24 : 12); }
+  for (let k = 0; k < N; k++) { const s = x(k + off(k) / T - .5), e = x(k + 1 + off(k) / T - .5);
+    ctx.fillStyle = acc; ctx.globalAlpha = k % 2 ? .22 : .38; ctx.fillRect(s, yP - 18, Math.max(1, e - s - .5), 24); }
+  ctx.globalAlpha = 1;
+  let inside = 0;
+  anchors.forEach(k => { const d = off(k), good = Math.abs(d) < T / 2; if (good) inside++;
+    ctx.strokeStyle = good ? ok : bad; ctx.lineWidth = 2; ctx.beginPath(); ctx.moveTo(x(k + .5), yT + 6); ctx.lineTo(x(k + .5 + d / T), yP - 20); ctx.stroke();
+    ctx.fillStyle = good ? ok : bad; ctx.beginPath(); ctx.arc(x(k + .5), yT + 6, 4.5, 0, 7); ctx.fill(); });
+  // drift curve
+  ctx.strokeStyle = ink; ctx.globalAlpha = .55; ctx.lineWidth = 1.5; ctx.beginPath();
+  for (let k = 0; k <= N; k += 2) { const yy = yC + 4 - Math.max(-26, Math.min(26, off(k) / 25)); k ? ctx.lineTo(x(k), yy) : ctx.moveTo(x(k), yy); }
+  ctx.stroke(); ctx.globalAlpha = 1;
+  ctx.fillStyle = mut; ctx.textAlign = 'right';
+  ctx.fillText('end of routine: ' + Math.round(off(N)) + ' ms (half a beat = 217 ms)', W - pad, yC + 34); ctx.textAlign = 'left';
+  document.getElementById('inside').textContent = inside + ' / 13';
+}
+function animDrift() { errShown += (errTarget - errShown) * (reduce ? 1 : .12); if (Math.abs(errTarget - errShown) < 1e-6) errShown = errTarget; drawDrift(errShown); if (errShown !== errTarget) requestAnimationFrame(animDrift); }
+const mOld = document.getElementById('m-old'), mNew = document.getElementById('m-new');
+mOld.onclick = () => { mOld.classList.add('on'); mNew.classList.remove('on'); errTarget = 0.0115; requestAnimationFrame(animDrift); };
+mNew.onclick = () => { mNew.classList.add('on'); mOld.classList.remove('on'); errTarget = 23 / (N * T); requestAnimationFrame(animDrift); };
+addEventListener('resize', () => drawDrift(errShown)); drawDrift(errShown);
+
+/* MLLM bars */
+const P = [['RuleTrace (ours)', .85, .68, .93, 1], ['Muse Glimmer 30B', .56, .19, .84], ['Qwen3.5 122B', .43, .08, .68], ['Qwen3.8 27B', .42, .03, .73], ['Gemma 4 26B', .31, -.11, .68],
+  ['Qwen3-VL 32B', .23, -.16, .58], ['MiniCPM-V 4.5 8B', .16, -.27, .54], ['Mistral Small 3.2', -.14, -.42, .18], ['Qwen2.5-VL 72B', -.30, -.60, .08]];
+const bars = document.getElementById('bars'), X = v => (v + .5) / 1.5 * 100;
+P.forEach(([n, v, lo, hi, me]) => { const r = document.createElement('div'); r.className = 'brow' + (me ? ' me' : '');
+  const L = v < 0 ? X(v) : X(0), Wd = Math.abs(X(v) - X(0));
+  r.innerHTML = `<span class="nm" title="${n}">${n}</span><div class="track"><div class="zero" style="left:${X(0)}%"></div><div class="ci" style="left:${X(lo)}%;width:${X(hi) - X(lo)}%"></div><div class="fill" data-l="${L}" data-w="${Wd}" style="left:${X(0)}%;width:0"></div></div><span class="v">${v.toFixed(2)}</span>`;
+  bars.append(r); });
+const grow = () => bars.querySelectorAll('.fill').forEach(f => { f.style.left = f.dataset.l + '%'; f.style.width = f.dataset.w + '%'; });
+new IntersectionObserver((es, o) => es.forEach(e => { if (e.isIntersecting) { grow(); o.disconnect(); } }), { threshold: .3 }).observe(bars);
+setTimeout(grow, 2500);
+
+/* few-shot chart */
+const fs = document.getElementById('fs'), D = { exe: { rt: [.30, .31, .34, .31], tsa: [.11, .30, .54, .66] }, tot: { rt: [.51, .51, .55, .53], tsa: [.35, .50, .66, .77], dd: .47 } }, NN = [25, 50, 100, 200];
+let met = 'exe', cur = 0;
+function drawFs() {
+  fs.innerHTML = ''; const x0 = 44, x1 = 440, y0 = 20, y1 = 210, xs = i => x0 + (x1 - x0) * i / 3, ys = v => y1 - (y1 - y0) * v;
+  [0, .2, .4, .6, .8, 1].forEach(v => { fs.append(mk('line', { x1: x0, x2: x1, y1: ys(v), y2: ys(v), class: 'gl' })); const t = mk('text', { x: x0 - 8, y: ys(v) + 4, 'text-anchor': 'end' }); t.textContent = v.toFixed(1); fs.append(t); });
+  NN.forEach((n, i) => { const t = mk('text', { x: xs(i), y: y1 + 22, 'text-anchor': 'middle' }); t.textContent = n + ' dives'; fs.append(t); });
+  const d = D[met];
+  if (d.dd) { fs.append(mk('line', { x1: x0, x2: x1, y1: ys(d.dd), y2: ys(d.dd), class: 'dd' })); const t = mk('text', { x: x1, y: ys(d.dd) - 6, 'text-anchor': 'end' }); t.textContent = 'difficulty only 0.47'; fs.append(t); }
+  fs.append(mk('line', { x1: xs(cur), x2: xs(cur), y1: y0, y2: y1, class: 'cur' }));
+  const path = a => a.map((v, i) => (i ? 'L' : 'M') + xs(i) + ',' + ys(v)).join('');
+  fs.append(mk('path', { d: path(d.tsa), class: 'tsa' })); fs.append(mk('path', { d: path(d.rt), class: 'rt' }));
+  d.tsa.forEach((v, i) => fs.append(mk('circle', { cx: xs(i), cy: ys(v), r: i === cur ? 6 : 4, class: 'dot-tsa' })));
+  d.rt.forEach((v, i) => fs.append(mk('circle', { cx: xs(i), cy: ys(v), r: i === cur ? 6 : 4, class: 'dot-rt' })));
+  NN.forEach((n, i) => { const h = mk('rect', { x: xs(i) - 50, y: y0, width: 100, height: y1 - y0, fill: 'transparent', tabindex: 0, 'aria-label': n + ' training dives' });
+    h.addEventListener('pointerenter', () => { cur = i; drawFs(); }); h.addEventListener('focus', () => { cur = i; drawFs(); }); fs.append(h); });
+  const a = d.rt[cur], b = d.tsa[cur], lead = a > b + .02 ? 'RuleTrace ahead' : b > a + .02 ? 'TSA ahead' : 'on par';
+  document.getElementById('fsread').innerHTML = `<span class="verdict v-ok" style="background:var(--accent-soft);color:var(--accent)">RuleTrace ${a.toFixed(2)}</span><span class="verdict" style="background:var(--band);color:var(--mut)">TSA ${b.toFixed(2)}</span><span class="note" style="align-self:center">${NN[cur]} dives · ${lead}. With all 1,804 training dives TSA reaches 0.92 on the total.</span>`;
+}
+const fE = document.getElementById('f-exe'), fT = document.getElementById('f-tot');
+fE.onclick = () => { met = 'exe'; fE.classList.add('on'); fT.classList.remove('on'); drawFs(); };
+fT.onclick = () => { met = 'tot'; fT.classList.add('on'); fE.classList.remove('on'); drawFs(); };
+drawFs();
+
+/* MAE */
+const M = [['DRS (ours) · traceable, monotone', 4.71, 1], ['CoRe · deep model on raw video', 6.30], ['Training mean', 10.10]], mae = document.getElementById('mae');
+M.forEach(([n, v, me]) => { const r = document.createElement('div'); r.className = 'mrow' + (me ? ' me' : '');
+  r.innerHTML = `<div class="l"><span>${n}</span><b>${v.toFixed(2)}</b></div><div class="t"><i data-w="${v / 11 * 100}" style="width:0"></i></div>`; mae.append(r); });
+const growM = () => mae.querySelectorAll('i').forEach(i => i.style.width = i.dataset.w + '%');
+new IntersectionObserver((es, o) => es.forEach(e => { if (e.isIntersecting) { growM(); o.disconnect(); } }), { threshold: .3 }).observe(mae);
+setTimeout(growM, 2500);
+
+/* where */
+const Y = '<span class="chip" style="background:var(--ok-soft);color:var(--ok)">', Nn = '<span class="chip" style="background:var(--bad-soft);color:var(--bad)">', Pp = '<span class="chip" style="background:var(--unk-soft);color:var(--unk)">';
+const Wd = [['Aerobics', 'students', Y + 'often miss the standard</span>' + Y + 'upright, frontal</span>', 'zero-shot ρ = 0.85'],
+  ['QEVD-FIT-COACH', 'non-experts at home', Y + 'often miss the standard</span>' + Pp + 'some side views</span>', 'AUC 0.63 · MLLM 0.52'],
+  ['EgoExo-Fitness', 'non-experts', Y + 'often miss the standard</span>' + Pp + 'floor exercises</span>', 'AUC 0.53 · 0.58 calibrated'],
+  ['FineDiving', 'elite divers', Nn + 'rarely miss it</span>' + Pp + 'small, inverted, rotating</span>', 'total 0.54 · difficulty alone 0.47'],
+  ['Rhythmic gymnastics', 'elite gymnasts', Nn + 'rarely miss it</span>' + Pp + 'dominated by difficulty</span>', 'execution 0.31'],
+  ['AQA-7, UNLV', 'low resolution', Nn + 'rarely miss it</span>' + Nn + '320 × 240 pixels</span>', 'no significant correlation']];
+const wc = document.getElementById('wc');
+Wd.forEach(([n, w, c, r]) => { const d = document.createElement('div'); d.className = 'wc rise'; d.innerHTML = `<div><h3>${n}</h3><div class="who">${w}</div></div><div class="chips">${c}</div><div class="res">${r}</div>`; wc.append(d); io.observe(d); });
+
+/* copy */
+document.getElementById('copy').addEventListener('click', e => { const t = document.getElementById('bib').textContent, b = e.currentTarget;
+  const done = () => { b.textContent = 'Copied'; setTimeout(() => b.textContent = 'Copy', 1600); };
+  (navigator.clipboard ? navigator.clipboard.writeText(t) : Promise.reject()).then(done).catch(() => { const r = document.createRange(); r.selectNodeContents(document.getElementById('bib')); const s = getSelection(); s.removeAllRanges(); s.addRange(r); b.textContent = 'Press ⌘C'; });
+});
+
+/* redraw canvases/svg on theme change */
+matchMedia('(prefers-color-scheme: dark)').addEventListener('change', () => { draw(shown); drawDrift(errShown); drawFs(); });
+new MutationObserver(() => { draw(shown); drawDrift(errShown); drawFs(); }).observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
+})();
+</script>
+
+</body>
+</html>
