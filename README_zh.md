@@ -7,9 +7,9 @@ RuleTrace 读一遍规则文档，把每条要求编译成可在 3D 姿态上执
 **每个判定都指向文档中的一句原文和视频中的一个时刻**。不需要带分数的训练视频；如果有少量老师评过分的视频，
 还可以学习老师的打分尺度。
 
-<p align="center"><img src="docs/assets/report.gif" width="760" alt="RuleTrace 报告"></p>
-<p align="center"><sub>RuleTrace 对课程示范视频生成的网页报告（人脸已模糊）：预测的老师分数及区间、各项得分、28 个八拍的表现、
-最需要改进的几处，以及每一拍学员与示范的对比片段、规则原文、测量值和判定。</sub></p>
+<p align="center"><img src="docs/assets/eightcount.gif" width="860" alt="RuleTrace 报告中的一个八拍"></p>
+<p align="center"><sub>RuleTrace 为一名学员生成的网页报告中的一个八拍（人脸已模糊）。左：学员与标准示范逐拍对照，下方色条为每拍的判定；
+右：每个有规则的拍子的动图、规则原文、判定和测量值。</sub></p>
 
 ## 流程
 

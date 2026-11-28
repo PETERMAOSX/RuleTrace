@@ -9,10 +9,10 @@ count of the routine in a learner's video through the music, and returns a repor
 sentence of the document and an instant of the video**. No graded videos are needed; with a handful of them it can also
 learn the teacher's scale.
 
-<p align="center"><img src="docs/assets/report.gif" width="760" alt="RuleTrace report"></p>
-<p align="center"><sub>The HTML report RuleTrace produced for the course's demonstration video (face blurred): predicted
-teacher score with its interval, component scores, the 28 eight-counts, the requirements most in need of work, and for
-every count the clip next to the demonstration, the sentence of the rule document, the measurement and the verdict.</sub></p>
+<p align="center"><img src="docs/assets/eightcount.gif" width="860" alt="one eight-count of a RuleTrace report"></p>
+<p align="center"><sub>One eight-count from the HTML report RuleTrace produced for a student (faces blurred). Left: the
+student next to the demonstration, beat by beat, with the verdict of each beat underneath. Right: every ruled beat with
+its clip, the sentence of the rule document, the verdict and the measured value.</sub></p>
 
 ## How it works
 
