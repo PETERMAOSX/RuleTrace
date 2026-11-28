@@ -7,10 +7,15 @@ RuleTrace 读一遍规则文档，把每条要求编译成可在 3D 姿态上执
 **每个判定都指向文档中的一句原文和视频中的一个时刻**。不需要带分数的训练视频；如果有少量老师评过分的视频，
 还可以学习老师的打分尺度。
 
-<p align="center"><img src="docs/assets/report_synthetic.png" width="720" alt="合成套路上的报告示例"></p>
-<p align="center"><sub>测试用例在合成火柴人套路上生成的报告（不含真人和真实音乐）。</sub></p>
+<p align="center"><img src="docs/assets/report.gif" width="760" alt="RuleTrace 报告"></p>
+<p align="center"><sub>RuleTrace 对课程示范视频生成的网页报告（人脸已模糊）：预测的老师分数及区间、各项得分、28 个八拍的表现、
+最需要改进的几处，以及每一拍学员与示范的对比片段、规则原文、测量值和判定。</sub></p>
 
 ## 流程
+
+<p align="center"><img src="docs/assets/overview.png" width="900" alt="RuleTrace 流程"></p>
+<p align="center"><sub>多模态大模型把规则文档的每句话编译成信号时序逻辑公式（1）；借助音乐在视频中定位每一拍（2）；
+姿态信号给出每条要求的鲁棒度和三值判定（3）；如果有少量老师评分，再学习单调、可追溯的打分（4）。</sub></p>
 
 | 阶段 | 做什么 | 模块 |
 |---|---|---|
@@ -21,6 +26,13 @@ RuleTrace 读一遍规则文档，把每条要求编译成可在 3D 姿态上执
 | 打分 | 预先规定的加权（规则 50%、节奏 25%、相似度 25%）；可选的学习校准（DRS）和 jackknife+ 区间 | `ruletrace.scoring`、`ruletrace.drs` |
 | 解释（可选） | 大模型判断姿态表达不了的要求，并依据测量值写反馈；不参与打分 | `ruletrace.explain` |
 | 报告 | 网页报告：每拍动图、文档原文、测量值和判定 | `ruletrace.report` |
+
+<p align="center"><img src="docs/assets/timeline.png" width="900" alt="音乐同步"></p>
+<p align="center"><sub>真实录像上的时间定位（人脸已模糊）：与配乐同步后，视频中 28 个八拍、共 224 拍的位置全部确定。</sub></p>
+
+<p align="center"><img src="docs/assets/verdicts.gif" width="640" alt="逐拍判定"></p>
+<p align="center"><sub>两名学生（老师评分 100 和 60）在同一组拍子上的逐条判定，依据测得的姿态绘制：绿 = 达标，红 = 未达标，
+灰 = 该拍没有规则。</sub></p>
 
 ## 安装
 

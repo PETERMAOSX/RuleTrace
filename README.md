@@ -9,10 +9,17 @@ count of the routine in a learner's video through the music, and returns a repor
 sentence of the document and an instant of the video**. No graded videos are needed; with a handful of them it can also
 learn the teacher's scale.
 
-<p align="center"><img src="docs/assets/report_synthetic.png" width="720" alt="report on a synthetic routine"></p>
-<p align="center"><sub>Report produced by the test suite on a synthetic stick-figure routine (no real person or music).</sub></p>
+<p align="center"><img src="docs/assets/report.gif" width="760" alt="RuleTrace report"></p>
+<p align="center"><sub>The HTML report RuleTrace produced for the course's demonstration video (face blurred): predicted
+teacher score with its interval, component scores, the 28 eight-counts, the requirements most in need of work, and for
+every count the clip next to the demonstration, the sentence of the rule document, the measurement and the verdict.</sub></p>
 
 ## How it works
+
+<p align="center"><img src="docs/assets/overview.png" width="900" alt="RuleTrace overview"></p>
+<p align="center"><sub>An MLLM compiles each sentence of the rule document into a signal temporal logic formula (1); every
+count is located in the video through the music (2); pose signals give each requirement a robustness and a three-valued
+verdict (3); and a monotone, traceable score is learned from a few teacher scores if they are available (4).</sub></p>
 
 | Stage | What happens | Module |
 |---|---|---|
@@ -23,6 +30,14 @@ learn the teacher's scale.
 | Scoring | pre-specified aggregation (rules 50 %, rhythm 25 %, form 25 %); optional learned calibration (DRS) with jackknife+ intervals | `ruletrace.scoring`, `ruletrace.drs` |
 | Explanation (optional) | an MLLM judges visual-only requirements and words feedback from the measured values; it never scores | `ruletrace.explain` |
 | Report | HTML with per-count clips, the document sentence, the measurement and the verdict | `ruletrace.report` |
+
+<p align="center"><img src="docs/assets/timeline.png" width="900" alt="music synchronisation"></p>
+<p align="center"><sub>Temporal grounding on a real recording (face blurred): synchronising the soundtrack locates all 28
+eight-counts, 224 counts in total, inside the video.</sub></p>
+
+<p align="center"><img src="docs/assets/verdicts.gif" width="640" alt="per-count verdicts"></p>
+<p align="center"><sub>Requirement-level verdicts for two students on the same counts, drawn from their measured pose
+(teacher scores 100 and 60): green = satisfied, red = violated, grey = no rule on that count.</sub></p>
 
 ## Install
 

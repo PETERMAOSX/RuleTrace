@@ -24,7 +24,7 @@ this repository are built so that nothing personal has to be.
       `experiments/aerobics/corrections_v1.json` (the audit notes quote the document).
 - [ ] `drs.json` is the anonymised export (no `teacher` field, keys `r01`, `r02`, …), and the school/teacher agreed.
 - [ ] No `.mp4/.wav/.jpg` of students anywhere: `git ls-files | grep -Ei '\.(mp4|mov|avi|wav|mp3|jpe?g|png)$'`.
-- [ ] Figures in docs/README come from the paper's blurred versions or synthetic data.
+- [x] Figures in docs/README come from the paper's blurred versions or synthetic data.
 - [x] Recordings appear only as `R01`…`R32` in `experiments/`; grades come from a private csv (`AQA_GRADES`).
 - [ ] Example videos for the demo: only recordings whose performers gave written consent (or a teacher's own).
 
