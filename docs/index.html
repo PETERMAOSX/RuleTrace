@@ -72,6 +72,9 @@ nav .cta:hover{text-decoration:none;filter:brightness(1.08)}
 .hero .eyebrow{color:#8fb0ff}
 .hero h1{font-size:clamp(44px,8.4vw,96px);font-weight:800;line-height:.98;letter-spacing:-.035em;max-width:13ch}
 .hero h1 .g{background:linear-gradient(100deg,#f5f5f7 10%,#8fb0ff 55%,#5bd6a0 95%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero .authors{font-size:clamp(16px,1.8vw,19px);color:var(--hero-ink);font-weight:500;display:flex;flex-direction:column;gap:6px;align-items:center}
+.hero .authors span{font-size:13px;color:var(--hero-mut);font-weight:400}
+.hero .authors sup{font-size:.62em}
 .hero .sub{font-size:clamp(18px,2.2vw,24px);color:var(--hero-mut);max-width:34ch;line-height:1.4}
 .btns{display:flex;gap:14px;flex-wrap:wrap;justify-content:center;margin-top:6px}
 .btn{display:inline-flex;align-items:center;gap:8px;font-weight:600;font-size:16px;padding:12px 22px;border-radius:999px;transition:transform .2s,filter .2s}
@@ -230,7 +233,7 @@ footer .wrap{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
     <div class="links">
       <a href="#idea">Idea</a><a href="#try">Try a rule</a><a href="#method">Method</a><a href="#beat">On the beat</a><a href="#results">Results</a><a href="#cite">Cite</a>
     </div>
-    <a class="cta" href="https://github.com/PETERMAOSX/RuleTrace-Traceable-Action-Quality-Assessment-Grounded-in-Written-Rules" target="_blank" rel="noopener">Code</a>
+    <a class="cta" href="https://github.com/PETERMAOSX/RuleTrace" target="_blank" rel="noopener">Code</a>
   </div>
 </nav>
 
@@ -239,9 +242,10 @@ footer .wrap{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
   <div class="wrap">
     <div class="eyebrow">Action quality assessment · under review</div>
     <h1>Every verdict, <span class="g">traced to the rule.</span></h1>
+    <p class="authors">Shaoxiong Mao<sup>1</sup>, Yang Lyu<sup>1,*</sup>, Lu Yin<sup>2</sup>, Zhunga Liu<sup>1</sup><span><sup>1</sup>Northwestern Polytechnical University · <sup>2</sup>Shanghai University of International Business and Economics · <sup>*</sup>Corresponding author</span></p>
     <p class="sub">RuleTrace reads the teacher's written standard, checks each requirement on the beat it belongs to, and says what to fix.</p>
     <div class="btns">
-      <a class="btn p" href="https://github.com/PETERMAOSX/RuleTrace-Traceable-Action-Quality-Assessment-Grounded-in-Written-Rules" target="_blank" rel="noopener">View the code ↗</a>
+      <a class="btn p" href="https://github.com/PETERMAOSX/RuleTrace" target="_blank" rel="noopener">View the code ↗</a>
       <a class="btn s" href="#try">Try a rule</a>
     </div>
     <div class="stage">
@@ -416,10 +420,10 @@ footer .wrap{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
       <div class="eyebrow">Cite</div>
       <h2 class="h2" style="font-size:clamp(30px,4.2vw,46px)">BibTeX</h2>
     </div>
-    <div class="citehead"><span class="note">The paper is under review. Authors will be added after the decision.</span><button class="copy" id="copy" type="button">Copy</button></div>
+    <div class="citehead"><span class="note">The paper is under review.</span><button class="copy" id="copy" type="button">Copy</button></div>
 <pre class="bib" id="bib">@article{ruletrace2026,
   title  = {RuleTrace: Traceable Action Quality Assessment Grounded in Written Rules},
-  author = {Anonymous},
+  author = {Mao, Shaoxiong and Lyu, Yang and Yin, Lu and Liu, Zhunga},
   year   = {2026},
   note   = {under review}
 }</pre>

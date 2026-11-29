@@ -4,12 +4,31 @@ title: "RuleTrace"
 type: software
 version: 0.1.0
 license: Apache-2.0
+repository-code: "https://github.com/PETERMAOSX/RuleTrace"
 authors:
-  - name: "RuleTrace authors"
+  - family-names: "Mao"
+    given-names: "Shaoxiong"
+    affiliation: "School of Automation, Northwestern Polytechnical University"
+  - family-names: "Lyu"
+    given-names: "Yang"
+    affiliation: "School of Automation, Northwestern Polytechnical University"
+  - family-names: "Yin"
+    given-names: "Lu"
+    affiliation: "School of Physical Education and Health, Shanghai University of International Business and Economics"
+  - family-names: "Liu"
+    given-names: "Zhunga"
+    affiliation: "School of Automation, Northwestern Polytechnical University"
 preferred-citation:
   type: article
   title: "RuleTrace: Traceable Action Quality Assessment Grounded in Written Rules"
   authors:
-    - name: "RuleTrace authors"
+    - family-names: "Mao"
+      given-names: "Shaoxiong"
+    - family-names: "Lyu"
+      given-names: "Yang"
+    - family-names: "Yin"
+      given-names: "Lu"
+    - family-names: "Liu"
+      given-names: "Zhunga"
   year: 2026
   notes: "Under review. Replace this entry with the published reference."

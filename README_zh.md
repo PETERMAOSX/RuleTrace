@@ -1,6 +1,9 @@
 # RuleTrace
 
-<p align="center"><a href="https://petermaosx.github.io/RuleTrace-Traceable-Action-Quality-Assessment-Grounded-in-Written-Rules/"><b>🌐 项目主页</b></a> &nbsp;·&nbsp; <a href="README.md">English</a> &nbsp;·&nbsp; 论文：审稿中</p>
+<p align="center">Shaoxiong Mao<sup>1</sup>, Yang Lyu<sup>1,*</sup>, Lu Yin<sup>2</sup>, Zhunga Liu<sup>1</sup><br>
+<sub><sup>1</sup>西北工业大学自动化学院 &nbsp;·&nbsp; <sup>2</sup>上海对外经贸大学体育与健康学院 &nbsp;·&nbsp; <sup>*</sup>通讯作者</sub></p>
+
+<p align="center"><a href="https://petermaosx.github.io/RuleTrace/"><b>🌐 项目主页</b></a> &nbsp;·&nbsp; <a href="README.md">English</a> &nbsp;·&nbsp; 论文：审稿中</p>
 
 **基于书面规则、可追溯的动作质量评估**：面向健美操以及同类"有书面标准、配乐固定、所有学员练同一套编排"的运动
 （广播体操、啦啦操、团体操课等）。
@@ -39,7 +42,7 @@ RuleTrace 读一遍规则文档，把每条要求编译成可在 3D 姿态上执
 ## 安装
 
 ```bash
-git clone https://github.com/PETERMAOSX/RuleTrace-Traceable-Action-Quality-Assessment-Grounded-in-Written-Rules RuleTrace && cd RuleTrace
+git clone https://github.com/PETERMAOSX/RuleTrace && cd RuleTrace
 pip install -e ".[pose,learn]"        # CPU；有 CUDA 用 ".[gpu,learn]"
 # 系统依赖：ffmpeg（规则编译另需 poppler-utils）
 ```
@@ -105,6 +108,17 @@ pip install -e ".[dev,learn]" && pytest
 
 本仓库不含任何学员数据；动作包不含音频、学员姿态和分数；在线演示不保留任何内容。发布动作包或演示前请对照
 [docs/PRIVACY.md](docs/PRIVACY.md) 的检查清单。
+
+## 引用
+
+```bibtex
+@article{ruletrace2026,
+  title  = {RuleTrace: Traceable Action Quality Assessment Grounded in Written Rules},
+  author = {Mao, Shaoxiong and Lyu, Yang and Yin, Lu and Liu, Zhunga},
+  year   = {2026},
+  note   = {under review}
+}
+```
 
 ## 许可
 

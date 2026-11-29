@@ -1,6 +1,9 @@
 # RuleTrace
 
-<p align="center"><a href="https://petermaosx.github.io/RuleTrace-Traceable-Action-Quality-Assessment-Grounded-in-Written-Rules/"><b>🌐 Project page</b></a> &nbsp;·&nbsp; <a href="README_zh.md">中文说明</a> &nbsp;·&nbsp; Paper: under review</p>
+<p align="center">Shaoxiong Mao<sup>1</sup>, Yang Lyu<sup>1,*</sup>, Lu Yin<sup>2</sup>, Zhunga Liu<sup>1</sup><br>
+<sub><sup>1</sup>School of Automation, Northwestern Polytechnical University, Xi'an, China &nbsp;·&nbsp; <sup>2</sup>School of Physical Education and Health, Shanghai University of International Business and Economics, Shanghai, China &nbsp;·&nbsp; <sup>*</sup>Corresponding author</sub></p>
+
+<p align="center"><a href="https://petermaosx.github.io/RuleTrace/"><b>🌐 Project page</b></a> &nbsp;·&nbsp; <a href="README_zh.md">中文说明</a> &nbsp;·&nbsp; Paper: under review</p>
 
 **Traceable action quality assessment grounded in written rules** — for aerobics and other choreographed routines that
 come with a written standard, a fixed piece of music and one choreography for every learner (radio calisthenics,
@@ -44,7 +47,7 @@ eight-counts, 224 counts in total, inside the video.</sub></p>
 ## Install
 
 ```bash
-git clone https://github.com/PETERMAOSX/RuleTrace-Traceable-Action-Quality-Assessment-Grounded-in-Written-Rules RuleTrace && cd RuleTrace
+git clone https://github.com/PETERMAOSX/RuleTrace && cd RuleTrace
 pip install -e ".[pose,learn]"        # CPU; use ".[gpu,learn]" with CUDA
 # system: ffmpeg (and poppler-utils for rule compilation)
 ```
@@ -128,7 +131,7 @@ the demo keeps nothing. Checklist before publishing a pack or a demo: [docs/PRIV
 ```bibtex
 @article{ruletrace2026,
   title  = {RuleTrace: Traceable Action Quality Assessment Grounded in Written Rules},
-  author = {Anonymous},
+  author = {Mao, Shaoxiong and Lyu, Yang and Yin, Lu and Liu, Zhunga},
   year   = {2026},
   note   = {under review}
 }
