@@ -72,8 +72,9 @@ nav .cta:hover{text-decoration:none;filter:brightness(1.08)}
 .hero .eyebrow{color:#8fb0ff}
 .hero h1{font-size:clamp(44px,8.4vw,96px);font-weight:800;line-height:.98;letter-spacing:-.035em;max-width:13ch}
 .hero h1 .g{background:linear-gradient(100deg,#f5f5f7 10%,#8fb0ff 55%,#5bd6a0 95%);-webkit-background-clip:text;background-clip:text;color:transparent}
-.hero .authors{font-size:clamp(16px,1.8vw,19px);color:var(--hero-ink);font-weight:500;display:flex;flex-direction:column;gap:6px;align-items:center}
-.hero .authors span{font-size:13px;color:var(--hero-mut);font-weight:400}
+.hero .authors{font-size:clamp(16px,1.8vw,19px);color:var(--hero-ink);font-weight:500;display:flex;flex-direction:column;gap:6px;align-items:center;max-width:100%}
+.hero .authors .names{display:block}
+.hero .authors .aff{display:block;font-size:13px;color:var(--hero-mut);font-weight:400}
 .hero .authors sup{font-size:.62em}
 .hero .sub{font-size:clamp(18px,2.2vw,24px);color:var(--hero-mut);max-width:34ch;line-height:1.4}
 .btns{display:flex;gap:14px;flex-wrap:wrap;justify-content:center;margin-top:6px}
@@ -242,7 +243,7 @@ footer .wrap{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
   <div class="wrap">
     <div class="eyebrow">Action quality assessment · under review</div>
     <h1>Every verdict, <span class="g">traced to the rule.</span></h1>
-    <p class="authors">Shaoxiong Mao<sup>1</sup>, Yang Lyu<sup>1,*</sup>, Lu Yin<sup>2</sup>, Zhunga Liu<sup>1</sup><span><sup>1</sup>Northwestern Polytechnical University · <sup>2</sup>Shanghai University of International Business and Economics · <sup>*</sup>Corresponding author</span></p>
+    <p class="authors"><span class="names">Shaoxiong Mao<sup>1</sup>, Yang Lyu<sup>1,*</sup>, Lu Yin<sup>2</sup>, Zhunga Liu<sup>1</sup></span><span class="aff"><sup>1</sup>Northwestern Polytechnical University · <sup>2</sup>Shanghai University of International Business and Economics · <sup>*</sup>Corresponding author</span></p>
     <p class="sub">RuleTrace reads the teacher's written standard, checks each requirement on the beat it belongs to, and says what to fix.</p>
     <div class="btns">
       <a class="btn p" href="https://github.com/PETERMAOSX/RuleTrace" target="_blank" rel="noopener">View the code ↗</a>
